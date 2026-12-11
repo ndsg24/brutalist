@@ -1,0 +1,45 @@
+name: Publish storefront demo
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - storefront.tar.gz
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - name: Extract the storefront
+        run: |
+          mkdir site
+          tar -xzf storefront.tar.gz -C site
+          for locale in '' en/ pt/; do
+            test -s "site/${locale}index.html"
+            test -s "site/${locale}catalogo/index.html"
+          done
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: site
+
+  deploy:
+    needs: check
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.publish.outputs.page_url }}
+    steps:
+      - id: publish
+        uses: actions/deploy-pages@v4
