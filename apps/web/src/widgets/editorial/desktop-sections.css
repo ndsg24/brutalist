@@ -47,7 +47,7 @@
   }
   #como-comprar [data-name$='Escritorio'] > p {
     grid-area: 1/1/2/3;
-    font-size: clamp(64px, 3.8vw, 128px);
+    font-size: 3.5625rem;
     line-height: 1;
     max-width: 75%;
   }
@@ -62,7 +62,7 @@
     margin-right: calc(clamp(200px, 10vw, 296px) + 12px);
   }
   #como-comprar [data-name$='Escritorio'] > a p {
-    font-size: clamp(16px, 1vw, 21px);
+    font-size: 1rem;
   }
   #como-comprar [data-name$='Escritorio'] > button {
     grid-row: 2;
@@ -80,17 +80,17 @@
   #como-comprar [data-name^='Paso'] p {
     position: static;
     white-space: normal;
-    font-size: clamp(18px, 1vw, 26px);
+    font-size: 1.125rem;
     line-height: 1.25;
   }
   #como-comprar [data-name^='Paso'] p:last-child {
-    font-size: clamp(23px, 1.65vw, 42px);
+    font-size: 1.5rem;
   }
 
   #comunidad .desktop-art > div > [data-name$='Escritorio'] {
     grid-template-columns: minmax(0, 1fr) minmax(0, 1.06fr);
     --u: 1px;
-    min-height: clamp(580px, 58svh, 858px);
+    min-height: clamp(540px, 52svh, 680px);
   }
   .community-copy {
     grid-column: 1;
@@ -112,16 +112,16 @@
     white-space: normal;
   }
   .community-copy > p:first-child {
-    font-size: clamp(58px, 3.4vw, 110px);
+    font-size: 4rem;
     line-height: 0.98;
   }
   .community-copy > p:nth-child(2) {
-    font-size: clamp(134px, 9.8vw, 300px);
+    font-size: 9rem;
     letter-spacing: -0.042em;
     line-height: 0.93;
   }
   .community-copy > p:nth-child(3) {
-    font-size: clamp(23px, 1.35vw, 38px);
+    font-size: 1.3125rem;
     line-height: 1.22;
   }
   .community-copy > a {
@@ -131,7 +131,7 @@
   .community-copy > a p {
     position: static;
     line-height: 1.3;
-    font-size: clamp(18px, 1.1vw, 27px);
+    font-size: 1.125rem;
   }
   .community-links {
     display: flex;
@@ -145,7 +145,7 @@
   }
   .community-links p {
     position: static;
-    font-size: clamp(16px, 1vw, 22px);
+    font-size: 1rem;
     line-height: 1.25;
   }
   #comunidad [data-name^='Reels /'] {
@@ -221,22 +221,22 @@
     white-space: normal;
   }
   .story-copy > p:first-child {
-    font-size: clamp(14px, 0.9vw, 19px);
+    font-size: 0.875rem;
     line-height: 1.35;
   }
   .story-copy > p:nth-child(2) {
-    font-size: clamp(70px, 4.2vw, 142px);
+    font-size: 4.5rem;
     line-height: 0.97;
     letter-spacing: -0.012em;
     text-wrap: balance;
   }
   .story-copy > p:nth-child(3) {
-    font-size: clamp(21px, 1.15vw, 30px);
+    font-size: 1.25rem;
     line-height: 1.3;
   }
   .story-copy > p:nth-child(n + 4) {
     max-width: 54ch;
-    font-size: clamp(18px, 1vw, 25px);
+    font-size: 1.125rem;
     line-height: 1.45;
   }
   .story-copy > a {
@@ -247,7 +247,7 @@
   }
   .story-copy > a p {
     position: static;
-    font-size: clamp(16px, 1vw, 22px);
+    font-size: 1rem;
     line-height: 1.25;
   }
 }
@@ -269,7 +269,7 @@
   }
   #lineas .desktop-art > div > p:first-child {
     grid-area: 1/1/2/3;
-    font-size: clamp(76px, 4.65vw, 158px);
+    font-size: 5.25rem;
     line-height: 0.99;
     margin-bottom: clamp(24px, 3vh, 58px);
   }
@@ -277,7 +277,7 @@
     grid-area: 1/3;
     align-self: center;
     justify-self: end;
-    font-size: clamp(13px, 0.85vw, 19px);
+    font-size: 0.875rem;
     line-height: 1.3;
   }
   #lineas .desktop-art a[data-name^='Fotografía'] {
@@ -312,7 +312,7 @@
   }
   #lineas .desktop-art a:not([data-name]) p {
     position: static;
-    font-size: clamp(36px, 2.4vw, 76px);
+    font-size: 2.5rem;
     line-height: 1;
   }
   #lineas .desktop-art a:nth-of-type(4) {
@@ -335,7 +335,7 @@
   }
   #lineas .desktop-art button p {
     position: static;
-    font-size: clamp(14px, 1vw, 20px);
+    font-size: 1rem;
     line-height: 1.3;
     text-align: left;
   }
@@ -355,7 +355,7 @@
     border-bottom: 1px solid #ffffff45;
   }
   #tienda .editorial-frame {
-    width: min(var(--spread), calc(185dvh + 560px), 2880px);
+    width: min(var(--spread), calc(145dvh + 560px), 2200px);
   }
   #preguntas .editorial-frame {
     width: var(--spread);
@@ -385,7 +385,7 @@
   }
   #preguntas [data-name$='Escritorio'] > p {
     grid-area: 1/1/2/3;
-    font-size: clamp(64px, 3.8vw, 128px);
+    font-size: 3.5625rem;
     line-height: 1;
   }
   #preguntas [data-name$='Escritorio'] > button:first-of-type {
@@ -412,13 +412,13 @@
     width: auto;
     height: auto;
     white-space: normal;
-    font-size: clamp(22px, 1.4vw, 36px);
+    font-size: 1.3125rem;
     line-height: 1.18;
   }
   #preguntas [data-name^='Consulta /'] > p:nth-of-type(3) {
     grid-column: 1/-1;
     max-width: 48ch;
-    font-size: clamp(17px, 1vw, 23px);
+    font-size: 1.125rem;
     line-height: 1.42;
   }
   #preguntas [data-name^='Consulta /'] [data-name='Filete'],
@@ -531,5 +531,19 @@
   }
   #preguntas [data-name^='Consulta /'] > p:nth-of-type(3) {
     font-size: 15px;
+  }
+}
+
+@media (min-width: 1441px) {
+  #historia .editorial-frame {
+    width: min(var(--spread), 2304px);
+  }
+  #comunidad .desktop-art > div > [data-name$='Escritorio'] {
+    grid-template-columns: minmax(0, 0.87fr) minmax(0, 1.13fr);
+  }
+  .community-copy {
+    width: min(100%, 48rem);
+    justify-self: center;
+    padding-inline: clamp(48px, 3vw, 96px) 2rem;
   }
 }

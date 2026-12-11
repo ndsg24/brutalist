@@ -18,7 +18,7 @@ export default defineConfig({
     },
     {
       name: 'mobile',
-      testIgnore: '**/responsive.spec.ts',
+      testIgnore: ['**/responsive.spec.ts', '**/desktop-type.spec.ts'],
       use: { viewport: { width: 390, height: 844 } },
     },
     { name: 'responsive', testMatch: '**/responsive.spec.ts' },

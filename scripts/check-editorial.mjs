@@ -48,6 +48,15 @@ try {
       throw Error('Filas superpuestas');
     const first = await page.locator('#campana').boundingBox();
     if (Math.abs(first.y + first.height - height) > 1) throw Error('Altura incorrecta');
+    if (width > 1440) {
+      const sizes = await page.evaluate(() =>
+        ['.campaign-heading span:last-child', '.story-copy > p:last-of-type'].map((selector) =>
+          parseFloat(getComputedStyle(document.querySelector(selector)).fontSize),
+        ),
+      );
+      if (sizes[0] > 208.1 || Math.abs(sizes[1] - 18) > 0.1)
+        throw Error(`Tipografía fuera de la escala de escritorio a ${width} px: ${sizes}`);
+    }
     const disc = page.locator('.appearance-button:visible');
     if (width < 1100) await page.getByRole('button', { name: 'Abrir menú' }).click();
     const glyph = await disc.locator('.appearance-disc').boundingBox();

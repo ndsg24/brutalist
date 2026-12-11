@@ -1,4 +1,4 @@
-/* Geometry and typography of individually editable Figma layers. --u scales one source pixel. */
+/* --u measures geometry in the Figma frame. --font-u can independently limit its typography. */
 .ef4ada4371 {
   position: relative;
   width: 100%;
@@ -19,10 +19,10 @@
   font-family: 'Bebas Neue', sans-serif;
   font-weight: 400;
   height: calc(44.478 * var(--u));
-  line-height: calc(37.402 * var(--u));
+  line-height: calc(37.402 * var(--font-u, var(--u)));
   left: calc(42 * var(--u));
   font-style: normal;
-  font-size: calc(38.413 * var(--u));
+  font-size: calc(38.413 * var(--font-u, var(--u)));
   top: calc(19.76 * var(--u));
   width: calc(186 * var(--u));
   white-space: nowrap;
@@ -128,14 +128,14 @@
   position: absolute;
   font-family: 'Bebas Neue', sans-serif;
   font-weight: 400;
-  line-height: calc(23.8 * var(--u));
+  line-height: calc(23.8 * var(--font-u, var(--u)));
   left: calc(30.94 * var(--u));
   font-style: normal;
-  font-size: calc(20.23 * var(--u));
+  font-size: calc(20.23 * var(--font-u, var(--u)));
   text-align: left;
   color: white;
   top: calc(14.28 * var(--u));
-  letter-spacing: calc(-0.4046 * var(--u));
+  letter-spacing: calc(-0.4046 * var(--font-u, var(--u)));
   white-space: nowrap;
 }
 .e3a7f70df9 {
@@ -163,14 +163,14 @@
   word-break: break-word;
   font-family: 'Bebas Neue', sans-serif;
   font-weight: 400;
-  line-height: calc(25 * var(--u));
+  line-height: calc(25 * var(--font-u, var(--u)));
   font-style: normal;
   position: relative;
   flex-shrink: 0;
-  font-size: calc(21.42 * var(--u));
+  font-size: calc(21.42 * var(--font-u, var(--u)));
   text-align: left;
   color: white;
-  letter-spacing: calc(0.2142 * var(--u));
+  letter-spacing: calc(0.2142 * var(--font-u, var(--u)));
   white-space: nowrap;
 }
 .eb0f960c2b {
@@ -214,10 +214,10 @@
   font-family: 'Bebas Neue', sans-serif;
   font-weight: 400;
   height: calc(33.239 * var(--u));
-  line-height: calc(27.951 * var(--u));
+  line-height: calc(27.951 * var(--font-u, var(--u)));
   left: calc(14 * var(--u));
   font-style: normal;
-  font-size: calc(28.707 * var(--u));
+  font-size: calc(28.707 * var(--font-u, var(--u)));
   top: calc(14.38 * var(--u));
   width: calc(139 * var(--u));
   white-space: nowrap;
@@ -292,7 +292,7 @@
   height: 100%;
 }
 .e446dfbac7 {
-  line-height: calc(30 * var(--u));
+  line-height: calc(30 * var(--font-u, var(--u)));
 }
 .e37164d85a {
   background-color: #090909;
@@ -328,14 +328,14 @@
   word-break: break-word;
   font-family: 'Bebas Neue', sans-serif;
   font-weight: 400;
-  line-height: calc(50 * var(--u));
+  line-height: calc(50 * var(--font-u, var(--u)));
   font-style: normal;
   position: relative;
   flex-shrink: 0;
-  font-size: calc(42 * var(--u));
+  font-size: calc(42 * var(--font-u, var(--u)));
   text-align: left;
   color: white;
-  letter-spacing: calc(-0.84 * var(--u));
+  letter-spacing: calc(-0.84 * var(--font-u, var(--u)));
   white-space: nowrap;
 }
 .e084c47f6c {
@@ -343,10 +343,10 @@
   position: absolute;
   font-family: 'Bebas Neue', sans-serif;
   font-weight: 400;
-  line-height: calc(52 * var(--u));
+  line-height: calc(52 * var(--font-u, var(--u)));
   left: calc(406 * var(--u));
   font-style: normal;
-  font-size: calc(43 * var(--u));
+  font-size: calc(43 * var(--font-u, var(--u)));
   text-align: left;
   color: white;
   top: calc(31 * var(--u));
@@ -380,14 +380,14 @@
   word-break: break-word;
   font-family: 'Bebas Neue', sans-serif;
   font-weight: 400;
-  line-height: calc(28 * var(--u));
+  line-height: calc(28 * var(--font-u, var(--u)));
   font-style: normal;
   position: relative;
   flex-shrink: 0;
-  font-size: calc(23 * var(--u));
+  font-size: calc(23 * var(--font-u, var(--u)));
   text-align: left;
   color: white;
-  letter-spacing: calc(-0.46 * var(--u));
+  letter-spacing: calc(-0.46 * var(--font-u, var(--u)));
   white-space: nowrap;
 }
 .e1dfac6939 {
@@ -395,10 +395,10 @@
   position: absolute;
   font-family: 'Bebas Neue', sans-serif;
   font-weight: 400;
-  line-height: calc(23 * var(--u));
+  line-height: calc(23 * var(--font-u, var(--u)));
   left: calc(198 * var(--u));
   font-style: normal;
-  font-size: calc(19 * var(--u));
+  font-size: calc(19 * var(--font-u, var(--u)));
   text-align: left;
   color: white;
   top: calc(22 * var(--u));
@@ -444,12 +444,12 @@
   font-family: 'Bebas Neue', sans-serif;
   font-weight: 400;
   align-items: flex-start;
-  line-height: calc(116 * var(--u));
+  line-height: calc(116 * var(--font-u, var(--u)));
   left: calc(62 * var(--u));
   font-style: normal;
-  font-size: calc(117 * var(--u));
+  font-size: calc(117 * var(--font-u, var(--u)));
   top: calc(128 * var(--u));
-  letter-spacing: calc(-1.17 * var(--u));
+  letter-spacing: calc(-1.17 * var(--font-u, var(--u)));
   white-space: nowrap;
 }
 .e1abce6901 {
@@ -470,13 +470,13 @@
   font-weight: 500;
   font-weight: 500;
   height: calc(90 * var(--u));
-  line-height: calc(26 * var(--u));
+  line-height: calc(26 * var(--font-u, var(--u)));
   left: calc(68 * var(--u));
   font-style: normal;
-  font-size: calc(19 * var(--u));
+  font-size: calc(19 * var(--font-u, var(--u)));
   color: white;
   top: calc(394 * var(--u));
-  letter-spacing: calc(-0.19 * var(--u));
+  letter-spacing: calc(-0.19 * var(--font-u, var(--u)));
   width: calc(309 * var(--u));
 }
 .e28d4617b2 {
@@ -702,14 +702,14 @@
   position: absolute;
   font-family: 'IBM Plex Mono', sans-serif;
   font-weight: 500;
-  line-height: calc(13.51 * var(--u));
+  line-height: calc(13.51 * var(--font-u, var(--u)));
   left: calc(15.44 * var(--u));
   font-style: normal;
   color: #101011;
-  font-size: calc(11.58 * var(--u));
+  font-size: calc(11.58 * var(--font-u, var(--u)));
   text-align: left;
   top: calc(211.33 * var(--u));
-  letter-spacing: calc(0.1158 * var(--u));
+  letter-spacing: calc(0.1158 * var(--font-u, var(--u)));
   white-space: nowrap;
 }
 .e3f1734e85 {
@@ -731,11 +731,11 @@
   position: absolute;
   font-family: 'IBM Plex Mono', sans-serif;
   font-weight: 500;
-  line-height: calc(13.51 * var(--u));
+  line-height: calc(13.51 * var(--font-u, var(--u)));
   left: calc(148.61 * var(--u));
   font-style: normal;
   color: #c80012;
-  font-size: calc(11.58 * var(--u));
+  font-size: calc(11.58 * var(--font-u, var(--u)));
   text-align: left;
   top: calc(211.34 * var(--u));
   white-space: nowrap;
@@ -811,11 +811,11 @@
   position: absolute;
   font-family: 'IBM Plex Mono', sans-serif;
   font-weight: 500;
-  line-height: calc(13.51 * var(--u));
+  line-height: calc(13.51 * var(--font-u, var(--u)));
   left: calc(148.61 * var(--u));
   font-style: normal;
   color: #c80012;
-  font-size: calc(11.58 * var(--u));
+  font-size: calc(11.58 * var(--font-u, var(--u)));
   text-align: left;
   top: calc(211.33 * var(--u));
   white-space: nowrap;
@@ -927,12 +927,12 @@
   word-break: break-word;
   font-family: 'IBM Plex Mono', sans-serif;
   font-weight: 500;
-  line-height: calc(24 * var(--u));
+  line-height: calc(24 * var(--font-u, var(--u)));
   font-style: normal;
   position: relative;
   flex-shrink: 0;
   color: #eae8e6;
-  font-size: calc(20 * var(--u));
+  font-size: calc(20 * var(--font-u, var(--u)));
   text-align: left;
   white-space: nowrap;
 }
@@ -994,14 +994,14 @@
   word-break: break-word;
   font-family: 'Bebas Neue', sans-serif;
   font-weight: 400;
-  line-height: calc(34 * var(--u));
+  line-height: calc(34 * var(--font-u, var(--u)));
   font-style: normal;
   position: relative;
   flex-shrink: 0;
   color: #101011;
-  font-size: calc(28 * var(--u));
+  font-size: calc(28 * var(--font-u, var(--u)));
   text-align: left;
-  letter-spacing: calc(0.28 * var(--u));
+  letter-spacing: calc(0.28 * var(--font-u, var(--u)));
   white-space: nowrap;
 }
 .e4f0fa92d5 {
@@ -1033,12 +1033,12 @@
   font-weight: 400;
   gap: calc(11 * var(--u));
   align-items: flex-start;
-  line-height: calc(57 * var(--u));
+  line-height: calc(57 * var(--font-u, var(--u)));
   left: calc(20 * var(--u));
   font-style: normal;
-  font-size: calc(58 * var(--u));
+  font-size: calc(58 * var(--font-u, var(--u)));
   top: calc(27 * var(--u));
-  letter-spacing: calc(-0.58 * var(--u));
+  letter-spacing: calc(-0.58 * var(--font-u, var(--u)));
   white-space: nowrap;
 }
 .eacf7ba7a0 {
@@ -1052,13 +1052,13 @@
   font-family: 'Inter Variable', sans-serif;
   font-weight: 500;
   font-weight: 500;
-  line-height: calc(19 * var(--u));
+  line-height: calc(19 * var(--font-u, var(--u)));
   left: calc(22 * var(--u));
   font-style: normal;
-  font-size: calc(14 * var(--u));
+  font-size: calc(14 * var(--font-u, var(--u)));
   color: white;
   top: calc(103 * var(--u));
-  letter-spacing: calc(-0.14 * var(--u));
+  letter-spacing: calc(-0.14 * var(--font-u, var(--u)));
   white-space: nowrap;
 }
 .e173a35628 {
@@ -1286,14 +1286,14 @@
   position: absolute;
   font-family: 'IBM Plex Mono', sans-serif;
   font-weight: 500;
-  line-height: calc(9.548 * var(--u));
+  line-height: calc(9.548 * var(--font-u, var(--u)));
   left: calc(10.91 * var(--u));
   font-style: normal;
   color: #101011;
-  font-size: calc(8.184 * var(--u));
+  font-size: calc(8.184 * var(--font-u, var(--u)));
   text-align: left;
   top: calc(149.36 * var(--u));
-  letter-spacing: calc(0.0818 * var(--u));
+  letter-spacing: calc(0.0818 * var(--font-u, var(--u)));
   white-space: nowrap;
 }
 .ee37447787 {
@@ -1315,11 +1315,11 @@
   position: absolute;
   font-family: 'IBM Plex Mono', sans-serif;
   font-weight: 500;
-  line-height: calc(9.548 * var(--u));
+  line-height: calc(9.548 * var(--font-u, var(--u)));
   left: calc(105.03 * var(--u));
   font-style: normal;
   color: #c80012;
-  font-size: calc(8.184 * var(--u));
+  font-size: calc(8.184 * var(--font-u, var(--u)));
   text-align: left;
   top: calc(149.36 * var(--u));
   white-space: nowrap;
@@ -1456,12 +1456,12 @@
   word-break: break-word;
   font-family: 'IBM Plex Mono', sans-serif;
   font-weight: 500;
-  line-height: calc(18 * var(--u));
+  line-height: calc(18 * var(--font-u, var(--u)));
   font-style: normal;
   position: relative;
   flex-shrink: 0;
   color: #eae8e6;
-  font-size: calc(15 * var(--u));
+  font-size: calc(15 * var(--font-u, var(--u)));
   text-align: left;
   white-space: nowrap;
 }
@@ -1517,14 +1517,14 @@
   word-break: break-word;
   font-family: 'Bebas Neue', sans-serif;
   font-weight: 400;
-  line-height: calc(30 * var(--u));
+  line-height: calc(30 * var(--font-u, var(--u)));
   font-style: normal;
   position: relative;
   flex-shrink: 0;
   color: #101011;
-  font-size: calc(25 * var(--u));
+  font-size: calc(25 * var(--font-u, var(--u)));
   text-align: left;
-  letter-spacing: calc(0.25 * var(--u));
+  letter-spacing: calc(0.25 * var(--font-u, var(--u)));
   white-space: nowrap;
 }
 .edc24a44dd {
@@ -1587,13 +1587,13 @@
   position: absolute;
   font-family: 'IBM Plex Mono', sans-serif;
   font-weight: 500;
-  line-height: calc(14 * var(--u));
+  line-height: calc(14 * var(--font-u, var(--u)));
   left: calc(16 * var(--u));
   font-style: normal;
   color: #101011;
-  font-size: calc(12 * var(--u));
+  font-size: calc(12 * var(--font-u, var(--u)));
   top: calc(219 * var(--u));
-  letter-spacing: calc(0.12 * var(--u));
+  letter-spacing: calc(0.12 * var(--font-u, var(--u)));
   white-space: nowrap;
 }
 .e6d7fec609 {
@@ -1630,10 +1630,10 @@
   position: absolute;
   font-family: 'Bebas Neue', sans-serif;
   font-weight: 400;
-  line-height: calc(114 * var(--u));
+  line-height: calc(114 * var(--font-u, var(--u)));
   left: calc(72 * var(--u));
   font-style: normal;
-  font-size: calc(118 * var(--u));
+  font-size: calc(118 * var(--font-u, var(--u)));
   color: var(--co-ink, #0e0e0e);
   top: calc(64 * var(--u));
   white-space: nowrap;
@@ -1643,10 +1643,10 @@
   position: absolute;
   font-family: 'IBM Plex Mono', sans-serif;
   font-weight: 500;
-  line-height: calc(20 * var(--u));
+  line-height: calc(20 * var(--font-u, var(--u)));
   left: calc(967 * var(--u));
   font-style: normal;
-  font-size: calc(15 * var(--u));
+  font-size: calc(15 * var(--font-u, var(--u)));
   color: var(--co-ink, #0e0e0e);
   top: calc(122 * var(--u));
   white-space: pre;
@@ -1688,14 +1688,14 @@
   line-height: 0;
   left: calc(72 * var(--u));
   font-style: normal;
-  font-size: calc(54 * var(--u));
+  font-size: calc(54 * var(--font-u, var(--u)));
   color: var(--co-ink, #0e0e0e);
   text-align: left;
   top: calc(751 * var(--u));
   white-space: nowrap;
 }
 .e60e09baf6 {
-  line-height: calc(52 * var(--u));
+  line-height: calc(52 * var(--font-u, var(--u)));
 }
 .e2d59bed70 {
   word-break: break-word;
@@ -1707,14 +1707,14 @@
   line-height: 0;
   left: calc(641 * var(--u));
   font-style: normal;
-  font-size: calc(49 * var(--u));
+  font-size: calc(49 * var(--font-u, var(--u)));
   color: var(--co-ink, #0e0e0e);
   text-align: left;
   top: calc(640 * var(--u));
   white-space: nowrap;
 }
 .e0d87556e2 {
-  line-height: calc(48 * var(--u));
+  line-height: calc(48 * var(--font-u, var(--u)));
 }
 .eb84ffbdee {
   word-break: break-word;
@@ -1726,7 +1726,7 @@
   line-height: 0;
   left: calc(1013 * var(--u));
   font-style: normal;
-  font-size: calc(49 * var(--u));
+  font-size: calc(49 * var(--font-u, var(--u)));
   color: var(--co-ink, #0e0e0e);
   text-align: left;
   top: calc(640 * var(--u));
@@ -1742,14 +1742,14 @@
   line-height: 0;
   left: calc(670.36 * var(--u));
   font-style: normal;
-  font-size: calc(18 * var(--u));
+  font-size: calc(18 * var(--font-u, var(--u)));
   color: var(--co-accent, #c00000);
   text-align: left;
   top: calc(750 * var(--u));
   white-space: nowrap;
 }
 .e47bb5c7e9 {
-  line-height: calc(24 * var(--u));
+  line-height: calc(24 * var(--font-u, var(--u)));
   white-space: pre;
 }
 .e4eb297118 {
@@ -1771,10 +1771,10 @@
   position: absolute;
   font-family: 'Bebas Neue', sans-serif;
   font-weight: 400;
-  line-height: calc(60 * var(--u));
+  line-height: calc(60 * var(--font-u, var(--u)));
   left: calc(22 * var(--u));
   font-style: normal;
-  font-size: calc(62 * var(--u));
+  font-size: calc(62 * var(--font-u, var(--u)));
   color: var(--co-ink, #0e0e0e);
   top: calc(37 * var(--u));
   white-space: nowrap;
@@ -1784,10 +1784,10 @@
   position: absolute;
   font-family: 'IBM Plex Mono', sans-serif;
   font-weight: 500;
-  line-height: calc(16 * var(--u));
+  line-height: calc(16 * var(--font-u, var(--u)));
   left: calc(22 * var(--u));
   font-style: normal;
-  font-size: calc(12 * var(--u));
+  font-size: calc(12 * var(--font-u, var(--u)));
   color: var(--co-ink, #0e0e0e);
   top: calc(114 * var(--u));
   white-space: pre;
@@ -1829,14 +1829,14 @@
   line-height: 0;
   left: calc(22 * var(--u));
   font-style: normal;
-  font-size: calc(30 * var(--u));
+  font-size: calc(30 * var(--font-u, var(--u)));
   color: var(--co-ink, #0e0e0e);
   text-align: left;
   top: calc(470 * var(--u));
   white-space: nowrap;
 }
 .e3c8c25a20 {
-  line-height: calc(29 * var(--u));
+  line-height: calc(29 * var(--font-u, var(--u)));
 }
 .e050ae2618 {
   word-break: break-word;
@@ -1848,7 +1848,7 @@
   line-height: 0;
   left: calc(22 * var(--u));
   font-style: normal;
-  font-size: calc(31 * var(--u));
+  font-size: calc(31 * var(--font-u, var(--u)));
   color: var(--co-ink, #0e0e0e);
   text-align: left;
   top: calc(769 * var(--u));
@@ -1864,7 +1864,7 @@
   line-height: 0;
   left: calc(201 * var(--u));
   font-style: normal;
-  font-size: calc(31 * var(--u));
+  font-size: calc(31 * var(--font-u, var(--u)));
   color: var(--co-ink, #0e0e0e);
   text-align: left;
   top: calc(769 * var(--u));
@@ -1880,14 +1880,14 @@
   line-height: 0;
   left: calc(43.28 * var(--u));
   font-style: normal;
-  font-size: calc(14 * var(--u));
+  font-size: calc(14 * var(--font-u, var(--u)));
   color: var(--co-accent, #c00000);
   text-align: left;
   top: calc(847 * var(--u));
   white-space: nowrap;
 }
 .e1d2597261 {
-  line-height: calc(19 * var(--u));
+  line-height: calc(19 * var(--font-u, var(--u)));
   white-space: pre;
 }
 .e64d9b566c {
@@ -1915,10 +1915,10 @@
   position: absolute;
   font-family: 'Bebas Neue', sans-serif;
   font-weight: 400;
-  line-height: calc(114 * var(--u));
+  line-height: calc(114 * var(--font-u, var(--u)));
   left: calc(72 * var(--u));
   font-style: normal;
-  font-size: calc(118 * var(--u));
+  font-size: calc(118 * var(--font-u, var(--u)));
   color: var(--co-ink, #fafafa);
   top: calc(64 * var(--u));
   white-space: nowrap;
@@ -1928,10 +1928,10 @@
   position: absolute;
   font-family: 'IBM Plex Mono', sans-serif;
   font-weight: 500;
-  line-height: calc(20 * var(--u));
+  line-height: calc(20 * var(--font-u, var(--u)));
   left: calc(967 * var(--u));
   font-style: normal;
-  font-size: calc(15 * var(--u));
+  font-size: calc(15 * var(--font-u, var(--u)));
   color: var(--co-ink, #fafafa);
   top: calc(122 * var(--u));
   white-space: pre;
@@ -1946,7 +1946,7 @@
   line-height: 0;
   left: calc(72 * var(--u));
   font-style: normal;
-  font-size: calc(54 * var(--u));
+  font-size: calc(54 * var(--font-u, var(--u)));
   color: var(--co-ink, #fafafa);
   text-align: left;
   top: calc(751 * var(--u));
@@ -1962,7 +1962,7 @@
   line-height: 0;
   left: calc(641 * var(--u));
   font-style: normal;
-  font-size: calc(49 * var(--u));
+  font-size: calc(49 * var(--font-u, var(--u)));
   color: var(--co-ink, #fafafa);
   text-align: left;
   top: calc(640 * var(--u));
@@ -1978,7 +1978,7 @@
   line-height: 0;
   left: calc(1013 * var(--u));
   font-style: normal;
-  font-size: calc(49 * var(--u));
+  font-size: calc(49 * var(--font-u, var(--u)));
   color: var(--co-ink, #fafafa);
   text-align: left;
   top: calc(640 * var(--u));
@@ -1994,24 +1994,24 @@
   line-height: 0;
   left: calc(670.36 * var(--u));
   font-style: normal;
-  font-size: calc(18 * var(--u));
+  font-size: calc(18 * var(--font-u, var(--u)));
   color: var(--co-accent, #ff6767);
   text-align: left;
   top: calc(750 * var(--u));
   white-space: nowrap;
 }
 .ee0a7c1461 {
-  line-height: calc(24 * var(--u));
+  line-height: calc(24 * var(--font-u, var(--u)));
 }
 .e61c392fba {
   word-break: break-word;
   position: absolute;
   font-family: 'Bebas Neue', sans-serif;
   font-weight: 400;
-  line-height: calc(60 * var(--u));
+  line-height: calc(60 * var(--font-u, var(--u)));
   left: calc(22 * var(--u));
   font-style: normal;
-  font-size: calc(62 * var(--u));
+  font-size: calc(62 * var(--font-u, var(--u)));
   color: var(--co-ink, #fafafa);
   top: calc(37 * var(--u));
   white-space: nowrap;
@@ -2021,10 +2021,10 @@
   position: absolute;
   font-family: 'IBM Plex Mono', sans-serif;
   font-weight: 500;
-  line-height: calc(16 * var(--u));
+  line-height: calc(16 * var(--font-u, var(--u)));
   left: calc(22 * var(--u));
   font-style: normal;
-  font-size: calc(12 * var(--u));
+  font-size: calc(12 * var(--font-u, var(--u)));
   color: var(--co-ink, #fafafa);
   top: calc(114 * var(--u));
   white-space: pre;
@@ -2039,7 +2039,7 @@
   line-height: 0;
   left: calc(22 * var(--u));
   font-style: normal;
-  font-size: calc(30 * var(--u));
+  font-size: calc(30 * var(--font-u, var(--u)));
   color: var(--co-ink, #fafafa);
   text-align: left;
   top: calc(470 * var(--u));
@@ -2055,7 +2055,7 @@
   line-height: 0;
   left: calc(22 * var(--u));
   font-style: normal;
-  font-size: calc(31 * var(--u));
+  font-size: calc(31 * var(--font-u, var(--u)));
   color: var(--co-ink, #fafafa);
   text-align: left;
   top: calc(769 * var(--u));
@@ -2071,7 +2071,7 @@
   line-height: 0;
   left: calc(201 * var(--u));
   font-style: normal;
-  font-size: calc(31 * var(--u));
+  font-size: calc(31 * var(--font-u, var(--u)));
   color: var(--co-ink, #fafafa);
   text-align: left;
   top: calc(769 * var(--u));
@@ -2087,14 +2087,14 @@
   line-height: 0;
   left: calc(43.28 * var(--u));
   font-style: normal;
-  font-size: calc(14 * var(--u));
+  font-size: calc(14 * var(--font-u, var(--u)));
   color: var(--co-accent, #ff6767);
   text-align: left;
   top: calc(847 * var(--u));
   white-space: nowrap;
 }
 .e627fa5da0 {
-  line-height: calc(19 * var(--u));
+  line-height: calc(19 * var(--font-u, var(--u)));
 }
 .ef69f2491c {
   background-color: #c80012;
@@ -2108,13 +2108,13 @@
   position: absolute;
   font-family: 'Bebas Neue', sans-serif;
   font-weight: 400;
-  line-height: calc(83 * var(--u));
+  line-height: calc(83 * var(--font-u, var(--u)));
   left: calc(72 * var(--u));
   font-style: normal;
-  font-size: calc(77 * var(--u));
+  font-size: calc(77 * var(--font-u, var(--u)));
   color: white;
   top: calc(46 * var(--u));
-  letter-spacing: calc(-0.77 * var(--u));
+  letter-spacing: calc(-0.77 * var(--font-u, var(--u)));
   white-space: nowrap;
 }
 .ea6f8bcafb {
@@ -2140,10 +2140,10 @@
   position: absolute;
   font-family: 'IBM Plex Mono', sans-serif;
   font-weight: 500;
-  line-height: calc(30 * var(--u));
+  line-height: calc(30 * var(--font-u, var(--u)));
   left: 0;
   font-style: normal;
-  font-size: calc(25 * var(--u));
+  font-size: calc(25 * var(--font-u, var(--u)));
   text-align: left;
   color: white;
   top: calc(21 * var(--u));
@@ -2155,14 +2155,14 @@
   font-family: 'Inter Variable', sans-serif;
   font-weight: 600;
   font-weight: 600;
-  line-height: calc(31 * var(--u));
+  line-height: calc(31 * var(--font-u, var(--u)));
   left: 0;
   font-style: normal;
-  font-size: calc(26 * var(--u));
+  font-size: calc(26 * var(--font-u, var(--u)));
   text-align: left;
   color: white;
   top: calc(74 * var(--u));
-  letter-spacing: calc(-0.78 * var(--u));
+  letter-spacing: calc(-0.78 * var(--font-u, var(--u)));
   white-space: nowrap;
 }
 .e553065ed0 {
@@ -2204,14 +2204,14 @@
   font-family: 'Inter Variable', sans-serif;
   font-weight: 600;
   font-weight: 600;
-  line-height: calc(24 * var(--u));
+  line-height: calc(24 * var(--font-u, var(--u)));
   font-style: normal;
   position: relative;
   flex-shrink: 0;
   color: #101011;
-  font-size: calc(20 * var(--u));
+  font-size: calc(20 * var(--font-u, var(--u)));
   text-align: left;
-  letter-spacing: calc(-0.4 * var(--u));
+  letter-spacing: calc(-0.4 * var(--font-u, var(--u)));
   white-space: nowrap;
 }
 .ebd246fdbd {
@@ -2235,14 +2235,14 @@
   font-family: 'Inter Variable', sans-serif;
   font-weight: 600;
   font-weight: 600;
-  line-height: calc(24 * var(--u));
+  line-height: calc(24 * var(--font-u, var(--u)));
   font-style: normal;
   position: relative;
   flex-shrink: 0;
-  font-size: calc(20 * var(--u));
+  font-size: calc(20 * var(--font-u, var(--u)));
   text-align: left;
   color: white;
-  letter-spacing: calc(-0.4 * var(--u));
+  letter-spacing: calc(-0.4 * var(--font-u, var(--u)));
   white-space: nowrap;
 }
 .e54039b3aa {
@@ -2272,13 +2272,13 @@
   position: absolute;
   font-family: 'Bebas Neue', sans-serif;
   font-weight: 400;
-  line-height: calc(46 * var(--u));
+  line-height: calc(46 * var(--font-u, var(--u)));
   left: calc(22 * var(--u));
   font-style: normal;
-  font-size: calc(43 * var(--u));
+  font-size: calc(43 * var(--font-u, var(--u)));
   color: white;
   top: calc(29 * var(--u));
-  letter-spacing: calc(-0.43 * var(--u));
+  letter-spacing: calc(-0.43 * var(--font-u, var(--u)));
   white-space: nowrap;
 }
 .e155b8a413 {
@@ -2304,10 +2304,10 @@
   position: absolute;
   font-family: 'IBM Plex Mono', sans-serif;
   font-weight: 500;
-  line-height: calc(20 * var(--u));
+  line-height: calc(20 * var(--font-u, var(--u)));
   left: 0;
   font-style: normal;
-  font-size: calc(17 * var(--u));
+  font-size: calc(17 * var(--font-u, var(--u)));
   text-align: left;
   color: white;
   top: calc(42.67 * var(--u));
@@ -2319,14 +2319,14 @@
   font-family: 'Inter Variable', sans-serif;
   font-weight: 600;
   font-weight: 600;
-  line-height: calc(20 * var(--u));
+  line-height: calc(20 * var(--font-u, var(--u)));
   left: calc(42 * var(--u));
   font-style: normal;
-  font-size: calc(17 * var(--u));
+  font-size: calc(17 * var(--font-u, var(--u)));
   text-align: left;
   color: white;
   top: calc(42.67 * var(--u));
-  letter-spacing: calc(-0.51 * var(--u));
+  letter-spacing: calc(-0.51 * var(--font-u, var(--u)));
   white-space: nowrap;
 }
 .e641a0bef2 {
@@ -2335,10 +2335,10 @@
   font-family: 'Inter Variable', sans-serif;
   font-weight: 600;
   font-weight: 600;
-  line-height: calc(22 * var(--u));
+  line-height: calc(22 * var(--font-u, var(--u)));
   left: calc(318 * var(--u));
   font-style: normal;
-  font-size: calc(18 * var(--u));
+  font-size: calc(18 * var(--font-u, var(--u)));
   text-align: left;
   color: white;
   top: calc(42.67 * var(--u));
@@ -2383,14 +2383,14 @@
   font-family: 'Inter Variable', sans-serif;
   font-weight: 600;
   font-weight: 600;
-  line-height: calc(17 * var(--u));
+  line-height: calc(17 * var(--font-u, var(--u)));
   font-style: normal;
   position: relative;
   flex-shrink: 0;
   color: #101011;
-  font-size: calc(14 * var(--u));
+  font-size: calc(14 * var(--font-u, var(--u)));
   text-align: left;
-  letter-spacing: calc(-0.28 * var(--u));
+  letter-spacing: calc(-0.28 * var(--font-u, var(--u)));
   white-space: nowrap;
 }
 .ea3007bbcd {
@@ -2414,14 +2414,14 @@
   font-family: 'Inter Variable', sans-serif;
   font-weight: 600;
   font-weight: 600;
-  line-height: calc(17 * var(--u));
+  line-height: calc(17 * var(--font-u, var(--u)));
   font-style: normal;
   position: relative;
   flex-shrink: 0;
-  font-size: calc(14 * var(--u));
+  font-size: calc(14 * var(--font-u, var(--u)));
   text-align: left;
   color: white;
-  letter-spacing: calc(-0.28 * var(--u));
+  letter-spacing: calc(-0.28 * var(--font-u, var(--u)));
   white-space: nowrap;
 }
 .ee8799809f {
@@ -2546,13 +2546,13 @@
   position: absolute;
   font-family: 'Bebas Neue', sans-serif;
   font-weight: 400;
-  line-height: calc(80 * var(--u));
+  line-height: calc(80 * var(--font-u, var(--u)));
   left: calc(74 * var(--u));
   font-style: normal;
-  font-size: calc(74 * var(--u));
+  font-size: calc(74 * var(--font-u, var(--u)));
   color: white;
   top: calc(56 * var(--u));
-  letter-spacing: calc(-0.74 * var(--u));
+  letter-spacing: calc(-0.74 * var(--font-u, var(--u)));
   white-space: nowrap;
 }
 .e18b7a68ff {
@@ -2560,13 +2560,13 @@
   position: absolute;
   font-family: 'Bebas Neue', sans-serif;
   font-weight: 400;
-  line-height: calc(174 * var(--u));
+  line-height: calc(174 * var(--font-u, var(--u)));
   left: calc(71 * var(--u));
   font-style: normal;
-  font-size: calc(161 * var(--u));
+  font-size: calc(161 * var(--font-u, var(--u)));
   color: white;
   top: calc(139 * var(--u));
-  letter-spacing: calc(-8.05 * var(--u));
+  letter-spacing: calc(-8.05 * var(--font-u, var(--u)));
   white-space: nowrap;
 }
 .ebbe02f4bc {
@@ -2575,13 +2575,13 @@
   font-family: 'Inter Variable', sans-serif;
   font-weight: 500;
   font-weight: 500;
-  line-height: calc(30 * var(--u));
+  line-height: calc(30 * var(--font-u, var(--u)));
   left: calc(74 * var(--u));
   font-style: normal;
-  font-size: calc(25 * var(--u));
+  font-size: calc(25 * var(--font-u, var(--u)));
   color: white;
   top: calc(319 * var(--u));
-  letter-spacing: calc(-0.5 * var(--u));
+  letter-spacing: calc(-0.5 * var(--font-u, var(--u)));
   white-space: nowrap;
 }
 .e75b114984 {
@@ -2603,14 +2603,14 @@
   font-family: 'Inter Variable', sans-serif;
   font-weight: 600;
   font-weight: 600;
-  line-height: calc(25 * var(--u));
+  line-height: calc(25 * var(--font-u, var(--u)));
   font-style: normal;
   position: relative;
   flex-shrink: 0;
-  font-size: calc(21 * var(--u));
+  font-size: calc(21 * var(--font-u, var(--u)));
   text-align: left;
   color: white;
-  letter-spacing: calc(-0.42 * var(--u));
+  letter-spacing: calc(-0.42 * var(--font-u, var(--u)));
   white-space: nowrap;
 }
 .e14c2c00bb {
@@ -2659,7 +2659,7 @@
   line-height: normal;
   left: 0;
   font-style: normal;
-  font-size: calc(22.915 * var(--u));
+  font-size: calc(22.915 * var(--font-u, var(--u)));
   text-align: left;
   color: white;
   top: calc(17 * var(--u));
@@ -2781,13 +2781,13 @@
   position: absolute;
   font-family: 'Bebas Neue', sans-serif;
   font-weight: 400;
-  line-height: calc(48 * var(--u));
+  line-height: calc(48 * var(--font-u, var(--u)));
   left: calc(22 * var(--u));
   font-style: normal;
-  font-size: calc(44 * var(--u));
+  font-size: calc(44 * var(--font-u, var(--u)));
   color: white;
   top: calc(309 * var(--u));
-  letter-spacing: calc(-0.44 * var(--u));
+  letter-spacing: calc(-0.44 * var(--font-u, var(--u)));
   white-space: nowrap;
 }
 .e9d9e73167 {
@@ -2795,13 +2795,13 @@
   position: absolute;
   font-family: 'Bebas Neue', sans-serif;
   font-weight: 400;
-  line-height: calc(94 * var(--u));
+  line-height: calc(94 * var(--font-u, var(--u)));
   left: calc(19 * var(--u));
   font-style: normal;
-  font-size: calc(87 * var(--u));
+  font-size: calc(87 * var(--font-u, var(--u)));
   color: white;
   top: calc(375 * var(--u));
-  letter-spacing: calc(-4.35 * var(--u));
+  letter-spacing: calc(-4.35 * var(--font-u, var(--u)));
   white-space: nowrap;
 }
 .e1b83f9925 {
@@ -2810,13 +2810,13 @@
   font-family: 'Inter Variable', sans-serif;
   font-weight: 500;
   font-weight: 500;
-  line-height: calc(22 * var(--u));
+  line-height: calc(22 * var(--font-u, var(--u)));
   left: calc(22 * var(--u));
   font-style: normal;
-  font-size: calc(18 * var(--u));
+  font-size: calc(18 * var(--font-u, var(--u)));
   color: white;
   top: calc(476 * var(--u));
-  letter-spacing: calc(-0.36 * var(--u));
+  letter-spacing: calc(-0.36 * var(--font-u, var(--u)));
   white-space: nowrap;
 }
 .e43f4c2e6d {
@@ -2879,7 +2879,7 @@
   line-height: normal;
   left: 0;
   font-style: normal;
-  font-size: calc(17.741 * var(--u));
+  font-size: calc(17.741 * var(--font-u, var(--u)));
   text-align: left;
   color: white;
   top: calc(13.5 * var(--u));
@@ -2933,11 +2933,11 @@
   word-break: break-word;
   font-family: 'IBM Plex Mono', sans-serif;
   font-weight: 500;
-  line-height: calc(24 * var(--u));
+  line-height: calc(24 * var(--font-u, var(--u)));
   font-style: normal;
   position: relative;
   flex-shrink: 0;
-  font-size: calc(20 * var(--u));
+  font-size: calc(20 * var(--font-u, var(--u)));
   color: white;
   white-space: pre;
 }
@@ -2946,13 +2946,13 @@
   position: absolute;
   font-family: 'IBM Plex Mono', sans-serif;
   font-weight: 500;
-  line-height: calc(19 * var(--u));
+  line-height: calc(19 * var(--font-u, var(--u)));
   left: calc(747 * var(--u));
   font-style: normal;
-  font-size: calc(16 * var(--u));
+  font-size: calc(16 * var(--font-u, var(--u)));
   color: var(--co-accent, #c80012);
   top: calc(78 * var(--u));
-  letter-spacing: calc(0.16 * var(--u));
+  letter-spacing: calc(0.16 * var(--font-u, var(--u)));
   white-space: pre;
 }
 .e90cf64320 {
@@ -2960,13 +2960,13 @@
   position: absolute;
   font-family: 'Bebas Neue', sans-serif;
   font-weight: 400;
-  line-height: calc(92 * var(--u));
+  line-height: calc(92 * var(--font-u, var(--u)));
   left: calc(746 * var(--u));
   font-style: normal;
-  font-size: calc(85 * var(--u));
+  font-size: calc(85 * var(--font-u, var(--u)));
   color: var(--co-ink, #101011);
   top: calc(119 * var(--u));
-  letter-spacing: calc(-0.85 * var(--u));
+  letter-spacing: calc(-0.85 * var(--font-u, var(--u)));
   white-space: nowrap;
 }
 .e9a9fcf952 {
@@ -2975,13 +2975,13 @@
   font-family: 'Inter Variable', sans-serif;
   font-weight: 700;
   font-weight: 700;
-  line-height: calc(28 * var(--u));
+  line-height: calc(28 * var(--font-u, var(--u)));
   left: calc(747 * var(--u));
   font-style: normal;
-  font-size: calc(23 * var(--u));
+  font-size: calc(23 * var(--font-u, var(--u)));
   color: var(--co-ink, #101011);
   top: calc(222 * var(--u));
-  letter-spacing: calc(-0.46 * var(--u));
+  letter-spacing: calc(-0.46 * var(--font-u, var(--u)));
   white-space: pre;
 }
 .edc62f6d50 {
@@ -2991,13 +2991,13 @@
   font-weight: 400;
   font-weight: 400;
   height: var(--u);
-  line-height: calc(28 * var(--u));
+  line-height: calc(28 * var(--font-u, var(--u)));
   left: calc(747 * var(--u));
   font-style: normal;
-  font-size: calc(21 * var(--u));
+  font-size: calc(21 * var(--font-u, var(--u)));
   color: var(--co-ink, #101011);
   top: calc(276 * var(--u));
-  letter-spacing: calc(-0.21 * var(--u));
+  letter-spacing: calc(-0.21 * var(--font-u, var(--u)));
   width: calc(615 * var(--u));
 }
 .ecfbd22976 {
@@ -3007,13 +3007,13 @@
   font-weight: 400;
   font-weight: 400;
   height: var(--u);
-  line-height: calc(28 * var(--u));
+  line-height: calc(28 * var(--font-u, var(--u)));
   left: calc(747 * var(--u));
   font-style: normal;
-  font-size: calc(21 * var(--u));
+  font-size: calc(21 * var(--font-u, var(--u)));
   color: var(--co-ink, #101011);
   top: calc(384 * var(--u));
-  letter-spacing: calc(-0.21 * var(--u));
+  letter-spacing: calc(-0.21 * var(--font-u, var(--u)));
   width: calc(615 * var(--u));
 }
 .e65e3cfd16 {
@@ -3035,14 +3035,14 @@
   font-family: 'Inter Variable', sans-serif;
   font-weight: 600;
   font-weight: 600;
-  line-height: calc(22 * var(--u));
+  line-height: calc(22 * var(--font-u, var(--u)));
   font-style: normal;
   position: relative;
   flex-shrink: 0;
-  font-size: calc(18 * var(--u));
+  font-size: calc(18 * var(--font-u, var(--u)));
   text-align: left;
   color: white;
-  letter-spacing: calc(-0.36 * var(--u));
+  letter-spacing: calc(-0.36 * var(--font-u, var(--u)));
   white-space: pre;
 }
 .e927dba6d8 {
@@ -3093,11 +3093,11 @@
   word-break: break-word;
   font-family: 'IBM Plex Mono', sans-serif;
   font-weight: 500;
-  line-height: calc(17 * var(--u));
+  line-height: calc(17 * var(--font-u, var(--u)));
   font-style: normal;
   position: relative;
   flex-shrink: 0;
-  font-size: calc(14 * var(--u));
+  font-size: calc(14 * var(--font-u, var(--u)));
   color: white;
   white-space: pre;
 }
@@ -3106,13 +3106,13 @@
   position: absolute;
   font-family: 'IBM Plex Mono', sans-serif;
   font-weight: 500;
-  line-height: calc(14 * var(--u));
+  line-height: calc(14 * var(--font-u, var(--u)));
   left: calc(22 * var(--u));
   font-style: normal;
-  font-size: calc(12 * var(--u));
+  font-size: calc(12 * var(--font-u, var(--u)));
   color: var(--co-accent, #c80012);
   top: calc(355 * var(--u));
-  letter-spacing: calc(0.12 * var(--u));
+  letter-spacing: calc(0.12 * var(--font-u, var(--u)));
   white-space: pre;
 }
 .e5e8fc2586 {
@@ -3120,13 +3120,13 @@
   position: absolute;
   font-family: 'Bebas Neue', sans-serif;
   font-weight: 400;
-  line-height: calc(46 * var(--u));
+  line-height: calc(46 * var(--font-u, var(--u)));
   left: calc(21 * var(--u));
   font-style: normal;
-  font-size: calc(43 * var(--u));
+  font-size: calc(43 * var(--font-u, var(--u)));
   color: var(--co-ink, #101011);
   top: calc(382 * var(--u));
-  letter-spacing: calc(-0.43 * var(--u));
+  letter-spacing: calc(-0.43 * var(--font-u, var(--u)));
   white-space: nowrap;
 }
 .e129c80d86 {
@@ -3135,13 +3135,13 @@
   font-family: 'Inter Variable', sans-serif;
   font-weight: 700;
   font-weight: 700;
-  line-height: calc(19 * var(--u));
+  line-height: calc(19 * var(--font-u, var(--u)));
   left: calc(22 * var(--u));
   font-style: normal;
-  font-size: calc(16 * var(--u));
+  font-size: calc(16 * var(--font-u, var(--u)));
   color: var(--co-ink, #101011);
   top: calc(438 * var(--u));
-  letter-spacing: calc(-0.32 * var(--u));
+  letter-spacing: calc(-0.32 * var(--font-u, var(--u)));
   white-space: pre;
 }
 .e2bf73f0b3 {
@@ -3151,13 +3151,13 @@
   font-weight: 400;
   font-weight: 400;
   height: var(--u);
-  line-height: calc(21 * var(--u));
+  line-height: calc(21 * var(--font-u, var(--u)));
   left: calc(22 * var(--u));
   font-style: normal;
-  font-size: calc(16 * var(--u));
+  font-size: calc(16 * var(--font-u, var(--u)));
   color: var(--co-ink, #101011);
   top: calc(477 * var(--u));
-  letter-spacing: calc(-0.16 * var(--u));
+  letter-spacing: calc(-0.16 * var(--font-u, var(--u)));
   width: calc(346 * var(--u));
 }
 .e9ba6d527c {
@@ -3167,13 +3167,13 @@
   font-weight: 400;
   font-weight: 400;
   height: var(--u);
-  line-height: calc(21 * var(--u));
+  line-height: calc(21 * var(--font-u, var(--u)));
   left: calc(22 * var(--u));
   font-style: normal;
-  font-size: calc(16 * var(--u));
+  font-size: calc(16 * var(--font-u, var(--u)));
   color: var(--co-ink, #101011);
   top: calc(577 * var(--u));
-  letter-spacing: calc(-0.16 * var(--u));
+  letter-spacing: calc(-0.16 * var(--font-u, var(--u)));
   width: calc(346 * var(--u));
 }
 .ef58f856ef {
@@ -3195,14 +3195,14 @@
   font-family: 'Inter Variable', sans-serif;
   font-weight: 600;
   font-weight: 600;
-  line-height: calc(18 * var(--u));
+  line-height: calc(18 * var(--font-u, var(--u)));
   font-style: normal;
   position: relative;
   flex-shrink: 0;
-  font-size: calc(15 * var(--u));
+  font-size: calc(15 * var(--font-u, var(--u)));
   text-align: left;
   color: white;
-  letter-spacing: calc(-0.3 * var(--u));
+  letter-spacing: calc(-0.3 * var(--font-u, var(--u)));
   white-space: pre;
 }
 .e2f17909ad {
@@ -3228,13 +3228,13 @@
   position: absolute;
   font-family: 'IBM Plex Mono', sans-serif;
   font-weight: 500;
-  line-height: calc(19 * var(--u));
+  line-height: calc(19 * var(--font-u, var(--u)));
   left: calc(747 * var(--u));
   font-style: normal;
-  font-size: calc(16 * var(--u));
+  font-size: calc(16 * var(--font-u, var(--u)));
   color: var(--co-accent, #ff6767);
   top: calc(78 * var(--u));
-  letter-spacing: calc(0.16 * var(--u));
+  letter-spacing: calc(0.16 * var(--font-u, var(--u)));
   white-space: pre;
 }
 .e427080720 {
@@ -3242,13 +3242,13 @@
   position: absolute;
   font-family: 'Bebas Neue', sans-serif;
   font-weight: 400;
-  line-height: calc(92 * var(--u));
+  line-height: calc(92 * var(--font-u, var(--u)));
   left: calc(746 * var(--u));
   font-style: normal;
-  font-size: calc(85 * var(--u));
+  font-size: calc(85 * var(--font-u, var(--u)));
   color: var(--co-ink, #fafafa);
   top: calc(119 * var(--u));
-  letter-spacing: calc(-0.85 * var(--u));
+  letter-spacing: calc(-0.85 * var(--font-u, var(--u)));
   white-space: nowrap;
 }
 .e336e31760 {
@@ -3257,13 +3257,13 @@
   font-family: 'Inter Variable', sans-serif;
   font-weight: 700;
   font-weight: 700;
-  line-height: calc(28 * var(--u));
+  line-height: calc(28 * var(--font-u, var(--u)));
   left: calc(747 * var(--u));
   font-style: normal;
-  font-size: calc(23 * var(--u));
+  font-size: calc(23 * var(--font-u, var(--u)));
   color: var(--co-ink, #fafafa);
   top: calc(222 * var(--u));
-  letter-spacing: calc(-0.46 * var(--u));
+  letter-spacing: calc(-0.46 * var(--font-u, var(--u)));
   white-space: pre;
 }
 .efcaf7f406 {
@@ -3273,13 +3273,13 @@
   font-weight: 400;
   font-weight: 400;
   height: var(--u);
-  line-height: calc(28 * var(--u));
+  line-height: calc(28 * var(--font-u, var(--u)));
   left: calc(747 * var(--u));
   font-style: normal;
-  font-size: calc(21 * var(--u));
+  font-size: calc(21 * var(--font-u, var(--u)));
   color: var(--co-ink, #fafafa);
   top: calc(276 * var(--u));
-  letter-spacing: calc(-0.21 * var(--u));
+  letter-spacing: calc(-0.21 * var(--font-u, var(--u)));
   width: calc(615 * var(--u));
 }
 .e767abe0c2 {
@@ -3289,13 +3289,13 @@
   font-weight: 400;
   font-weight: 400;
   height: var(--u);
-  line-height: calc(28 * var(--u));
+  line-height: calc(28 * var(--font-u, var(--u)));
   left: calc(747 * var(--u));
   font-style: normal;
-  font-size: calc(21 * var(--u));
+  font-size: calc(21 * var(--font-u, var(--u)));
   color: var(--co-ink, #fafafa);
   top: calc(384 * var(--u));
-  letter-spacing: calc(-0.21 * var(--u));
+  letter-spacing: calc(-0.21 * var(--font-u, var(--u)));
   width: calc(615 * var(--u));
 }
 .e1e45f44f9 {
@@ -3303,14 +3303,14 @@
   font-family: 'Inter Variable', sans-serif;
   font-weight: 600;
   font-weight: 600;
-  line-height: calc(22 * var(--u));
+  line-height: calc(22 * var(--font-u, var(--u)));
   font-style: normal;
   position: relative;
   flex-shrink: 0;
-  font-size: calc(18 * var(--u));
+  font-size: calc(18 * var(--font-u, var(--u)));
   text-align: left;
   color: white;
-  letter-spacing: calc(-0.36 * var(--u));
+  letter-spacing: calc(-0.36 * var(--font-u, var(--u)));
   white-space: nowrap;
 }
 .e7198ae6f3 {
@@ -3327,13 +3327,13 @@
   position: absolute;
   font-family: 'IBM Plex Mono', sans-serif;
   font-weight: 500;
-  line-height: calc(14 * var(--u));
+  line-height: calc(14 * var(--font-u, var(--u)));
   left: calc(22 * var(--u));
   font-style: normal;
-  font-size: calc(12 * var(--u));
+  font-size: calc(12 * var(--font-u, var(--u)));
   color: var(--co-accent, #ff6767);
   top: calc(355 * var(--u));
-  letter-spacing: calc(0.12 * var(--u));
+  letter-spacing: calc(0.12 * var(--font-u, var(--u)));
   white-space: pre;
 }
 .e8db20ed57 {
@@ -3341,13 +3341,13 @@
   position: absolute;
   font-family: 'Bebas Neue', sans-serif;
   font-weight: 400;
-  line-height: calc(46 * var(--u));
+  line-height: calc(46 * var(--font-u, var(--u)));
   left: calc(21 * var(--u));
   font-style: normal;
-  font-size: calc(43 * var(--u));
+  font-size: calc(43 * var(--font-u, var(--u)));
   color: var(--co-ink, #fafafa);
   top: calc(382 * var(--u));
-  letter-spacing: calc(-0.43 * var(--u));
+  letter-spacing: calc(-0.43 * var(--font-u, var(--u)));
   white-space: nowrap;
 }
 .ed8c0e5ade {
@@ -3356,13 +3356,13 @@
   font-family: 'Inter Variable', sans-serif;
   font-weight: 700;
   font-weight: 700;
-  line-height: calc(19 * var(--u));
+  line-height: calc(19 * var(--font-u, var(--u)));
   left: calc(22 * var(--u));
   font-style: normal;
-  font-size: calc(16 * var(--u));
+  font-size: calc(16 * var(--font-u, var(--u)));
   color: var(--co-ink, #fafafa);
   top: calc(438 * var(--u));
-  letter-spacing: calc(-0.32 * var(--u));
+  letter-spacing: calc(-0.32 * var(--font-u, var(--u)));
   white-space: pre;
 }
 .e29441785c {
@@ -3372,13 +3372,13 @@
   font-weight: 400;
   font-weight: 400;
   height: var(--u);
-  line-height: calc(21 * var(--u));
+  line-height: calc(21 * var(--font-u, var(--u)));
   left: calc(22 * var(--u));
   font-style: normal;
-  font-size: calc(16 * var(--u));
+  font-size: calc(16 * var(--font-u, var(--u)));
   color: var(--co-ink, #fafafa);
   top: calc(477 * var(--u));
-  letter-spacing: calc(-0.16 * var(--u));
+  letter-spacing: calc(-0.16 * var(--font-u, var(--u)));
   width: calc(346 * var(--u));
 }
 .e52cb6988e {
@@ -3388,13 +3388,13 @@
   font-weight: 400;
   font-weight: 400;
   height: var(--u);
-  line-height: calc(21 * var(--u));
+  line-height: calc(21 * var(--font-u, var(--u)));
   left: calc(22 * var(--u));
   font-style: normal;
-  font-size: calc(16 * var(--u));
+  font-size: calc(16 * var(--font-u, var(--u)));
   color: var(--co-ink, #fafafa);
   top: calc(577 * var(--u));
-  letter-spacing: calc(-0.16 * var(--u));
+  letter-spacing: calc(-0.16 * var(--font-u, var(--u)));
   width: calc(346 * var(--u));
 }
 .e621a52360 {
@@ -3402,14 +3402,14 @@
   font-family: 'Inter Variable', sans-serif;
   font-weight: 600;
   font-weight: 600;
-  line-height: calc(18 * var(--u));
+  line-height: calc(18 * var(--font-u, var(--u)));
   font-style: normal;
   position: relative;
   flex-shrink: 0;
-  font-size: calc(15 * var(--u));
+  font-size: calc(15 * var(--font-u, var(--u)));
   text-align: left;
   color: white;
-  letter-spacing: calc(-0.3 * var(--u));
+  letter-spacing: calc(-0.3 * var(--font-u, var(--u)));
   white-space: nowrap;
 }
 .e747d2619e {
@@ -3424,13 +3424,13 @@
   position: absolute;
   font-family: 'IBM Plex Mono', sans-serif;
   font-weight: 500;
-  line-height: calc(22 * var(--u));
+  line-height: calc(22 * var(--font-u, var(--u)));
   left: calc(72 * var(--u));
   font-style: normal;
-  font-size: calc(18 * var(--u));
+  font-size: calc(18 * var(--font-u, var(--u)));
   color: white;
   top: calc(78.5 * var(--u));
-  letter-spacing: calc(0.18 * var(--u));
+  letter-spacing: calc(0.18 * var(--font-u, var(--u)));
   white-space: pre;
 }
 .eecd9b64d7 {
@@ -3438,13 +3438,13 @@
   position: absolute;
   font-family: 'Bebas Neue', sans-serif;
   font-weight: 400;
-  line-height: calc(116 * var(--u));
+  line-height: calc(116 * var(--font-u, var(--u)));
   left: calc(72 * var(--u));
   font-style: normal;
-  font-size: calc(107 * var(--u));
+  font-size: calc(107 * var(--font-u, var(--u)));
   color: white;
   top: calc(120.5 * var(--u));
-  letter-spacing: calc(-1.07 * var(--u));
+  letter-spacing: calc(-1.07 * var(--font-u, var(--u)));
   white-space: nowrap;
 }
 .ed4b650e48 {
@@ -3456,19 +3456,19 @@
   line-height: 0;
   left: calc(72 * var(--u));
   font-style: normal;
-  font-size: calc(21 * var(--u));
+  font-size: calc(21 * var(--font-u, var(--u)));
   color: white;
   top: calc(246.5 * var(--u));
-  letter-spacing: calc(-0.21 * var(--u));
+  letter-spacing: calc(-0.21 * var(--font-u, var(--u)));
   white-space: nowrap;
 }
 .ead17ed70f {
-  line-height: calc(28 * var(--u));
+  line-height: calc(28 * var(--font-u, var(--u)));
   margin-bottom: 0;
   white-space: pre;
 }
 .e63354504e {
-  line-height: calc(28 * var(--u));
+  line-height: calc(28 * var(--font-u, var(--u)));
   white-space: pre;
 }
 .e57172d83f {
@@ -3490,14 +3490,14 @@
   font-family: 'Inter Variable', sans-serif;
   font-weight: 600;
   font-weight: 600;
-  line-height: calc(25 * var(--u));
+  line-height: calc(25 * var(--font-u, var(--u)));
   font-style: normal;
   position: relative;
   flex-shrink: 0;
   color: #101011;
-  font-size: calc(21 * var(--u));
+  font-size: calc(21 * var(--font-u, var(--u)));
   text-align: left;
-  letter-spacing: calc(-0.42 * var(--u));
+  letter-spacing: calc(-0.42 * var(--font-u, var(--u)));
   white-space: nowrap;
 }
 .e4be29c52b {
@@ -3529,14 +3529,14 @@
   font-family: 'Inter Variable', sans-serif;
   font-weight: 600;
   font-weight: 600;
-  line-height: calc(25 * var(--u));
+  line-height: calc(25 * var(--font-u, var(--u)));
   font-style: normal;
   position: relative;
   flex-shrink: 0;
-  font-size: calc(21 * var(--u));
+  font-size: calc(21 * var(--font-u, var(--u)));
   text-align: left;
   color: white;
-  letter-spacing: calc(-0.42 * var(--u));
+  letter-spacing: calc(-0.42 * var(--font-u, var(--u)));
   white-space: pre;
 }
 .ee508b0152 {
@@ -4240,11 +4240,11 @@
   font-family: 'Inter Variable', sans-serif;
   font-weight: 600;
   font-weight: 600;
-  line-height: calc(20 * var(--u));
+  line-height: calc(20 * var(--font-u, var(--u)));
   left: calc(945.77 * var(--u));
   font-style: normal;
   color: #f1f1f4;
-  font-size: calc(17 * var(--u));
+  font-size: calc(17 * var(--font-u, var(--u)));
   text-align: left;
   top: calc(783.81 * var(--u));
   white-space: nowrap;
@@ -4255,11 +4255,11 @@
   font-family: 'Inter Variable', sans-serif;
   font-weight: 600;
   font-weight: 600;
-  line-height: calc(20 * var(--u));
+  line-height: calc(20 * var(--font-u, var(--u)));
   left: calc(689.64 * var(--u));
   font-style: normal;
   color: #f1f1f4;
-  font-size: calc(17 * var(--u));
+  font-size: calc(17 * var(--font-u, var(--u)));
   text-align: left;
   top: calc(1003.09 * var(--u));
   white-space: nowrap;
@@ -4283,10 +4283,10 @@
   font-family: 'Inter Variable', sans-serif;
   font-weight: 600;
   font-weight: 600;
-  line-height: calc(20 * var(--u));
+  line-height: calc(20 * var(--font-u, var(--u)));
   font-style: normal;
   position: relative;
-  font-size: calc(17 * var(--u));
+  font-size: calc(17 * var(--font-u, var(--u)));
   text-align: left;
   color: white;
   white-space: nowrap;
@@ -4306,11 +4306,11 @@
   font-family: 'Inter Variable', sans-serif;
   font-weight: 600;
   font-weight: 600;
-  line-height: calc(19 * var(--u));
+  line-height: calc(19 * var(--font-u, var(--u)));
   font-style: normal;
   position: relative;
   color: #f1f1f4;
-  font-size: calc(16 * var(--u));
+  font-size: calc(16 * var(--font-u, var(--u)));
   text-align: left;
   white-space: nowrap;
 }
@@ -4367,14 +4367,14 @@
   word-break: break-word;
   font-family: 'Bebas Neue', sans-serif;
   font-weight: 400;
-  line-height: calc(43 * var(--u));
+  line-height: calc(43 * var(--font-u, var(--u)));
   font-style: normal;
   position: relative;
   flex-shrink: 0;
-  font-size: calc(36 * var(--u));
+  font-size: calc(36 * var(--font-u, var(--u)));
   text-align: left;
   color: white;
-  letter-spacing: calc(-0.72 * var(--u));
+  letter-spacing: calc(-0.72 * var(--font-u, var(--u)));
   white-space: nowrap;
 }
 .ec1554b12c {
@@ -4395,14 +4395,14 @@
   font-family: 'Inter Variable', sans-serif;
   font-weight: 600;
   font-weight: 600;
-  line-height: calc(22 * var(--u));
+  line-height: calc(22 * var(--font-u, var(--u)));
   font-style: normal;
   position: relative;
   flex-shrink: 0;
   color: #101011;
-  font-size: calc(18 * var(--u));
+  font-size: calc(18 * var(--font-u, var(--u)));
   text-align: left;
-  letter-spacing: calc(-0.36 * var(--u));
+  letter-spacing: calc(-0.36 * var(--font-u, var(--u)));
   white-space: pre;
 }
 .e096e84eb2 {
@@ -4426,13 +4426,13 @@
   position: absolute;
   font-family: 'IBM Plex Mono', sans-serif;
   font-weight: 500;
-  line-height: calc(16 * var(--u));
+  line-height: calc(16 * var(--font-u, var(--u)));
   left: calc(22 * var(--u));
   font-style: normal;
-  font-size: calc(13 * var(--u));
+  font-size: calc(13 * var(--font-u, var(--u)));
   color: white;
   top: calc(220 * var(--u));
-  letter-spacing: calc(0.13 * var(--u));
+  letter-spacing: calc(0.13 * var(--font-u, var(--u)));
   white-space: pre;
 }
 .e7f9f65553 {
@@ -4440,13 +4440,13 @@
   position: absolute;
   font-family: 'Bebas Neue', sans-serif;
   font-weight: 400;
-  line-height: calc(64 * var(--u));
+  line-height: calc(64 * var(--font-u, var(--u)));
   left: calc(22 * var(--u));
   font-style: normal;
-  font-size: calc(59 * var(--u));
+  font-size: calc(59 * var(--font-u, var(--u)));
   color: white;
   top: calc(247 * var(--u));
-  letter-spacing: calc(-0.59 * var(--u));
+  letter-spacing: calc(-0.59 * var(--font-u, var(--u)));
   white-space: nowrap;
 }
 .ed0aedb54a {
@@ -4458,19 +4458,19 @@
   line-height: 0;
   left: calc(22 * var(--u));
   font-style: normal;
-  font-size: calc(16 * var(--u));
+  font-size: calc(16 * var(--font-u, var(--u)));
   color: white;
   top: calc(323 * var(--u));
-  letter-spacing: calc(-0.16 * var(--u));
+  letter-spacing: calc(-0.16 * var(--font-u, var(--u)));
   white-space: nowrap;
 }
 .e97c7652bf {
-  line-height: calc(21 * var(--u));
+  line-height: calc(21 * var(--font-u, var(--u)));
   margin-bottom: 0;
   white-space: pre;
 }
 .efdc0bbca4 {
-  line-height: calc(21 * var(--u));
+  line-height: calc(21 * var(--font-u, var(--u)));
   white-space: pre;
 }
 .e2030b8926 {
@@ -4492,14 +4492,14 @@
   font-family: 'Inter Variable', sans-serif;
   font-weight: 600;
   font-weight: 600;
-  line-height: calc(19 * var(--u));
+  line-height: calc(19 * var(--font-u, var(--u)));
   font-style: normal;
   position: relative;
   flex-shrink: 0;
   color: #101011;
-  font-size: calc(16 * var(--u));
+  font-size: calc(16 * var(--font-u, var(--u)));
   text-align: left;
-  letter-spacing: calc(-0.32 * var(--u));
+  letter-spacing: calc(-0.32 * var(--font-u, var(--u)));
   white-space: nowrap;
 }
 .eb039458e7 {
@@ -4537,14 +4537,14 @@
   font-family: 'Inter Variable', sans-serif;
   font-weight: 600;
   font-weight: 600;
-  line-height: calc(19 * var(--u));
+  line-height: calc(19 * var(--font-u, var(--u)));
   font-style: normal;
   position: relative;
   flex-shrink: 0;
-  font-size: calc(16 * var(--u));
+  font-size: calc(16 * var(--font-u, var(--u)));
   text-align: left;
   color: white;
-  letter-spacing: calc(-0.32 * var(--u));
+  letter-spacing: calc(-0.32 * var(--font-u, var(--u)));
   white-space: pre;
 }
 .e9167616f2 {
@@ -5280,11 +5280,11 @@
   font-family: 'Inter Variable', sans-serif;
   font-weight: 600;
   font-weight: 600;
-  line-height: calc(16 * var(--u));
+  line-height: calc(16 * var(--font-u, var(--u)));
   left: calc(446.6 * var(--u));
   font-style: normal;
   color: #f1f1f4;
-  font-size: calc(13 * var(--u));
+  font-size: calc(13 * var(--font-u, var(--u)));
   text-align: left;
   top: calc(382.24 * var(--u));
   white-space: nowrap;
@@ -5295,11 +5295,11 @@
   font-family: 'Inter Variable', sans-serif;
   font-weight: 600;
   font-weight: 600;
-  line-height: calc(14 * var(--u));
+  line-height: calc(14 * var(--font-u, var(--u)));
   left: calc(334.75 * var(--u));
   font-style: normal;
   color: #f1f1f4;
-  font-size: calc(12 * var(--u));
+  font-size: calc(12 * var(--font-u, var(--u)));
   text-align: left;
   top: calc(491.04 * var(--u));
   white-space: nowrap;
@@ -5319,10 +5319,10 @@
   font-family: 'Inter Variable', sans-serif;
   font-weight: 600;
   font-weight: 600;
-  line-height: calc(16 * var(--u));
+  line-height: calc(16 * var(--font-u, var(--u)));
   font-style: normal;
   position: relative;
-  font-size: calc(13 * var(--u));
+  font-size: calc(13 * var(--font-u, var(--u)));
   text-align: left;
   color: white;
   white-space: nowrap;
@@ -5366,14 +5366,14 @@
   word-break: break-word;
   font-family: 'Bebas Neue', sans-serif;
   font-weight: 400;
-  line-height: calc(26 * var(--u));
+  line-height: calc(26 * var(--font-u, var(--u)));
   font-style: normal;
   position: relative;
   flex-shrink: 0;
-  font-size: calc(22 * var(--u));
+  font-size: calc(22 * var(--font-u, var(--u)));
   text-align: left;
   color: white;
-  letter-spacing: calc(-0.44 * var(--u));
+  letter-spacing: calc(-0.44 * var(--font-u, var(--u)));
   white-space: nowrap;
 }
 .e5e7b02f31 {
@@ -5394,14 +5394,14 @@
   font-family: 'Inter Variable', sans-serif;
   font-weight: 600;
   font-weight: 600;
-  line-height: calc(17 * var(--u));
+  line-height: calc(17 * var(--font-u, var(--u)));
   font-style: normal;
   position: relative;
   flex-shrink: 0;
   color: #101011;
-  font-size: calc(14 * var(--u));
+  font-size: calc(14 * var(--font-u, var(--u)));
   text-align: left;
-  letter-spacing: calc(-0.28 * var(--u));
+  letter-spacing: calc(-0.28 * var(--font-u, var(--u)));
   white-space: pre;
 }
 .e4679b81eb {
@@ -5437,13 +5437,13 @@
   position: absolute;
   font-family: 'Bebas Neue', sans-serif;
   font-weight: 400;
-  line-height: calc(62 * var(--u));
+  line-height: calc(62 * var(--font-u, var(--u)));
   left: calc(72 * var(--u));
   font-style: normal;
-  font-size: calc(57 * var(--u));
+  font-size: calc(57 * var(--font-u, var(--u)));
   color: white;
   top: calc(27 * var(--u));
-  letter-spacing: calc(-0.57 * var(--u));
+  letter-spacing: calc(-0.57 * var(--font-u, var(--u)));
   white-space: nowrap;
 }
 .eda73518b7 {
@@ -5465,14 +5465,14 @@
   font-family: 'Inter Variable', sans-serif;
   font-weight: 600;
   font-weight: 600;
-  line-height: calc(24 * var(--u));
+  line-height: calc(24 * var(--font-u, var(--u)));
   font-style: normal;
   position: relative;
   flex-shrink: 0;
-  font-size: calc(20 * var(--u));
+  font-size: calc(20 * var(--font-u, var(--u)));
   text-align: left;
   color: white;
-  letter-spacing: calc(-0.4 * var(--u));
+  letter-spacing: calc(-0.4 * var(--font-u, var(--u)));
   white-space: pre;
 }
 .ebd094fa10 {
@@ -5499,14 +5499,14 @@
   font-family: 'Inter Variable', sans-serif;
   font-weight: 700;
   font-weight: 700;
-  line-height: calc(26 * var(--u));
+  line-height: calc(26 * var(--font-u, var(--u)));
   left: var(--u);
   font-style: normal;
-  font-size: calc(22 * var(--u));
+  font-size: calc(22 * var(--font-u, var(--u)));
   text-align: left;
   color: white;
   top: calc(21 * var(--u));
-  letter-spacing: calc(-0.66 * var(--u));
+  letter-spacing: calc(-0.66 * var(--font-u, var(--u)));
   white-space: nowrap;
 }
 .e120843903 {
@@ -5515,10 +5515,10 @@
   font-family: 'Inter Variable', sans-serif;
   font-weight: 700;
   font-weight: 700;
-  line-height: calc(26 * var(--u));
+  line-height: calc(26 * var(--font-u, var(--u)));
   left: calc(382 * var(--u));
   font-style: normal;
-  font-size: calc(22 * var(--u));
+  font-size: calc(22 * var(--font-u, var(--u)));
   text-align: left;
   color: white;
   top: calc(19 * var(--u));
@@ -5531,14 +5531,14 @@
   font-weight: 400;
   font-weight: 400;
   height: var(--u);
-  line-height: calc(23 * var(--u));
+  line-height: calc(23 * var(--font-u, var(--u)));
   left: var(--u);
   font-style: normal;
-  font-size: calc(18 * var(--u));
+  font-size: calc(18 * var(--font-u, var(--u)));
   text-align: left;
   color: white;
   top: calc(61 * var(--u));
-  letter-spacing: calc(-0.18 * var(--u));
+  letter-spacing: calc(-0.18 * var(--font-u, var(--u)));
   width: calc(409 * var(--u));
 }
 .eaddbe48b4 {
@@ -5558,14 +5558,14 @@
   font-weight: 400;
   font-weight: 400;
   height: var(--u);
-  line-height: calc(23 * var(--u));
+  line-height: calc(23 * var(--font-u, var(--u)));
   left: calc(28.36 * var(--u));
   font-style: normal;
-  font-size: calc(18 * var(--u));
+  font-size: calc(18 * var(--font-u, var(--u)));
   text-align: left;
   color: white;
   top: calc(61 * var(--u));
-  letter-spacing: calc(-0.18 * var(--u));
+  letter-spacing: calc(-0.18 * var(--font-u, var(--u)));
   width: calc(381.64 * var(--u));
 }
 .ebddf2ef07 {
@@ -5606,13 +5606,13 @@
   position: absolute;
   font-family: 'Bebas Neue', sans-serif;
   font-weight: 400;
-  line-height: calc(40 * var(--u));
+  line-height: calc(40 * var(--font-u, var(--u)));
   left: calc(22 * var(--u));
   font-style: normal;
-  font-size: calc(37 * var(--u));
+  font-size: calc(37 * var(--font-u, var(--u)));
   color: white;
   top: calc(22 * var(--u));
-  letter-spacing: calc(-0.37 * var(--u));
+  letter-spacing: calc(-0.37 * var(--font-u, var(--u)));
   white-space: nowrap;
 }
 .e9b30c3458 {
@@ -5653,14 +5653,14 @@
   font-family: 'Inter Variable', sans-serif;
   font-weight: 700;
   font-weight: 700;
-  line-height: calc(20 * var(--u));
+  line-height: calc(20 * var(--font-u, var(--u)));
   left: var(--u);
   font-style: normal;
-  font-size: calc(17 * var(--u));
+  font-size: calc(17 * var(--font-u, var(--u)));
   text-align: left;
   color: white;
   top: calc(12 * var(--u));
-  letter-spacing: calc(-0.51 * var(--u));
+  letter-spacing: calc(-0.51 * var(--font-u, var(--u)));
   white-space: nowrap;
 }
 .eb99b86743 {
@@ -5669,10 +5669,10 @@
   font-family: 'Inter Variable', sans-serif;
   font-weight: 700;
   font-weight: 700;
-  line-height: calc(22 * var(--u));
+  line-height: calc(22 * var(--font-u, var(--u)));
   left: calc(309 * var(--u));
   font-style: normal;
-  font-size: calc(18 * var(--u));
+  font-size: calc(18 * var(--font-u, var(--u)));
   text-align: left;
   color: white;
   top: calc(10 * var(--u));
@@ -5685,14 +5685,14 @@
   font-weight: 400;
   font-weight: 400;
   height: var(--u);
-  line-height: calc(19 * var(--u));
+  line-height: calc(19 * var(--font-u, var(--u)));
   left: var(--u);
   font-style: normal;
-  font-size: calc(15 * var(--u));
+  font-size: calc(15 * var(--font-u, var(--u)));
   text-align: left;
   color: white;
   top: calc(40 * var(--u));
-  letter-spacing: calc(-0.15 * var(--u));
+  letter-spacing: calc(-0.15 * var(--font-u, var(--u)));
   width: calc(336 * var(--u));
 }
 .ee9b5b7497 {
@@ -5712,14 +5712,14 @@
   font-weight: 400;
   font-weight: 400;
   height: var(--u);
-  line-height: calc(19 * var(--u));
+  line-height: calc(19 * var(--font-u, var(--u)));
   left: calc(23.8 * var(--u));
   font-style: normal;
-  font-size: calc(15 * var(--u));
+  font-size: calc(15 * var(--font-u, var(--u)));
   text-align: left;
   color: white;
   top: calc(40 * var(--u));
-  letter-spacing: calc(-0.15 * var(--u));
+  letter-spacing: calc(-0.15 * var(--font-u, var(--u)));
   width: calc(313.2 * var(--u));
 }
 .e4e44f48d1 {
@@ -5767,13 +5767,13 @@
   position: absolute;
   font-family: 'Bebas Neue', sans-serif;
   font-weight: 400;
-  line-height: calc(92 * var(--u));
+  line-height: calc(92 * var(--font-u, var(--u)));
   left: calc(72 * var(--u));
   font-style: normal;
-  font-size: calc(85 * var(--u));
+  font-size: calc(85 * var(--font-u, var(--u)));
   color: white;
   top: calc(43.5 * var(--u));
-  letter-spacing: calc(-0.85 * var(--u));
+  letter-spacing: calc(-0.85 * var(--font-u, var(--u)));
   white-space: nowrap;
 }
 .e6a34f00f4 {
@@ -5782,13 +5782,13 @@
   font-family: 'Inter Variable', sans-serif;
   font-weight: 500;
   font-weight: 500;
-  line-height: calc(28 * var(--u));
+  line-height: calc(28 * var(--font-u, var(--u)));
   left: calc(72 * var(--u));
   font-style: normal;
-  font-size: calc(23 * var(--u));
+  font-size: calc(23 * var(--font-u, var(--u)));
   color: white;
   top: calc(151.5 * var(--u));
-  letter-spacing: calc(-0.46 * var(--u));
+  letter-spacing: calc(-0.46 * var(--font-u, var(--u)));
   white-space: nowrap;
 }
 .ecc41caf5b {
@@ -5810,14 +5810,14 @@
   font-family: 'Inter Variable', sans-serif;
   font-weight: 700;
   font-weight: 700;
-  line-height: calc(26 * var(--u));
+  line-height: calc(26 * var(--font-u, var(--u)));
   font-style: normal;
   position: relative;
   flex-shrink: 0;
   color: #101011;
-  font-size: calc(22 * var(--u));
+  font-size: calc(22 * var(--font-u, var(--u)));
   text-align: left;
-  letter-spacing: calc(-0.44 * var(--u));
+  letter-spacing: calc(-0.44 * var(--font-u, var(--u)));
   white-space: nowrap;
 }
 .e0904b1ec2 {
@@ -5841,13 +5841,13 @@
   position: absolute;
   font-family: 'Bebas Neue', sans-serif;
   font-weight: 400;
-  line-height: calc(52 * var(--u));
+  line-height: calc(52 * var(--font-u, var(--u)));
   left: calc(22 * var(--u));
   font-style: normal;
-  font-size: calc(48 * var(--u));
+  font-size: calc(48 * var(--font-u, var(--u)));
   color: white;
   top: calc(37 * var(--u));
-  letter-spacing: calc(-0.48 * var(--u));
+  letter-spacing: calc(-0.48 * var(--font-u, var(--u)));
   white-space: nowrap;
 }
 .e1142af7c9 {
@@ -5856,13 +5856,13 @@
   font-family: 'Inter Variable', sans-serif;
   font-weight: 500;
   font-weight: 500;
-  line-height: calc(19 * var(--u));
+  line-height: calc(19 * var(--font-u, var(--u)));
   left: calc(22 * var(--u));
   font-style: normal;
-  font-size: calc(16 * var(--u));
+  font-size: calc(16 * var(--font-u, var(--u)));
   color: white;
   top: calc(100 * var(--u));
-  letter-spacing: calc(-0.32 * var(--u));
+  letter-spacing: calc(-0.32 * var(--font-u, var(--u)));
   white-space: nowrap;
 }
 .e885032b5c {
@@ -5884,14 +5884,14 @@
   font-family: 'Inter Variable', sans-serif;
   font-weight: 700;
   font-weight: 700;
-  line-height: calc(19 * var(--u));
+  line-height: calc(19 * var(--font-u, var(--u)));
   font-style: normal;
   position: relative;
   flex-shrink: 0;
   color: #101011;
-  font-size: calc(16 * var(--u));
+  font-size: calc(16 * var(--font-u, var(--u)));
   text-align: left;
-  letter-spacing: calc(-0.32 * var(--u));
+  letter-spacing: calc(-0.32 * var(--font-u, var(--u)));
   white-space: nowrap;
 }
 .efa20eb679 {
@@ -5925,7 +5925,7 @@
   line-height: normal;
   left: calc(9.5 * var(--u));
   font-style: normal;
-  font-size: calc(34 * var(--u));
+  font-size: calc(34 * var(--font-u, var(--u)));
   color: white;
   top: calc(4.5 * var(--u));
   white-space: nowrap;
@@ -5951,13 +5951,13 @@
   position: relative;
   flex-shrink: 0;
   color: #acaeb4;
-  font-size: calc(14 * var(--u));
+  font-size: calc(14 * var(--font-u, var(--u)));
   text-align: left;
   white-space: nowrap;
 }
 .e43d42ce9c {
   cursor: pointer;
-  line-height: calc(20 * var(--u));
+  line-height: calc(20 * var(--font-u, var(--u)));
 }
 .e2cf762618 {
   height: calc(38 * var(--u));
@@ -6000,13 +6000,13 @@
   word-break: break-word;
   font-family: 'Bebas Neue', sans-serif;
   font-weight: 400;
-  line-height: calc(65 * var(--u));
+  line-height: calc(65 * var(--font-u, var(--u)));
   font-style: normal;
   position: relative;
   flex-shrink: 0;
-  font-size: calc(54 * var(--u));
+  font-size: calc(54 * var(--font-u, var(--u)));
   color: white;
-  letter-spacing: calc(-1.08 * var(--u));
+  letter-spacing: calc(-1.08 * var(--font-u, var(--u)));
   white-space: nowrap;
 }
 .eabf2f133b {
@@ -6020,15 +6020,15 @@
   line-height: 0;
   left: calc(415 * var(--u));
   font-style: normal;
-  font-size: calc(22 * var(--u));
+  font-size: calc(22 * var(--font-u, var(--u)));
   text-align: left;
   color: white;
   top: calc(48 * var(--u));
-  letter-spacing: calc(-0.44 * var(--u));
+  letter-spacing: calc(-0.44 * var(--font-u, var(--u)));
   white-space: nowrap;
 }
 .eb5c94db91 {
-  line-height: calc(26 * var(--u));
+  line-height: calc(26 * var(--font-u, var(--u)));
 }
 .ef53967189 {
   word-break: break-word;
@@ -6041,15 +6041,15 @@
   line-height: 0;
   left: calc(415 * var(--u));
   font-style: normal;
-  font-size: calc(18 * var(--u));
+  font-size: calc(18 * var(--font-u, var(--u)));
   text-align: left;
   color: white;
   top: calc(88 * var(--u));
-  letter-spacing: calc(-0.18 * var(--u));
+  letter-spacing: calc(-0.18 * var(--font-u, var(--u)));
   white-space: nowrap;
 }
 .eb1fd38640 {
-  line-height: calc(24 * var(--u));
+  line-height: calc(24 * var(--font-u, var(--u)));
   margin-bottom: 0;
   white-space: pre;
 }
@@ -6064,11 +6064,11 @@
   line-height: 0;
   left: calc(952.8 * var(--u));
   font-style: normal;
-  font-size: calc(23 * var(--u));
+  font-size: calc(23 * var(--font-u, var(--u)));
   text-align: left;
   color: white;
   top: calc(48 * var(--u));
-  letter-spacing: calc(-0.46 * var(--u));
+  letter-spacing: calc(-0.46 * var(--font-u, var(--u)));
   white-space: nowrap;
 }
 .e9a535fd39 {
@@ -6089,14 +6089,14 @@
   font-family: 'Inter Variable', sans-serif;
   font-weight: 500;
   font-weight: 500;
-  line-height: calc(25 * var(--u));
+  line-height: calc(25 * var(--font-u, var(--u)));
   font-style: normal;
   position: relative;
   flex-shrink: 0;
-  font-size: calc(21 * var(--u));
+  font-size: calc(21 * var(--font-u, var(--u)));
   text-align: left;
   color: white;
-  letter-spacing: calc(-0.42 * var(--u));
+  letter-spacing: calc(-0.42 * var(--font-u, var(--u)));
   white-space: nowrap;
 }
 .e4ebccf1ed {
@@ -6151,14 +6151,14 @@
   font-family: 'Inter Variable', sans-serif;
   font-weight: 500;
   font-weight: 500;
-  line-height: calc(22 * var(--u));
+  line-height: calc(22 * var(--font-u, var(--u)));
   font-style: normal;
   position: relative;
   flex-shrink: 0;
-  font-size: calc(18 * var(--u));
+  font-size: calc(18 * var(--font-u, var(--u)));
   text-align: left;
   color: white;
-  letter-spacing: calc(-0.36 * var(--u));
+  letter-spacing: calc(-0.36 * var(--font-u, var(--u)));
   white-space: nowrap;
 }
 .e527c32d1f {
@@ -6166,10 +6166,10 @@
   position: absolute;
   font-family: 'IBM Plex Mono', sans-serif;
   font-weight: 500;
-  line-height: calc(19 * var(--u));
+  line-height: calc(19 * var(--font-u, var(--u)));
   left: calc(72 * var(--u));
   font-style: normal;
-  font-size: calc(16 * var(--u));
+  font-size: calc(16 * var(--font-u, var(--u)));
   color: white;
   top: calc(234 * var(--u));
   white-space: pre;
@@ -6193,14 +6193,14 @@
   font-family: 'Inter Variable', sans-serif;
   font-weight: 600;
   font-weight: 600;
-  line-height: calc(22 * var(--u));
+  line-height: calc(22 * var(--font-u, var(--u)));
   font-style: normal;
   position: relative;
   flex-shrink: 0;
   color: #101011;
-  font-size: calc(18 * var(--u));
+  font-size: calc(18 * var(--font-u, var(--u)));
   text-align: left;
-  letter-spacing: calc(-0.36 * var(--u));
+  letter-spacing: calc(-0.36 * var(--font-u, var(--u)));
   white-space: nowrap;
 }
 .ebab6f1ef3 {
@@ -6272,7 +6272,7 @@
   position: relative;
   flex-shrink: 0;
   color: #acaeb4;
-  font-size: calc(13 * var(--u));
+  font-size: calc(13 * var(--font-u, var(--u)));
   text-align: left;
   white-space: nowrap;
 }
@@ -6292,7 +6292,7 @@
   position: relative;
   flex-shrink: 0;
   color: #f7f7f3;
-  font-size: calc(13 * var(--u));
+  font-size: calc(13 * var(--font-u, var(--u)));
   text-align: left;
   white-space: nowrap;
 }
@@ -6326,13 +6326,13 @@
   word-break: break-word;
   font-family: 'Bebas Neue', sans-serif;
   font-weight: 400;
-  line-height: calc(43 * var(--u));
+  line-height: calc(43 * var(--font-u, var(--u)));
   font-style: normal;
   position: relative;
   flex-shrink: 0;
-  font-size: calc(36 * var(--u));
+  font-size: calc(36 * var(--font-u, var(--u)));
   color: white;
-  letter-spacing: calc(-0.72 * var(--u));
+  letter-spacing: calc(-0.72 * var(--font-u, var(--u)));
   white-space: nowrap;
 }
 .e212dccd05 {
@@ -6346,15 +6346,15 @@
   line-height: 0;
   left: calc(22 * var(--u));
   font-style: normal;
-  font-size: calc(18 * var(--u));
+  font-size: calc(18 * var(--font-u, var(--u)));
   text-align: left;
   color: white;
   top: calc(100 * var(--u));
-  letter-spacing: calc(-0.36 * var(--u));
+  letter-spacing: calc(-0.36 * var(--font-u, var(--u)));
   white-space: nowrap;
 }
 .e7ebf03bbd {
-  line-height: calc(22 * var(--u));
+  line-height: calc(22 * var(--font-u, var(--u)));
 }
 .e85c8e51e1 {
   word-break: break-word;
@@ -6367,20 +6367,20 @@
   line-height: 0;
   left: calc(22 * var(--u));
   font-style: normal;
-  font-size: calc(15 * var(--u));
+  font-size: calc(15 * var(--font-u, var(--u)));
   text-align: left;
   color: white;
   top: calc(131 * var(--u));
-  letter-spacing: calc(-0.15 * var(--u));
+  letter-spacing: calc(-0.15 * var(--font-u, var(--u)));
   white-space: nowrap;
 }
 .e39c2b7646 {
-  line-height: calc(20 * var(--u));
+  line-height: calc(20 * var(--font-u, var(--u)));
   margin-bottom: 0;
   white-space: pre;
 }
 .e6370197f3 {
-  line-height: calc(20 * var(--u));
+  line-height: calc(20 * var(--font-u, var(--u)));
   white-space: pre;
 }
 .e4b0b8fa94 {
@@ -6394,11 +6394,11 @@
   line-height: 0;
   left: calc(47.57 * var(--u));
   font-style: normal;
-  font-size: calc(17 * var(--u));
+  font-size: calc(17 * var(--font-u, var(--u)));
   text-align: left;
   color: white;
   top: calc(201 * var(--u));
-  letter-spacing: calc(-0.34 * var(--u));
+  letter-spacing: calc(-0.34 * var(--font-u, var(--u)));
   white-space: nowrap;
 }
 .e26683ab97 {
@@ -6419,14 +6419,14 @@
   font-family: 'Inter Variable', sans-serif;
   font-weight: 500;
   font-weight: 500;
-  line-height: calc(17 * var(--u));
+  line-height: calc(17 * var(--font-u, var(--u)));
   font-style: normal;
   position: relative;
   flex-shrink: 0;
-  font-size: calc(14 * var(--u));
+  font-size: calc(14 * var(--font-u, var(--u)));
   text-align: left;
   color: white;
-  letter-spacing: calc(-0.28 * var(--u));
+  letter-spacing: calc(-0.28 * var(--font-u, var(--u)));
   white-space: nowrap;
 }
 .e19962c8f7 {
@@ -6481,14 +6481,14 @@
   font-family: 'Inter Variable', sans-serif;
   font-weight: 500;
   font-weight: 500;
-  line-height: calc(18 * var(--u));
+  line-height: calc(18 * var(--font-u, var(--u)));
   font-style: normal;
   position: relative;
   flex-shrink: 0;
-  font-size: calc(15 * var(--u));
+  font-size: calc(15 * var(--font-u, var(--u)));
   text-align: left;
   color: white;
-  letter-spacing: calc(-0.3 * var(--u));
+  letter-spacing: calc(-0.3 * var(--font-u, var(--u)));
   white-space: nowrap;
 }
 .ebff5c2cc3 {
@@ -6496,10 +6496,10 @@
   position: absolute;
   font-family: 'IBM Plex Mono', sans-serif;
   font-weight: 500;
-  line-height: calc(16 * var(--u));
+  line-height: calc(16 * var(--font-u, var(--u)));
   left: calc(22 * var(--u));
   font-style: normal;
-  font-size: calc(13 * var(--u));
+  font-size: calc(13 * var(--font-u, var(--u)));
   color: white;
   top: calc(363 * var(--u));
   white-space: pre;
@@ -6602,13 +6602,13 @@
   position: absolute;
   font-family: 'Bebas Neue', sans-serif;
   font-weight: 400;
-  line-height: calc(101.793 * var(--u));
+  line-height: calc(101.793 * var(--font-u, var(--u)));
   left: calc(13.66 * var(--u));
   font-style: normal;
-  font-size: calc(95.586 * var(--u));
+  font-size: calc(95.586 * var(--font-u, var(--u)));
   color: white;
   top: calc(15.25 * var(--u));
-  letter-spacing: calc(-1.9117 * var(--u));
+  letter-spacing: calc(-1.9117 * var(--font-u, var(--u)));
   white-space: nowrap;
 }
 .ee6a874d24 {
@@ -6664,13 +6664,13 @@
   position: absolute;
   font-family: 'Bebas Neue', sans-serif;
   font-weight: 400;
-  line-height: calc(80.69 * var(--u));
+  line-height: calc(80.69 * var(--font-u, var(--u)));
   left: calc(13.66 * var(--u));
   font-style: normal;
-  font-size: calc(75.724 * var(--u));
+  font-size: calc(75.724 * var(--font-u, var(--u)));
   color: white;
   top: calc(25.08 * var(--u));
-  letter-spacing: calc(-1.5145 * var(--u));
+  letter-spacing: calc(-1.5145 * var(--font-u, var(--u)));
   white-space: nowrap;
 }
 .e5541fc05b {
@@ -6698,13 +6698,13 @@
   font-family: 'Inter Variable', sans-serif;
   font-weight: 700;
   font-weight: 700;
-  line-height: calc(26.069 * var(--u));
+  line-height: calc(26.069 * var(--font-u, var(--u)));
   font-style: normal;
   position: relative;
   flex-shrink: 0;
-  font-size: calc(22.345 * var(--u));
+  font-size: calc(22.345 * var(--font-u, var(--u)));
   color: white;
-  letter-spacing: calc(-0.4469 * var(--u));
+  letter-spacing: calc(-0.4469 * var(--font-u, var(--u)));
   white-space: nowrap;
 }
 .e22a76dec4 {
@@ -6921,13 +6921,13 @@
   position: absolute;
   font-family: 'Bebas Neue', sans-serif;
   font-weight: 400;
-  line-height: calc(54 * var(--u));
+  line-height: calc(54 * var(--font-u, var(--u)));
   left: calc(11 * var(--u));
   font-style: normal;
-  font-size: calc(50 * var(--u));
+  font-size: calc(50 * var(--font-u, var(--u)));
   color: white;
   top: calc(9.85 * var(--u));
-  letter-spacing: calc(-1 * var(--u));
+  letter-spacing: calc(-1 * var(--font-u, var(--u)));
   white-space: nowrap;
 }
 .e4aa34da08 {
@@ -6983,13 +6983,13 @@
   position: absolute;
   font-family: 'Bebas Neue', sans-serif;
   font-weight: 400;
-  line-height: calc(41 * var(--u));
+  line-height: calc(41 * var(--font-u, var(--u)));
   left: calc(11 * var(--u));
   font-style: normal;
-  font-size: calc(38 * var(--u));
+  font-size: calc(38 * var(--font-u, var(--u)));
   color: white;
   top: calc(15.79 * var(--u));
-  letter-spacing: calc(-0.76 * var(--u));
+  letter-spacing: calc(-0.76 * var(--font-u, var(--u)));
   white-space: nowrap;
 }
 .e25b7d4b0c {
@@ -7010,13 +7010,13 @@
   font-family: 'Inter Variable', sans-serif;
   font-weight: 700;
   font-weight: 700;
-  line-height: calc(18 * var(--u));
+  line-height: calc(18 * var(--font-u, var(--u)));
   font-style: normal;
   position: relative;
   flex-shrink: 0;
-  font-size: calc(15 * var(--u));
+  font-size: calc(15 * var(--font-u, var(--u)));
   color: white;
-  letter-spacing: calc(-0.3 * var(--u));
+  letter-spacing: calc(-0.3 * var(--font-u, var(--u)));
   white-space: nowrap;
 }
 .e7911d791c {
@@ -7153,14 +7153,14 @@
   position: absolute;
   font-family: 'Bebas Neue', sans-serif;
   font-weight: 400;
-  line-height: calc(19.6 * var(--u));
+  line-height: calc(19.6 * var(--font-u, var(--u)));
   left: calc(25.48 * var(--u));
   font-style: normal;
-  font-size: calc(16.66 * var(--u));
+  font-size: calc(16.66 * var(--font-u, var(--u)));
   text-align: left;
   color: white;
   top: calc(11.76 * var(--u));
-  letter-spacing: calc(-0.3332 * var(--u));
+  letter-spacing: calc(-0.3332 * var(--font-u, var(--u)));
   white-space: nowrap;
 }
 .ec6c31720c {

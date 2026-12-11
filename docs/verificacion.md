@@ -25,7 +25,7 @@ Las coincidencias de tamaño no garantizan igualdad de píxeles. Los glifos diag
 
 ## Pruebas funcionales
 
-Se comprobaron la compilación de producción, TypeScript, ESLint, las reglas de dependencia del monorepo, cinco pruebas del dominio y 48 pruebas de navegador. Las pruebas de navegador cubren 21 resoluciones, navegación y foco, cambio de apariencia, selección de marcas, consultas mayoristas y de proveedores, filtrado, persistencia del carrito y cierre de una compra de demostración.
+Se comprobaron la compilación de producción, TypeScript, ESLint, las reglas de dependencia del monorepo, cinco pruebas del dominio y 51 pruebas de navegador. La matriz responsive incluye 21 resoluciones. Las pruebas también cubren navegación y foco, cambio de apariencia, selección de marcas, consultas mayoristas y de proveedores, filtrado, persistencia del carrito y cierre de una compra de demostración.
 
 ## Resoluciones y controles de Git
 
@@ -36,9 +36,22 @@ Se comprobaron la compilación de producción, TypeScript, ESLint, las reglas de
 | Escritorio  | [1366 × 768](responsive/portada-1366x768.jpg) · [1440 × 900](responsive/portada-1440x900.jpg)     |
 | Ultrawide   | [2560 × 1080](responsive/portada-2560x1080.jpg) · [3440 × 1440](responsive/portada-3440x1440.jpg) |
 
-La regresión cubre el encuadre de la primera campaña, la legibilidad y el tamaño de su acción, la apertura del menú, las tarjetas del catálogo y el desplazamiento horizontal. Se recorren también carrito, entrega y pago en cuatro tamaños. Las 48 pruebas se ejecutaron contra la compilación local de producción. También se comprobó el selector y la vista ultrawide contra el servidor de desarrollo.
+La regresión cubre el encuadre de la primera campaña, la legibilidad y el tamaño de su acción, la apertura del menú, las tarjetas del catálogo y el desplazamiento horizontal. Se recorren también carrito, entrega y pago en cuatro tamaños. Las 51 pruebas se ejecutaron contra la compilación local de producción. También se repitieron las tres pruebas de tipografía contra el servidor de desarrollo.
 
 Para regenerar las capturas de resolución con el sitio en ejecución, usa `node scripts/capture-responsive.mjs`. La comprobación de Husky se hizo en un repositorio temporal. Un commit de prueba guardó un archivo ya formateado y otro se rechazó al introducir una sentencia `debugger`.
+
+## Tipografía en escritorio y ultrawide
+
+El tamaño de referencia es el escritorio de 1440 × 900. En ventanas más anchas, las medidas de las fotografías, el mapa y las columnas son independientes del tamaño del texto. La portada puede reducir el título si hay poca altura. El zoom del navegador permanece disponible.
+
+| Texto                  | Anterior en 2560 × 1440 | Actual en 2560 × 1440 | Actual en 4096 × 1152 |
+| ---------------------- | ----------------------: | --------------------: | --------------------: |
+| «TIENDA.»              |                  325 px |                208 px |                208 px |
+| Descripción de portada |                   27 px |                 18 px |                 18 px |
+| Párrafos de historia   |                   25 px |                 18 px |                 18 px |
+| Horario del local      |                   33 px |                 21 px |                 21 px |
+
+[Comparar la portada antes y después a 3440 × 1440](responsive/antes-y-despues-3440.jpg).
 
 ## Composición panorámica
 

@@ -35,7 +35,7 @@ export function Campaign() {
   const { language } = usePreferences();
   const t = copy[language ?? 'es'];
   return (
-    <div className="campaign" data-name="Campaña / Compra por volumen">
+    <div className="campaign" lang={language ?? 'es'} data-name="Campaña / Compra por volumen">
       <div className="campaign-copy">
         <p className="campaign-eyebrow">{t.eyebrow}</p>
         <h2 className="campaign-heading">
@@ -63,7 +63,7 @@ export function Campaign() {
           alt=""
           width={1200}
           height={800}
-          sizes="(min-width: 1441px) min(51vw, 1873px), (max-width: 559px) 100vw, 58vw"
+          sizes="(min-width: 1441px) min(57vw, 2090px), (max-width: 559px) 100vw, 58vw"
           unoptimized
           fetchPriority="high"
           loading="eager"

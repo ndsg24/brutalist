@@ -18,22 +18,23 @@
     padding-inline: clamp(38px, 2.2vw, 80px);
   }
   .campaign {
-    grid-template-columns: 42.64% minmax(0, 1fr);
+    --type-unit: min(0.0625rem, calc(100cqh / 816));
+    grid-template-columns: min(42.64%, max(36%, 38rem)) minmax(0, 1fr);
   }
   .campaign-copy {
-    padding-inline: clamp(50px, 3.2cqw, 86px) 28px;
-  }
-  .campaign-heading span:first-child {
-    font-size: clamp(110px, calc(160 * var(--type-unit)), 272px);
-  }
-  .campaign-heading span:last-child {
-    font-size: clamp(138px, calc(208 * var(--type-unit)), 352px);
+    container-type: inline-size;
+    width: min(100%, 42rem);
+    justify-self: center;
+    padding-inline: clamp(28px, 2.5cqw, 64px) 20px;
   }
   .campaign-heading {
-    margin-left: -0.55cqw;
+    margin-left: -0.625rem;
+  }
+  .campaign:lang(en) .campaign-heading span:first-child {
+    font-size: min(calc(160 * var(--type-unit)), 25cqw);
   }
   .campaign-description {
-    font-size: clamp(18px, calc(21 * var(--type-unit)), 27px);
+    font-size: 1.125rem;
     max-width: 39ch;
   }
   .campaign-action {
@@ -42,7 +43,7 @@
   .campaign-stamp {
     right: 5.7%;
     bottom: 11%;
-    font-size: clamp(54px, calc(74 * var(--type-unit)), 112px);
+    font-size: clamp(2.5rem, calc(74 * var(--type-unit)), 4.625rem);
   }
   .campaign-photo {
     background: #cf061e;
@@ -112,8 +113,18 @@
   :is(#novedades, #preguntas, #proveedores, #contacto, #tienda, #marcas) .editorial-frame {
     width: var(--details-width);
   }
+  .editorial .desktop-art {
+    --font-u: 0.0625rem;
+  }
+  :is(#proveedores, #contacto, #novedades) .editorial-frame {
+    width: min(var(--spread), 1728px);
+  }
+  #marcas .desktop-art [data-name='Titular'] + p {
+    top: calc(170 * var(--u) + 14rem);
+    max-width: 32ch;
+  }
   .menu-board {
-    width: min(90vw, 1600px);
+    width: min(90vw, 1440px);
   }
 }
 @media (min-width: 3560px) and (min-aspect-ratio: 3/1) {
