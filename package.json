@@ -28,9 +28,12 @@
     "check": "npm run format:check && npm run lint && npm run typecheck && npm run arch && npm test",
     "build:pages": "node scripts/pages/build.mjs",
     "preview:pages": "node scripts/pages/preview.mjs",
-    "test:pages": "playwright test --config scripts/pages/playwright.config.ts"
+    "test:pages": "playwright test --config scripts/pages/playwright.config.ts",
+    "lint:commits": "commitlint --to HEAD --strict"
   },
   "devDependencies": {
+    "@commitlint/cli": "^21.3.0",
+    "@commitlint/config-conventional": "^21.3.0",
     "@playwright/test": "^1.66.0",
     "@types/node": "^22.20.8",
     "@types/react": "^19.3.3",
@@ -42,5 +45,10 @@
     "lint-staged": "^16.4.0",
     "prettier": "^3.10.2",
     "typescript": "5.9"
+  },
+  "commitlint": {
+    "extends": [
+      "@commitlint/config-conventional"
+    ]
   }
 }

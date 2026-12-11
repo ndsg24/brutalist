@@ -1,0 +1,2 @@
+. "$(dirname "$0")/node-env.sh"
+commitlint --edit "$1"
