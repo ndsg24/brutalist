@@ -1,11 +1,8 @@
+import { Campaign, EnglishCampaign, PortugueseCampaign } from './campaign';
 import DesktopHeader from './art/DesktopHeader';
 import MobileHeader from './art/MobileHeader';
 import DesktopDarkHeader from './art/DesktopDarkHeader';
 import MobileDarkHeader from './art/MobileDarkHeader';
-import DesktopCampaign from './art/DesktopCampaign';
-import MobileCampaign from './art/MobileCampaign';
-import DesktopDarkCampaign from './art/DesktopDarkCampaign';
-import MobileDarkCampaign from './art/MobileDarkCampaign';
 import DesktopCatalogRibbon from './art/DesktopCatalogRibbon';
 import MobileCatalogRibbon from './art/MobileCatalogRibbon';
 import DesktopDarkCatalogRibbon from './art/DesktopDarkCatalogRibbon';
@@ -59,7 +56,7 @@ export const sections = [
     label: 'Campaña / Compra por volumen',
     desktopHeight: 816,
     mobileHeight: 782,
-    variants: [DesktopCampaign, MobileCampaign, DesktopDarkCampaign, MobileDarkCampaign],
+    variants: [Campaign, Campaign, EnglishCampaign, PortugueseCampaign],
   },
   {
     id: 'novedades',

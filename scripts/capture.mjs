@@ -37,7 +37,11 @@ try {
         await page.locator('[data-theme="' + theme + '"]').waitFor();
         await page.evaluate(async () => {
           await document.fonts.ready;
-          await Promise.all(Array.from(document.images, (x) => x.decode().catch(() => {})));
+          const visibleImages = [...document.images].filter(
+            (image) => image.getClientRects().length,
+          );
+          for (const image of visibleImages) image.loading = 'eager';
+          await Promise.all(visibleImages.map((image) => image.decode()));
         });
         await page.screenshot({
           path:

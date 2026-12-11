@@ -1,0 +1,186 @@
+/* The photo takes the remaining space. Text and actions retain their own reading sizes. */
+#campana .art {
+  height: min(clamp(430px, 56.6667cqw, 900px), max(315px, calc(100svh - var(--masthead-height))));
+  container-type: size;
+}
+.campaign {
+  --type-unit: min(calc(100cqw / 1440), calc(100cqh / 816));
+  height: 100%;
+  display: grid;
+  grid-template-columns: 42.64% minmax(0, 1fr);
+  color: #fff;
+  background: #c00000;
+}
+.campaign-copy {
+  min-width: 0;
+  display: flex;
+  flex-flow: column;
+  align-items: flex-start;
+  justify-content: center;
+  padding-inline: clamp(20px, 4.98cqw, 80px) clamp(14px, 2cqw, 32px);
+  z-index: 1;
+}
+.campaign-eyebrow {
+  font:
+    500 clamp(12px, calc(16 * var(--type-unit)), 18px)/1.375 'IBM Plex Mono',
+    monospace;
+  white-space: pre-wrap;
+}
+.campaign-heading {
+  margin: calc(33 * var(--type-unit)) 0 0 max(-0.76cqw, -12px);
+  font-family: 'Bebas Neue', sans-serif;
+  font-weight: 400;
+}
+.campaign-heading span {
+  display: block;
+}
+.campaign-heading span:first-child {
+  font-size: clamp(54px, calc(160 * var(--type-unit)), 178px);
+  line-height: 0.968;
+}
+.campaign-heading span:last-child {
+  margin-top: calc(16 * var(--type-unit));
+  font-size: clamp(67px, calc(208 * var(--type-unit)), 230px);
+  line-height: 0.971;
+}
+.campaign-description {
+  margin-top: calc(34 * var(--type-unit));
+  font-weight: 600;
+  font-size: clamp(14px, calc(21 * var(--type-unit)), 24px);
+  line-height: 1.43;
+}
+.campaign-description span {
+  display: block;
+}
+.campaign-action {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  max-width: 100%;
+  min-height: 44px;
+  margin-top: calc(44 * var(--type-unit));
+  padding: clamp(10px, calc(18 * var(--type-unit)), 20px) clamp(12px, 1.15cqw, 20px)
+    clamp(10px, calc(18 * var(--type-unit)), 20px) 5px;
+  background: #090909;
+  color: white;
+  font-weight: 700;
+  font-size: clamp(14px, calc(16 * var(--type-unit)), 18px);
+  line-height: 1.25;
+}
+.campaign-action img {
+  width: 1.125em;
+  height: auto;
+}
+.campaign-photo {
+  position: relative;
+  min-width: 0;
+  min-height: 0;
+}
+.campaign-photo img {
+  object-fit: cover;
+  object-position: center;
+}
+.campaign-stamp {
+  position: absolute;
+  right: 8%;
+  bottom: 13.5%;
+  display: inline-flex;
+  gap: 0.32em;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 44px;
+  padding: 0.12em 0.29em 0.1em;
+  rotate: -8deg;
+  font:
+    400 clamp(28px, calc(74 * var(--type-unit)), 82px)/1 'Bebas Neue',
+    sans-serif;
+  background: var(--co-base);
+  color: var(--co-ink);
+  white-space: nowrap;
+}
+.campaign-stamp span {
+  font:
+    700 0.61em/1 'Inter Variable',
+    sans-serif;
+  color: var(--co-accent);
+}
+@media (max-width: 559px) {
+  #campana .art {
+    height: min(clamp(602px, 200.513cqw, 860px), max(480px, calc(100svh - var(--masthead-height))));
+  }
+  .campaign {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto minmax(0, 1fr);
+  }
+  .campaign-copy {
+    justify-content: flex-start;
+    padding: clamp(16px, 3.318svh, 28px) clamp(16px, 5.64cqw, 27px) 0;
+  }
+  .campaign-eyebrow {
+    font-size: clamp(12px, 3.333cqw, 14px);
+    line-height: 1.385;
+  }
+  .campaign-heading {
+    margin: clamp(12px, 2.84svh, 24px) 0 0 -3px;
+  }
+  .campaign-heading span:first-child {
+    font-size: clamp(52px, min(21.7cqw, 10.03svh), 98px);
+  }
+  .campaign-heading span:last-child {
+    margin: 0;
+    font-size: clamp(62px, min(26.15cqw, 12.09svh), 118px);
+  }
+  .campaign-description {
+    font-size: clamp(14px, 3.846cqw, 16px);
+    line-height: 1.4;
+    margin-top: clamp(7px, 1.68svh, 14px);
+  }
+  .campaign-description span {
+    display: none;
+  }
+  .campaign-action {
+    margin-top: clamp(10px, 2.49svh, 21px);
+    font-size: clamp(14px, 4.103cqw, 16px);
+    padding: clamp(11px, 2.13svh, 18px) 16px clamp(11px, 2.13svh, 18px) 5px;
+  }
+  .campaign-photo {
+    margin-top: -21px;
+  }
+  .campaign-stamp {
+    font-size: clamp(30px, 10cqw, 46px);
+    right: 3.1%;
+    bottom: 8.2%;
+    gap: 0.55em;
+    padding: 0.18em 0.35em;
+  }
+}
+@media (min-width: 560px) and (max-width: 850px) {
+  .campaign {
+    grid-template-columns: 46% minmax(0, 1fr);
+  }
+  .campaign-copy {
+    padding-inline: clamp(16px, 3cqw, 28px);
+  }
+}
+
+@media (min-width: 1601px) {
+  #campana .editorial-frame {
+    width: 100%;
+  }
+  #campana .art {
+    height: min(1180px, calc(100svh - var(--masthead-height)));
+  }
+  .campaign-copy {
+    padding-inline-start: max(5cqw, calc((100cqw - 1760px) / 2 + 72px));
+  }
+  .campaign-photo {
+    background: linear-gradient(#ce041e, #cf001a 54%, #ce0823);
+  }
+  .campaign-photo img {
+    object-fit: contain;
+  }
+  .campaign-stamp {
+    right: clamp(32px, 7cqw, 300px);
+    bottom: 12%;
+  }
+}

@@ -1,0 +1,217 @@
+/* Frame units belong to the editorial composition, independently of the monitor. */
+.editorial {
+  --masthead-height: clamp(64px, 5.83333vw, 93.333px);
+}
+.editorial-frame,
+.menu-board {
+  width: min(100%, 1600px);
+  margin-inline: auto;
+  container-type: inline-size;
+}
+.editorial-section {
+  min-width: 0;
+}
+#inicio,
+#novedades,
+#tienda,
+#preguntas,
+#contacto {
+  background: #101011;
+}
+#campana {
+  background: #c00000;
+}
+#marcas {
+  background: #101011;
+}
+#como-comprar,
+#comunidad,
+#proveedores {
+  background: #c80012;
+}
+@media (max-width: 1099px) {
+  .editorial {
+    --masthead-height: 62px;
+  }
+  #inicio .desktop-art {
+    display: none;
+  }
+  #inicio .mobile-art {
+    display: block;
+    --u: 1px;
+    height: var(--masthead-height);
+  }
+  #inicio [data-name='Barra / Maximalista'] {
+    width: 100%;
+  }
+  #inicio [data-name='Abrir menú'] {
+    left: auto;
+    right: 14px;
+    min-width: 44px;
+    min-height: 44px;
+    top: 9px;
+  }
+}
+@media (min-width: 1100px) and (max-width: 1199px) {
+  #inicio .desktop-art {
+    height: var(--masthead-height);
+  }
+  #inicio [data-name='Barra / Maximalista'] {
+    height: 100%;
+  }
+}
+@media (min-width: 560px) {
+  #campana .desktop-art {
+    display: block;
+  }
+  #campana .mobile-art {
+    display: none;
+  }
+}
+
+/* Between the phone and desktop artboards, pair related features across columns.
+   Each illustration measures its own column rather than the whole viewport. */
+@media (min-width: 700px) and (max-width: 1099px) {
+  main.editorial {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .editorial-section {
+    grid-column: 1 / -1;
+  }
+  :is(#marcas, #lineas, #comunidad, #historia, #tienda, #preguntas, #proveedores, #contacto) {
+    grid-column: span 1;
+    align-content: center;
+  }
+  :is(#marcas, #lineas, #comunidad, #historia, #tienda, #preguntas, #proveedores, #contacto)
+    .desktop-art {
+    display: none;
+  }
+  :is(#marcas, #lineas, #comunidad, #historia, #tienda, #preguntas, #proveedores, #contacto)
+    .mobile-art {
+    display: block;
+  }
+}
+@media (min-width: 560px) and (max-width: 699px) {
+  :is(#marcas, #lineas, #comunidad, #historia, #tienda, #preguntas, #proveedores, #contacto)
+    .editorial-frame {
+    max-width: 520px;
+  }
+}
+@media (min-width: 560px) and (max-width: 1099px) {
+  #como-comprar .desktop-art {
+    display: none;
+  }
+  #como-comprar .mobile-art {
+    display: block;
+    --u: 1px;
+    height: auto;
+  }
+  #como-comprar .mobile-art [data-name*='Cómo comprar'][data-name*='Móvil'] {
+    position: relative;
+    inset: auto;
+    width: 100%;
+    height: auto;
+    padding: clamp(24px, 3.3vw, 40px);
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 18px 12px;
+  }
+  #como-comprar .mobile-art [data-name*='Móvil'] > * {
+    position: static;
+    width: auto;
+    height: auto;
+    white-space: normal;
+  }
+  #como-comprar .mobile-art [data-name*='Móvil'] > p {
+    grid-column: 1/-1;
+    font-size: clamp(32px, 5vw, 52px);
+    line-height: 1;
+  }
+  #como-comprar .mobile-art [data-name^='Paso'] {
+    grid-column: span 2;
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+    text-align: left;
+    border-top: 2px solid white;
+    padding-block: 14px;
+  }
+  #como-comprar [data-name^='Paso'] [data-name='Filete'] {
+    display: none;
+  }
+  #como-comprar .mobile-art [data-name^='Paso'] p {
+    position: static;
+    white-space: normal;
+    font-size: 14px;
+    line-height: 1.35;
+  }
+  #como-comprar .mobile-art [data-name^='Paso'] p:last-child {
+    display: none;
+  }
+  #como-comprar .mobile-art a {
+    grid-column: span 3;
+    min-height: 44px;
+    display: grid;
+    place-content: center;
+  }
+  #como-comprar .mobile-art a p {
+    position: static;
+  }
+}
+.compact-menu {
+  display: none;
+}
+@media (min-width: 500px) and (max-width: 1099px), (max-height: 500px) {
+  .menu-board .art {
+    display: none;
+  }
+  .compact-menu {
+    display: block;
+    max-width: 980px;
+    margin-inline: auto;
+    color: #fff;
+  }
+  .compact-menu header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #0e0e0e;
+    padding: 10px clamp(16px, 4vw, 48px);
+  }
+  .compact-wordmark {
+    font:
+      32px 'Bebas Neue',
+      sans-serif;
+  }
+  .compact-wordmark span {
+    color: #ff3535;
+  }
+  .compact-menu header button {
+    width: 44px;
+    height: 44px;
+    font-weight: 700;
+  }
+  .compact-menu header button:last-child {
+    background: #c80012;
+    font-size: 30px;
+  }
+  .compact-menu-links {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0 26px;
+    padding: 16px clamp(16px, 4vw, 48px);
+  }
+  .compact-menu-links :is(a, button) {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #ffffff75;
+    text-align: left;
+    min-height: 48px;
+    padding: 10px 0;
+    font:
+      clamp(22px, 3.6vw, 38px)/1.1 'Bebas Neue',
+      sans-serif;
+  }
+}

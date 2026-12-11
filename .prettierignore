@@ -5,3 +5,8 @@ docs/previews
 apps/web/public
 test-results
 playwright-report
+.husky/_
+**/next-env.d.ts
+**/AGENTS.md
+*.tsbuildinfo
+docs/comparaciones

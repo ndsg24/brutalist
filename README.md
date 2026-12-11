@@ -58,3 +58,19 @@ La [revisión visual](docs/verificacion.md) incluye capturas de la aplicación y
 ## Alcance de esta versión
 
 Es una implementación del frontend para evaluación local. El catálogo y las tarifas de despacho son ejemplos del diseño. Para producción, el catálogo, la publicación y el stock deben provenir del backend NestJS y su panel React. Strapi queda reservado para el contenido editorial de la landing. Esta versión no crea esos servicios, no envía solicitudes a un servidor y no procesa pagos. Las fotos y logotipos proceden del archivo del proyecto. Confirma sus permisos de publicación antes de un lanzamiento público.
+
+## Formato y controles de Git
+
+`npm ci` instala las dependencias y activa Husky en este repositorio. Usa Node 22.18 o superior. En clientes Git de macOS, el hook también reconoce Node 22 instalado con Homebrew.
+
+| Comando                                    | Qué hace                                                                                                         |
+| ------------------------------------------ | ---------------------------------------------------------------------------------------------------------------- |
+| `npm run format`                           | Aplica Prettier al código y a la documentación compatible.                                                       |
+| `npm run format:check`                     | Informa qué archivos requieren formato sin escribir cambios.                                                     |
+| `npm run lint:fix`                         | Corrige los problemas que ESLint puede resolver automáticamente.                                                 |
+| `npm run check`                            | Verifica formato, ESLint, tipos de la web, herramientas, pruebas, límites de arquitectura y pruebas del dominio. |
+| `npm run test:e2e -- --project=responsive` | Prueba tamaños desde 320 × 568 hasta 3440 × 1440 en Chromium.                                                    |
+
+Antes de un commit, lint-staged aplica ESLint y Prettier a los archivos preparados para Git. Si queda un error, se detiene el commit y se conserva el trabajo. Antes de un push se ejecuta `npm run check`. La compilación y las pruebas de navegador siguen disponibles por separado.
+
+La campaña acomoda el texto y la fotografía según el ancho y la altura visibles. En ultrawide, la fotografía ocupa el lateral completo y las secciones de lectura conservan un ancho máximo de 1600 px. En tabletas, las secciones relacionadas comparten fila. En teléfonos estrechos, el catálogo pasa a una columna. Las [capturas de resolución](docs/responsive) muestran el resultado en el navegador.

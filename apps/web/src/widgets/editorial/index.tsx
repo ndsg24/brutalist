@@ -2,12 +2,14 @@
 import { useState, type CSSProperties, type MouseEvent } from 'react';
 import { BrandGroup } from './brand-tag';
 import { sections } from './sections';
+import { CompactMenu } from './compact-menu';
 import DesktopMenu from './art/DesktopMenu';
 import MobileMenu from './art/MobileMenu';
 import { usePreferences } from '@/features/preferences';
 import { Inquiry } from '@/features/inquiry';
 import { Dialog } from '@/shared/ui/dialog';
 import './editorial.css';
+import './layout.css';
 export function Editorial() {
   const { dark, toggle, choose, language } = usePreferences();
   const [menu, setMenu] = useState(false),
@@ -75,11 +77,13 @@ export function Editorial() {
                 style={{ '--dh': s.desktopHeight, '--mh': s.mobileHeight } as CSSProperties}
               >
                 {s.id !== 'inicio' && <h2 className="sr-only">{s.label}</h2>}
-                <div className="art desktop-art">
-                  <D />
-                </div>
-                <div className="art mobile-art">
-                  <M />
+                <div className="editorial-frame">
+                  <div className="art desktop-art">
+                    <D />
+                  </div>
+                  <div className="art mobile-art">
+                    <M />
+                  </div>
                 </div>
               </section>
             );
@@ -89,6 +93,7 @@ export function Editorial() {
       {menu && (
         <Dialog label="Menú de navegación" onClose={() => setMenu(false)} full>
           <nav className="editorial menu-board" onClick={handle}>
+            <CompactMenu />
             <div className="art desktop-art">
               <DesktopMenu />
             </div>

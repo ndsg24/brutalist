@@ -25,4 +25,17 @@ Las coincidencias de tamaño no garantizan igualdad de píxeles. Los glifos diag
 
 ## Pruebas funcionales
 
-Se comprobaron la compilación de producción, TypeScript, ESLint, las reglas de dependencia del monorepo, cinco pruebas del dominio y doce pruebas de navegador. Las pruebas de navegador cubren los dos tamaños, navegación y foco, cambio de apariencia, selección de marcas, consultas mayoristas y de proveedores, filtrado, persistencia del carrito y cierre de una compra de demostración.
+Se comprobaron la compilación de producción, TypeScript, ESLint, las reglas de dependencia del monorepo, cinco pruebas del dominio y 31 pruebas de navegador. Las pruebas de navegador cubren 15 resoluciones, navegación y foco, cambio de apariencia, selección de marcas, consultas mayoristas y de proveedores, filtrado, persistencia del carrito y cierre de una compra de demostración.
+
+## Resoluciones y controles de Git
+
+| Dispositivo | Captura del primer pantallazo                                                                     |
+| ----------- | ------------------------------------------------------------------------------------------------- |
+| Móvil       | [375 × 667](responsive/portada-375x667.jpg)                                                       |
+| Tableta     | [768 × 1024](responsive/portada-768x1024.jpg)                                                     |
+| Escritorio  | [1366 × 768](responsive/portada-1366x768.jpg) · [1440 × 900](responsive/portada-1440x900.jpg)     |
+| Ultrawide   | [2560 × 1080](responsive/portada-2560x1080.jpg) · [3440 × 1440](responsive/portada-3440x1440.jpg) |
+
+La regresión cubre el encuadre de la primera campaña, la legibilidad y el tamaño de su acción, la apertura del menú, las tarjetas del catálogo y el desplazamiento horizontal. Se recorren también carrito, entrega y pago en cuatro tamaños. Se repitió una selección de las pruebas contra el servidor de producción local. Las mediciones son de Chromium con ventanas redimensionadas. No se probaron dispositivos físicos.
+
+Para regenerar estas seis capturas con el sitio en ejecución, usa `node scripts/capture-responsive.mjs`. La comprobación de Husky se hizo en un repositorio temporal. Un commit de prueba guardó un archivo ya formateado y otro se rechazó al introducir una sentencia `debugger`.

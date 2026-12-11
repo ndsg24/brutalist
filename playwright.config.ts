@@ -11,8 +11,17 @@ export default defineConfig({
     trace: 'retain-on-failure',
   },
   projects: [
-    { name: 'desktop', use: { viewport: { width: 1440, height: 900 } } },
-    { name: 'mobile', use: { viewport: { width: 390, height: 844 } } },
+    {
+      name: 'desktop',
+      testIgnore: '**/responsive.spec.ts',
+      use: { viewport: { width: 1440, height: 900 } },
+    },
+    {
+      name: 'mobile',
+      testIgnore: '**/responsive.spec.ts',
+      use: { viewport: { width: 390, height: 844 } },
+    },
+    { name: 'responsive', testMatch: '**/responsive.spec.ts' },
   ],
   webServer: {
     command: 'npm run dev -w @conce/web -- --hostname 127.0.0.1 --port 3100 --webpack',
