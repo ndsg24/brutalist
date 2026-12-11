@@ -80,3 +80,20 @@ La [revisión visual](docs/verificacion.md) incluye las comparaciones con Figma,
 ## Dominio e indexación
 
 Configura `SITE_URL` en el entorno del servidor de Next con el origen público definitivo de Conce Outlet (protocolo y dominio). La portada y el catálogo generan sus URL canónicas, enlaces entre idiomas, imágenes para compartir y sitemap a partir de ese valor. Mientras el dominio esté pendiente, las páginas llevan `noindex` y el sitemap no anuncia URLs. Para comprobar la configuración en local puedes iniciar el servidor con `SITE_URL=http://127.0.0.1:3100`. En producción, usa el dominio público con HTTPS.
+
+## Demo en GitHub Pages
+
+La demo publica el español en `/conceoutlet/`, el inglés en `/conceoutlet/en/` y el portugués en `/conceoutlet/pt/`. Cada idioma tiene enlaces directos al catálogo, sus categorías y el carrito. La portada, las fichas del catálogo, la navegación por categoría y los enlaces de idioma se pueden usar sin JavaScript. Los formularios, el carrito y la simulación de compra requieren JavaScript. El catálogo utiliza datos de muestra y la demo incluye la directiva `noindex`.
+
+Con Node 22.18 o posterior y las dependencias instaladas con `npm ci`, genera la misma carpeta que recibe Pages y pruébala en Chromium.
+
+```bash
+npm run build:pages
+npx playwright install chromium --only-shell
+npm run test:pages
+npm run preview:pages
+```
+
+Abre la [demo local](http://127.0.0.1:4173/conceoutlet/). El servidor sirve archivos estáticos y devuelve 404 para rutas inexistentes. El artefacto queda en `apps/web/.pages-build/host/conceoutlet/` y se genera a partir de los componentes, las traducciones y las imágenes de la landing.
+
+Para publicarla con esa ruta, usa un repositorio de proyecto llamado `conceoutlet` y selecciona **Settings → Pages → Build and deployment → Source → GitHub Actions**. Vincula el remoto de tu cuenta y sube `main`. El workflow verifica el monorepo, compila los tres idiomas y prueba el artefacto antes de publicarlo. Los pull requests hacia `main` ejecutan las verificaciones. También se puede volver a desplegar desde **Actions → Storefront demo → Run workflow**, seleccionando `main`. La URL pública tendrá la forma `https://<cuenta>.github.io/conceoutlet/`.
