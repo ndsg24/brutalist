@@ -2,6 +2,8 @@
 
 Implementación de la [propuesta Maximalista en Figma](https://www.figma.com/design/eRl556KFSSDKrJhWt7Z3rq/?node-id=39-3576) con Next.js App Router, React y TypeScript. La portada conserva las doce secciones del original y sus composiciones específicas para móvil y escritorio. Las fotos, los SVG y las fuentes se sirven localmente.
 
+Consulta el [historial de cambios](CHANGELOG.md) para ver qué incluye la demo.
+
 ## Iniciar el proyecto
 
 Se requiere Node 22.18 o superior y npm 10 o superior. Desde la raíz del monorepo ejecuta los siguientes comandos.
@@ -70,6 +72,8 @@ Es una implementación del frontend para evaluación local. El catálogo y las t
 | `npm run lint:fix`                         | Corrige los problemas que ESLint puede resolver automáticamente.                                                 |
 | `npm run check`                            | Verifica formato, ESLint, tipos de la web, herramientas, pruebas, límites de arquitectura y pruebas del dominio. |
 | `npm run test:e2e -- --project=responsive` | Prueba tamaños desde 320 × 568 hasta 5120 × 1440 en Chromium.                                                    |
+
+Escribe el asunto y el cuerpo de cada commit en inglés. Usa el formato `tipo(ámbito): descripción`, con ámbito opcional y el verbo en imperativo. Por ejemplo, `fix(catalog): preserve the selected size on reload`. Husky valida el formato al crear el commit y GitHub Actions comprueba el historial con `npm run lint:commits`. Revisa el idioma al redactar el mensaje.
 
 Antes de un commit, lint-staged aplica ESLint y Prettier a los archivos preparados para Git. Si queda un error, se detiene el commit y se conserva el trabajo. Antes de un push se ejecuta `npm run check`. La compilación y las pruebas de navegador siguen disponibles por separado.
 
