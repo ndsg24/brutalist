@@ -14,7 +14,7 @@
     "dev": "npm run dev -w @conce/web",
     "build": "npm run build -w @conce/web",
     "start": "npm run start -w @conce/web",
-    "typecheck": "tsc --noEmit -p apps/web/tsconfig.json && tsc --noEmit -p tsconfig.tools.json",
+    "typecheck": "next typegen apps/web --webpack && tsc --noEmit -p apps/web/tsconfig.json && tsc --noEmit -p tsconfig.tools.json",
     "test": "node --test packages/commerce/test/*.test.mjs",
     "lint": "eslint . --max-warnings=0",
     "test:e2e": "playwright test",
