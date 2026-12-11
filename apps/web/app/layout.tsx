@@ -1,3 +1,4 @@
+import type { Metadata } from 'next';
 import type { ReactNode } from 'react';
 
 import { Preferences } from '@/features/preferences';
@@ -7,13 +8,18 @@ import {
   languageCookie,
   languages,
   preferenceKey,
+  loadDictionary,
   type Language,
 } from '@/shared/i18n/resources';
 import { requestLanguage } from '@/shared/i18n/request-language';
+import { pagesBase } from '@/shared/i18n/static-language';
+import { StaticLanguageLinks } from '@/shared/i18n/static-language-links';
 import '@fontsource-variable/roboto-flex/wght.css';
 import './globals.css';
 import '@/shared/ui/press-controls.css';
 import { RouteFeedback } from './route-feedback';
+
+export const metadata: Metadata = pagesBase ? { robots: { index: false, follow: false } } : {};
 
 // Older visits stored the language only in local storage. Sync it before hydration
 // so the server and browser agree without downloading the default dictionary first.
@@ -48,9 +54,16 @@ export default async function Layout({ children }: { children: ReactNode }) {
         <noscript>
           <style>{'.route-loader[open] { display: none !important; }'}</style>
         </noscript>
-        <script dangerouslySetInnerHTML={{ __html: prepareLanguage(language) }} />
+        {pagesBase ? (
+          <link rel="preload" as="fetch" crossOrigin="anonymous" href={dictionaryPath(language)} />
+        ) : (
+          <script dangerouslySetInnerHTML={{ __html: prepareLanguage(language) }} />
+        )}
       </head>
       <body>
+        {pagesBase && (
+          <StaticLanguageLinks label={(await loadDictionary(language)).navigation.language} />
+        )}
         <Preferences initialLanguage={language}>
           <RouteFeedback />
           {children}

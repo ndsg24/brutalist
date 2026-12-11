@@ -10,3 +10,4 @@ playwright-report
 **/AGENTS.md
 *.tsbuildinfo
 docs/comparaciones
+apps/web/.pages-build/

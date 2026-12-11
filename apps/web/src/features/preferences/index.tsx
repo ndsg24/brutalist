@@ -12,6 +12,8 @@ import {
 import { TranslationProvider } from '@/shared/i18n/provider';
 import { isLanguage, languageCookie, preferenceKey, type Language } from '@/shared/i18n/resources';
 
+import { pagesBase, switchStaticLanguage } from '@/shared/i18n/static-language';
+
 const PreferenceContext = createContext<{
   dark: boolean;
   language: Language;
@@ -59,7 +61,7 @@ export function Preferences({
   const raw = useDeferredValue(preference);
   const [theme, lang] = raw.split(':');
   const dark = theme === 'dark';
-  const language = isLanguage(lang) ? lang : initialLanguage;
+  const language = !pagesBase && isLanguage(lang) ? lang : initialLanguage;
 
   const save = (nextTheme: string, nextLanguage: Language) => {
     const preference = nextTheme + ':' + nextLanguage;
@@ -71,8 +73,11 @@ export function Preferences({
       unsavedPreference = preference;
     }
 
-    document.cookie =
-      languageCookie + '=' + nextLanguage + '; Path=/; Max-Age=31536000; SameSite=Lax';
+    if (!pagesBase) {
+      document.cookie =
+        languageCookie + '=' + nextLanguage + '; Path=/; Max-Age=31536000; SameSite=Lax';
+    }
+
     window.dispatchEvent(new Event('conce-preferences'));
   };
 
@@ -85,6 +90,14 @@ export function Preferences({
         choose: (nextLanguage) => {
           save(theme, nextLanguage);
           const url = new URL(window.location.href);
+
+          if (pagesBase) {
+            if (nextLanguage !== language) {
+              window.location.assign(switchStaticLanguage(language, nextLanguage, url));
+            }
+
+            return;
+          }
 
           if (nextLanguage === 'es') {
             url.searchParams.delete('lang');

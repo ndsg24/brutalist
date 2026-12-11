@@ -10,6 +10,7 @@ import { ProductCard } from './ui/organisms/product-card';
 import { Button } from '@/shared/ui/atoms/button';
 import publicLinks from '@/shared/locales/public-links.json';
 import { categoryValues } from '@/entities/catalog';
+import { pagesBase } from '@/shared/i18n/static-language';
 import { FilterSelect } from '@/shared/ui/filter-select';
 import { StoreBar } from './ui/organisms/store-bar';
 
@@ -84,6 +85,15 @@ export function Catalog({
       <div className="catalog-body">
         <div className="filters" role="group" aria-label={translate('catalogFilters')}>
           <h2 className="filters-title">{translate('filterCatalog')}</h2>
+          {pagesBase && (
+            <noscript>
+              <nav className="static-languages" aria-label={translate('chooseCategory')}>
+                <Link href={publicLinks.routes.catalog}>{translate('allCategories')}</Link>
+                <Link href={publicLinks.clothingCatalog}>{translate('clothing')}</Link>
+                <Link href={publicLinks.footwearCatalog}>{translate('footwear')}</Link>
+              </nav>
+            </noscript>
+          )}
           {(['', 'clothing', 'footwear'] as const).map((k) => (
             <Button
               variant="utility"

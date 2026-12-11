@@ -1,8 +1,7 @@
 import { publicMetadata } from '@/shared/seo/page-metadata';
 import links from '@/shared/locales/public-links.json';
-import { categoryValues, sampleCatalog } from '@/entities/catalog';
-import { searchCatalog } from '@conce/commerce';
-import { Catalog } from '@/views/shop/catalog';
+import { categoryValues } from '@/entities/catalog';
+import { CatalogPage } from '@/views/shop/catalog-page';
 import '../shop.css';
 
 export const generateMetadata = () => publicMetadata('catalog');
@@ -15,9 +14,8 @@ export default async function Page({
   const category = (await searchParams)[links.categoryParameter];
 
   return (
-    <Catalog
-      items={await searchCatalog(sampleCatalog, {})}
-      initialCategory={
+    <CatalogPage
+      category={
         category === categoryValues.clothing
           ? 'clothing'
           : category === categoryValues.footwear

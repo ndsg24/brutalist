@@ -32,6 +32,7 @@ export default defineConfig([
   globalIgnores([
     '.husky/_/**',
     '**/.next/**',
+    '**/.pages-build/**',
     '**/next-env.d.ts',
     'test-results/**',
     'playwright-report/**',

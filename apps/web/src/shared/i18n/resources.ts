@@ -1,5 +1,7 @@
 import type dictionary from '../locales/es.json';
 
+import { pagesBase } from './static-language';
+
 export const languages = ['es', 'en', 'pt'] as const;
 
 export type Language = (typeof languages)[number];
@@ -27,7 +29,7 @@ const loaders = {
 const dictionaries = new Map<Language, Promise<LocaleResources>>();
 
 export function dictionaryPath(language: Language) {
-  return '/dictionaries/' + language;
+  return pagesBase + '/dictionaries/' + language + (pagesBase ? '.json' : '');
 }
 
 async function readDictionary(language: Language): Promise<LocaleResources> {

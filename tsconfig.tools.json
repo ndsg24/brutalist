@@ -10,5 +10,5 @@
     "allowImportingTsExtensions": true,
     "resolveJsonModule": true
   },
-  "include": ["playwright.config.ts", "tests/**/*.ts", "packages/**/*.ts"]
+  "include": ["playwright.config.ts", "scripts/pages/*.ts", "tests/**/*.ts", "packages/**/*.ts"]
 }

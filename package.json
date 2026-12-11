@@ -25,7 +25,10 @@
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "staged": "lint-staged",
-    "check": "npm run format:check && npm run lint && npm run typecheck && npm run arch && npm test"
+    "check": "npm run format:check && npm run lint && npm run typecheck && npm run arch && npm test",
+    "build:pages": "node scripts/pages/build.mjs",
+    "preview:pages": "node scripts/pages/preview.mjs",
+    "test:pages": "playwright test --config scripts/pages/playwright.config.ts"
   },
   "devDependencies": {
     "@playwright/test": "^1.66.0",

@@ -8,6 +8,14 @@
   font-display: swap;
 }
 
+.static-languages {
+  display: flex;
+  gap: 1rem;
+  padding: 0.5rem 1rem;
+  background: #101010;
+  color: white;
+}
+
 :root {
   --outlet-red: #c80012;
   --accent-text: var(--outlet-red);
