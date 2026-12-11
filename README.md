@@ -1,6 +1,6 @@
 # Conce Outlet · Maximalista v1
 
-Implementación de la [propuesta Maximalista en Figma](https://www.figma.com/design/eRl556KFSSDKrJhWt7Z3rq/?node-id=13-219) con Next.js App Router, React y TypeScript. La portada conserva las doce secciones del original y sus composiciones específicas para móvil y escritorio. Las fotos, los SVG y las fuentes se sirven localmente.
+Implementación de la [propuesta Maximalista en Figma](https://www.figma.com/design/eRl556KFSSDKrJhWt7Z3rq/?node-id=39-3576) con Next.js App Router, React y TypeScript. La portada conserva las doce secciones del original y sus composiciones específicas para móvil y escritorio. Las fotos, los SVG y las fuentes se sirven localmente.
 
 ## Iniciar el proyecto
 
@@ -73,6 +73,10 @@ Es una implementación del frontend para evaluación local. El catálogo y las t
 
 Antes de un commit, lint-staged aplica ESLint y Prettier a los archivos preparados para Git. Si queda un error, se detiene el commit y se conserva el trabajo. Antes de un push se ejecuta `npm run check`. La compilación y las pruebas de navegador siguen disponibles por separado.
 
-La cabecera y la campaña ocupan juntas la primera pantalla. El frame de 1440 px conserva la composición de Figma. En escritorios más anchos, tanto 16:9 como panorámicos, la portada crece hasta 3264 px y cada sección de la landing conserva su propia fila. Las columnas pertenecen a la sección que las necesita, por ejemplo el retrato y la biografía, o los tres pasos de compra. Las imágenes de colección y el retrato disponen de versiones originales para las ventanas grandes. La tipografía de escritorio tiene como límite los tamaños del frame de 1440 px. Las fotos y las columnas absorben el ancho adicional.
+La cabecera y la campaña ocupan juntas la primera pantalla. En ultrawide, la fotografía de fondo cubre la ventana y el collage se centra en un ancho máximo de 3440 px. El afiche y las acciones conservan su escala tipográfica de escritorio. El collage se activa a partir de 1600 px de ancho y una proporción de ventana de 21:9. Escritorio 16:9, tablet y móvil conservan la portada roja anterior.
 
 La [revisión visual](docs/verificacion.md) incluye las comparaciones con Figma, las [capturas de los controles](docs/controles) y el [antes y después en ultrawide](docs/responsive/antes-y-despues-3440.jpg).
+
+## Dominio e indexación
+
+Configura `SITE_URL` en el entorno del servidor de Next con el origen público definitivo de Conce Outlet (protocolo y dominio). La portada y el catálogo generan sus URL canónicas, enlaces entre idiomas, imágenes para compartir y sitemap a partir de ese valor. Mientras el dominio esté pendiente, las páginas llevan `noindex` y el sitemap no anuncia URLs. Para comprobar la configuración en local puedes iniciar el servidor con `SITE_URL=http://127.0.0.1:3100`. En producción, usa el dominio público con HTTPS.
