@@ -13,6 +13,7 @@ import { Dialog } from '@/shared/ui/dialog';
 import './editorial.css';
 import './layout.css';
 import './panoramic.css';
+import './desktop-sections.css';
 export function Editorial() {
   const { dark, toggle, choose, language } = usePreferences();
   const [menu, setMenu] = useState(false),

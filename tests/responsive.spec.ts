@@ -15,6 +15,8 @@ const screens = [
   [1680, 720],
   [1920, 1080],
   [2560, 1440],
+  [2672, 1522],
+  [4096, 1152],
   [2560, 1080],
   [3440, 1440],
   [3840, 1600],
@@ -45,40 +47,72 @@ for (const [width, height] of screens) {
       )
       .toBeGreaterThanOrEqual(14);
     expect
-      .soft(
-        await page.locator('#lineas .art:visible').evaluate((el) => el.clientWidth),
-        'composición editorial acotada',
-      )
-      .toBeLessThanOrEqual(1440);
-    expect
       .soft(await page.evaluate(() => document.documentElement.scrollWidth))
       .toBeLessThanOrEqual(width);
     const frame = (await campaign.boundingBox())!;
-    if (width >= 1600 && width / height >= 2) {
+    if (width > 1440) {
       expect
-        .soft(frame.width, 'la composición utiliza el ancho panorámico')
-        .toBeGreaterThanOrEqual(Math.min(width * 0.8, 2600));
-      expect.soft(frame.width, 'límite del contenido panorámico').toBeLessThanOrEqual(2688);
-      const headline = campaign.locator('.campaign-heading');
-      const text = await headline.boundingBox();
+        .soft(frame.width, 'la portada aprovecha también el monitor 16:9')
+        .toBeGreaterThanOrEqual(Math.min(width * 0.82, 3000));
+      expect.soft(frame.width, 'límite de la portada').toBeLessThanOrEqual(3264);
       const photo = await campaign.locator('.campaign-photo').boundingBox();
+      const title = await campaign.locator('.campaign-heading').boundingBox();
+      expect.soft(title!.x + title!.width).toBeLessThanOrEqual(photo!.x);
+      const guide = page.locator('#como-comprar .desktop-art');
+      const heading = await guide.locator('[data-name$="Escritorio"] > p').boundingBox();
+      const step = await guide.locator('[data-name="Paso 01"]').boundingBox();
       expect
-        .soft(text!.x + text!.width, 'título y fotografía en columnas diferentes')
-        .toBeLessThanOrEqual(photo!.x);
-      if (width >= 2440) {
-        const brand = await page.locator('#marcas .editorial-frame').boundingBox();
-        const collections = await page.locator('#lineas .editorial-frame').boundingBox();
-        expect
-          .soft(brand!.y + brand!.height / 2, 'dos secciones comparten una fila')
-          .toBeGreaterThan(collections!.y);
-        expect.soft(brand!.x + brand!.width).toBeLessThanOrEqual(collections!.x + 1);
+        .soft(step!.y, 'los tres pasos tienen una fila debajo del título')
+        .toBeGreaterThanOrEqual(heading!.y + heading!.height + 12);
+      const size = await page
+        .locator('#historia .desktop-art .story-copy > p:last-of-type')
+        .evaluate((e) => parseFloat(getComputedStyle(e).fontSize));
+      const portrait = (await page
+        .locator('#historia .desktop-art [data-name^="Retrato"]')
+        .boundingBox())!;
+      expect(
+        portrait.width / portrait.height,
+        'el retrato conserva la cara y los hombros',
+      ).toBeLessThanOrEqual(1.41);
+      const link = page.locator('#historia .desktop-art a[href="#tienda"]');
+      await link.scrollIntoViewIfNeeded();
+      expect(
+        await link.evaluate((el) => {
+          const b = el.getBoundingClientRect();
+          return el.contains(document.elementFromPoint(b.x + b.width / 2, b.y + b.height / 2));
+        }),
+        'enlace Visitar la tienda sin recortes',
+      ).toBeTruthy();
+      for (const photo of await page
+        .locator('#lineas .desktop-art a[data-name^="Fotografía"]')
+        .all()) {
+        const outer = (await photo.boundingBox())!;
+        const frame = (await page.locator('#lineas .desktop-art').boundingBox())!;
+        expect(outer.y).toBeGreaterThanOrEqual(frame.y);
+        expect(outer.x + outer.width).toBeLessThanOrEqual(frame.x + frame.width + 1);
+        expect(outer.y + outer.height).toBeLessThanOrEqual(frame.y + frame.height + 1);
       }
-    } else
-      expect.soft(frame.width, 'ancho de la referencia de escritorio').toBe(Math.min(1440, width));
+      expect.soft(size, 'lectura del texto en escritorio').toBeGreaterThanOrEqual(18);
+      expect.soft(size, 'el cuerpo no crece con todo el monitor').toBeLessThanOrEqual(26);
+    } else expect.soft(frame.width).toBe(width);
+    if (width >= 700) {
+      const rows = await page.locator('main.editorial > section').evaluateAll((sections) =>
+        sections.map((el) => {
+          const { top, bottom } = el.getBoundingClientRect();
+          return { top, bottom };
+        }),
+      );
+      rows.slice(1).forEach((row, i) => {
+        expect
+          .soft(row.top, 'cada sección sigue a la anterior')
+          .toBeGreaterThanOrEqual(rows[i].bottom - 1);
+      });
+    }
     expect.soft(frame.x, 'columnas centradas').toBeCloseTo((width - frame.width) / 2, 0);
     const stamp = (await campaign.locator('.campaign-stamp').boundingBox())!;
     expect.soft(stamp.x).toBeGreaterThanOrEqual(frame.x);
     expect.soft(stamp.x + stamp.width).toBeLessThanOrEqual(frame.x + frame.width + 1);
+    await menu.scrollIntoViewIfNeeded();
     await menu.click();
     await expect(page.getByRole('dialog')).toBeVisible();
     await page.keyboard.press('Escape');

@@ -169,3 +169,23 @@ test('la portada, el menú y el formulario se pueden usar sin descargar fotograf
   await field.fill('Daniela');
   await expect(field).toHaveValue('Daniela');
 });
+
+test('el disco de tema y su glifo quedan centrados y contenidos en la barra', async ({
+  page,
+}, info) => {
+  await page.goto('/');
+  if (info.project.name === 'mobile')
+    await page.getByRole('button', { name: 'Abrir menú' }).click();
+  const button = page.getByRole('button', { name: 'Apariencia', exact: true });
+  const target = (await button.boundingBox())!;
+  const disc = (await button.locator('.appearance-disc').boundingBox())!;
+  expect(Math.abs(disc.width - disc.height)).toBeLessThan(1);
+  expect(disc.height).toBeLessThanOrEqual(target.height);
+  expect(Math.abs(disc.y + disc.height / 2 - target.y - target.height / 2)).toBeLessThan(1);
+  expect(Math.abs(disc.x + disc.width / 2 - target.x - target.width / 2)).toBeLessThan(1);
+  await expect(button).toHaveCSS('--appearance-glyph', /theme-moon/);
+  await button.click();
+  if (info.project.name === 'mobile')
+    await page.getByRole('button', { name: 'Abrir menú' }).click();
+  await expect(button).toHaveCSS('--appearance-glyph', /theme-sun/);
+});

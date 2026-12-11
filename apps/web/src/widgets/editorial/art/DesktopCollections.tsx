@@ -30,7 +30,13 @@ export default function DesktopCollections() {
         aria-label="Fotografía / Streetwear"
         href="/catalogo?categoria=Vestuario"
       >
-        <img alt="" className="ea179b8695" src={imgFotografiaStreetwear} />
+        <picture>
+          <source
+            media="(min-width:1441px)"
+            srcSet="/design/reel-dxwy-pc-ixn3g-d8d67fa6da9cacda.png"
+          />
+          <img alt="" className="ea179b8695" src={imgFotografiaStreetwear} />
+        </picture>
       </a>
       <a
         className="e7062b99db"
@@ -39,7 +45,13 @@ export default function DesktopCollections() {
         aria-label="Fotografía / Polerones"
         href="/catalogo?categoria=Vestuario"
       >
-        <img alt="" className="ea179b8695" src={imgFotografiaPolerones} />
+        <picture>
+          <source
+            media="(min-width:1441px)"
+            srcSet="/design/foto-de-referencia3-a0985bfeba286626.png"
+          />
+          <img alt="" className="ea179b8695" src={imgFotografiaPolerones} />
+        </picture>
       </a>
       <a
         className="eb0c8e30f2"
@@ -48,7 +60,10 @@ export default function DesktopCollections() {
         aria-label="Fotografía / Calzado"
         href="/catalogo?categoria=Calzado"
       >
-        <img alt="" className="ea179b8695" src={imgFotografiaCalzado} />
+        <picture>
+          <source media="(min-width:1441px)" srcSet="/design/reel-dy-gpbcdt-b60a8adbd9bf77aa.png" />
+          <img alt="" className="ea179b8695" src={imgFotografiaCalzado} />
+        </picture>
       </a>
       <a
         className="eee91199d8"

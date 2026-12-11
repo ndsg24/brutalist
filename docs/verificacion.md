@@ -25,7 +25,7 @@ Las coincidencias de tamaño no garantizan igualdad de píxeles. Los glifos diag
 
 ## Pruebas funcionales
 
-Se comprobaron la compilación de producción, TypeScript, ESLint, las reglas de dependencia del monorepo, cinco pruebas del dominio y 44 pruebas de navegador. Las pruebas de navegador cubren 19 resoluciones, navegación y foco, cambio de apariencia, selección de marcas, consultas mayoristas y de proveedores, filtrado, persistencia del carrito y cierre de una compra de demostración.
+Se comprobaron la compilación de producción, TypeScript, ESLint, las reglas de dependencia del monorepo, cinco pruebas del dominio y 48 pruebas de navegador. Las pruebas de navegador cubren 21 resoluciones, navegación y foco, cambio de apariencia, selección de marcas, consultas mayoristas y de proveedores, filtrado, persistencia del carrito y cierre de una compra de demostración.
 
 ## Resoluciones y controles de Git
 
@@ -36,18 +36,31 @@ Se comprobaron la compilación de producción, TypeScript, ESLint, las reglas de
 | Escritorio  | [1366 × 768](responsive/portada-1366x768.jpg) · [1440 × 900](responsive/portada-1440x900.jpg)     |
 | Ultrawide   | [2560 × 1080](responsive/portada-2560x1080.jpg) · [3440 × 1440](responsive/portada-3440x1440.jpg) |
 
-La regresión cubre el encuadre de la primera campaña, la legibilidad y el tamaño de su acción, la apertura del menú, las tarjetas del catálogo y el desplazamiento horizontal. Se recorren también carrito, entrega y pago en cuatro tamaños. Se repitió una selección de las pruebas contra el servidor de producción local. Las mediciones son de Chromium con ventanas redimensionadas. No se probaron dispositivos físicos.
+La regresión cubre el encuadre de la primera campaña, la legibilidad y el tamaño de su acción, la apertura del menú, las tarjetas del catálogo y el desplazamiento horizontal. Se recorren también carrito, entrega y pago en cuatro tamaños. Las 48 pruebas se ejecutaron contra la compilación local de producción. También se comprobó el selector y la vista ultrawide contra el servidor de desarrollo.
 
 Para regenerar las capturas de resolución con el sitio en ejecución, usa `node scripts/capture-responsive.mjs`. La comprobación de Husky se hizo en un repositorio temporal. Un commit de prueba guardó un archivo ya formateado y otro se rechazó al introducir una sentencia `debugger`.
 
 ## Composición panorámica
 
-La adaptación panorámica parte de los frames de 1440 y 390 px de Figma. La cabecera y la campaña suman una altura de ventana. La retícula cambia según el ancho **y** la proporción de la ventana, por lo que un monitor 2560 × 1440 conserva el diseño de escritorio y uno de 2560 × 1080 entra en la composición panorámica. En 3440 × 1440 los elementos principales ocupan como máximo 2688 px. En 5120 × 1440 los extremos incorporan las versiones de 1200 × 1800 px de las fotografías de la colección. Se conserva la proporción de los originales. La fotografía principal disponible mide 1200 × 800 px.
+En escritorio, cada sección conserva el orden vertical de Figma. La cabecera y la portada juntas cubren la altura visible. El contenido de campaña y las composiciones fotográficas ocupan hasta 3264 px. La historia se lee en una columna de hasta 54 caracteres aproximados por línea. La guía de compra tiene el título y las acciones encima de los tres pasos. La tienda y las preguntas frecuentes tienen filas propias.
 
-- [Antes y después en 3440 × 1440](responsive/antes-y-despues-3440.jpg)
-- [Portada en 5120 × 1440](responsive/portada-5120x1440.jpg)
-- [Marcas y colecciones en 3440 × 1440](responsive/editorial-3440x1440.jpg)
-- [Catálogo con filtros al costado](responsive/catalogo-3440x1440.jpg)
+La revisión tomó como referencia dos grabaciones de 2672 × 1522 y 4096 × 1152 píxeles. Esos son los tamaños de los archivos, que también incluyen el navegador. Ambas proporciones se incluyeron en las pruebas de Chromium y en una comprobación de seis tamaños con WebKit. Se usaron ventanas de navegador controladas. No se probaron los monitores físicos.
+
+| Vista        | Escritorio 2560 × 1440                           | Ultrawide 4096 × 1152                            |
+| ------------ | ------------------------------------------------ | ------------------------------------------------ |
+| Portada      | [Ver](revision-escritorio/campana-2560.jpg)      | [Ver](revision-escritorio/campana-4096.jpg)      |
+| Colecciones  | [Ver](revision-escritorio/lineas-2560.jpg)       | [Ver](revision-escritorio/lineas-4096.jpg)       |
+| Cómo comprar | [Ver](revision-escritorio/como-comprar-2560.jpg) | [Ver](revision-escritorio/como-comprar-4096.jpg) |
+| Comunidad    | [Ver](revision-escritorio/comunidad-2560.jpg)    | [Ver](revision-escritorio/comunidad-4096.jpg)    |
+| Historia     | [Ver](revision-escritorio/historia-2560.jpg)     | [Ver](revision-escritorio/historia-4096.jpg)     |
+| Tienda       | [Ver](revision-escritorio/tienda-2560.jpg)       | [Ver](revision-escritorio/tienda-4096.jpg)       |
+| Preguntas    | [Ver](revision-escritorio/preguntas-2560.jpg)    | [Ver](revision-escritorio/preguntas-4096.jpg)    |
+
+[Comunidad e historia en dos filas](revision-escritorio/comunidad-e-historia-4096.jpg) · [Selector claro](revision-escritorio/selector-claro.png) · [Selector oscuro](revision-escritorio/selector-oscuro.png) · [Antes y después en 3440 × 1440](responsive/antes-y-despues-3440.jpg)
+
+El selector usa los vectores originales de la luna y el sol. En la cabecera de escritorio el disco mide 50 px dentro de un botón de 52 px de alto. Las fotografías de colección para escritorio van de 1200 × 1680 a 1200 × 1800 px y el retrato original mide 1254 × 1254 px. La foto de campaña de Figma tiene un límite de 1200 × 800 px.
+
+Con el sitio en ejecución, `node scripts/check-editorial.mjs` genera las capturas. Para repetir las comprobaciones con el motor de Safari, instala WebKit para la versión de Playwright del proyecto y usa `PREVIEW_ENGINE=webkit node scripts/check-editorial.mjs`.
 
 ## Controles y material fotográfico
 

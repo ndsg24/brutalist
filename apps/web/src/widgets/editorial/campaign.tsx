@@ -63,7 +63,7 @@ export function Campaign() {
           alt=""
           width={1200}
           height={800}
-          sizes="(min-width: 1600px) and (min-aspect-ratio: 2/1) min(50vw, 1542px), (max-width: 559px) 100vw, (min-width: 1440px) 826px, 58vw"
+          sizes="(min-width: 1441px) min(51vw, 1873px), (max-width: 559px) 100vw, 58vw"
           unoptimized
           fetchPriority="high"
           loading="eager"

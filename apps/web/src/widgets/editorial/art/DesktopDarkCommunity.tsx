@@ -103,74 +103,78 @@ export default function DesktopDarkCommunity() {
         data-name="Maximalista   ·   Comunidad   /   Escritorio"
       >
         <ReelsMaximalistaEscritorio className="e48cfb34f1" />
-        <p className="ee4af71f93" data-figma="I2015:44193;2015:43820">
-          <Copy
-            original={'JOIN CONCE'}
-            es={'SÚMATE A CONCE'}
-            en={'JOIN CONCE'}
-            pt={'VEM PRA CONCE'}
-          />
-        </p>
-        <p className="e18b7a68ff" data-figma="I2015:44193;2015:43821">
-          +300.000
-        </p>
-        <p className="ebbe02f4bc" data-figma="I2015:44193;2015:43822">
-          <Copy
-            original={'people in our community'}
-            es={'personas en nuestra comunidad'}
-            en={'people in our community'}
-            pt={'pessoas em nossa comunidade'}
-          />
-        </p>
-        <a
-          className="e75b114984"
-          href="https://instagram.com/conce.outlet"
-          data-figma="I2015:44193;2015:43839"
-          target="_blank"
-          rel="noopener noreferrer"
-          data-name="Instagram"
-        >
-          <p className="e3f3a918a1" data-figma="I2015:44193;2015:43840">
-            Instagram ↗
+        <div className="community-copy">
+          <p className="ee4af71f93" data-figma="I2015:44193;2015:43820">
+            <Copy
+              original={'JOIN CONCE'}
+              es={'SÚMATE A CONCE'}
+              en={'JOIN CONCE'}
+              pt={'VEM PRA CONCE'}
+            />
           </p>
-        </a>
-        <a
-          className="e14c2c00bb"
-          href="https://tiktok.com/@conceoutlet"
-          data-figma="I2015:44193;2015:43842"
-          target="_blank"
-          rel="noopener noreferrer"
-          data-name="TikTok"
-        >
-          <p className="e3f3a918a1" data-figma="I2015:44193;2015:43843">
-            TikTok ↗
+          <p className="e18b7a68ff" data-figma="I2015:44193;2015:43821">
+            +300.000
           </p>
-        </a>
-        <a
-          className="ea72ae6ea8"
-          href="https://facebook.com/conceoutlet"
-          data-figma="I2015:44193;2015:43845"
-          target="_blank"
-          rel="noopener noreferrer"
-          data-name="Facebook"
-        >
-          <p className="e3f3a918a1" data-figma="I2015:44193;2015:43846">
-            Facebook ↗
+          <p className="ebbe02f4bc" data-figma="I2015:44193;2015:43822">
+            <Copy
+              original={'people in our community'}
+              es={'personas en nuestra comunidad'}
+              en={'people in our community'}
+              pt={'pessoas em nossa comunidade'}
+            />
           </p>
-        </a>
-        <a
-          className="eb251b0270"
-          href="https://www.instagram.com/conce.outlet/reels/"
-          data-figma="I2015:44193;2053:53603"
-          target="_blank"
-          rel="noopener noreferrer"
-          data-name="Reels · @conce.outlet"
-        >
-          <p
-            className="e334582746"
-            data-figma="I2015:44193;2053:53607"
-          >{`Reels   /   @conce.outlet   ↗`}</p>
-        </a>
+          <div className="community-links">
+            <a
+              className="e75b114984"
+              href="https://instagram.com/conce.outlet"
+              data-figma="I2015:44193;2015:43839"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-name="Instagram"
+            >
+              <p className="e3f3a918a1" data-figma="I2015:44193;2015:43840">
+                Instagram ↗
+              </p>
+            </a>
+            <a
+              className="e14c2c00bb"
+              href="https://tiktok.com/@conceoutlet"
+              data-figma="I2015:44193;2015:43842"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-name="TikTok"
+            >
+              <p className="e3f3a918a1" data-figma="I2015:44193;2015:43843">
+                TikTok ↗
+              </p>
+            </a>
+            <a
+              className="ea72ae6ea8"
+              href="https://facebook.com/conceoutlet"
+              data-figma="I2015:44193;2015:43845"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-name="Facebook"
+            >
+              <p className="e3f3a918a1" data-figma="I2015:44193;2015:43846">
+                Facebook ↗
+              </p>
+            </a>
+          </div>
+          <a
+            className="eb251b0270"
+            href="https://www.instagram.com/conce.outlet/reels/"
+            data-figma="I2015:44193;2053:53603"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-name="Reels · @conce.outlet"
+          >
+            <p
+              className="e334582746"
+              data-figma="I2015:44193;2053:53607"
+            >{`Reels   /   @conce.outlet   ↗`}</p>
+          </a>
+        </div>
       </div>
     </div>
   );

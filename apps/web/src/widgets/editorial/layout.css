@@ -37,27 +37,19 @@
   }
 }
 
-/* Between the phone and desktop artboards, pair related features across columns.
-   Each illustration measures its own column rather than the whole viewport. */
+/* Each tablet section retains its own row. Illustration, copy and controls
+   can share columns inside that section. */
 @media (min-width: 700px) and (max-width: 1099px) {
-  main.editorial {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-  .editorial-section {
-    grid-column: 1 / -1;
-  }
-  :is(#marcas, #lineas, #comunidad, #historia, #tienda, #preguntas, #proveedores, #contacto) {
-    grid-column: span 1;
-    align-content: center;
+  .editorial {
+    --spread: 100%;
   }
   :is(#marcas, #lineas, #comunidad, #historia, #tienda, #preguntas, #proveedores, #contacto)
     .desktop-art {
-    display: none;
+    display: block;
   }
   :is(#marcas, #lineas, #comunidad, #historia, #tienda, #preguntas, #proveedores, #contacto)
     .mobile-art {
-    display: block;
+    display: none;
   }
 }
 @media (min-width: 560px) and (max-width: 699px) {

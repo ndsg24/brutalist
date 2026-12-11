@@ -72,21 +72,32 @@
   width: 55%;
 }
 .appearance-button {
+  --appearance-glyph: url('/design/theme-moon.svg');
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   width: clamp(48px, 4.96cqw, 71.4px);
   height: clamp(44px, 3.637cqw, 52.36px);
+}
+.appearance-button[aria-pressed='true'] {
+  --appearance-glyph: url('/design/theme-sun.svg');
 }
 .appearance-disc {
   display: grid;
   place-items: center;
-  height: 95.45%;
+  flex: none;
+  width: auto;
+  height: min(95.45%, 50px);
   aspect-ratio: 1;
   border-radius: 50%;
   background: white;
-  color: #0e0e0e;
 }
-.appearance-disc svg {
-  width: 52%;
-  height: 52%;
+.appearance-disc::after {
+  content: '';
+  width: 57.14%;
+  aspect-ratio: 1;
+  background: #0e0e0e;
+  mask: var(--appearance-glyph) center / contain no-repeat;
 }
 @media (max-width: 1099px) {
   .masthead {
