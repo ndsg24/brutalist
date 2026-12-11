@@ -1,0 +1,50 @@
+import type { CatalogRepository, Product } from '@conce/commerce';
+export const products: readonly Product[] = [
+  {
+    sku: 'NK-ZAP-01',
+    name: 'Zapatillas',
+    brand: 'Nike',
+    category: 'Calzado',
+    sizes: ['38', '39', '40', '41'],
+    color: 'Rojo',
+    stock: 12,
+    price: 34990,
+    image: '/design/foto-de-referencia-2d7454b9f7729d31.png',
+  },
+  {
+    sku: 'GAP-POL-02',
+    name: 'Polera básica',
+    brand: 'GAP',
+    category: 'Vestuario',
+    sizes: ['S', 'M', 'L'],
+    color: 'Blanco',
+    stock: 24,
+    price: 9990,
+    previousPrice: 14990,
+    image: '/design/foto-de-referencia1-a4c717d91018c5ec.png',
+  },
+  {
+    sku: 'LEV-JEA-03',
+    name: 'Jeans rectos',
+    brand: 'Levi’s',
+    category: 'Vestuario',
+    sizes: ['30', '32', '34', '36'],
+    color: 'Azul',
+    stock: 8,
+    price: 24990,
+    image: '/design/foto-de-referencia2-ed0d2a471fecd1cf.png',
+  },
+  {
+    sku: 'ADI-HOO-04',
+    name: 'Polerón',
+    brand: 'adidas',
+    category: 'Vestuario',
+    sizes: ['M', 'L', 'XL'],
+    color: 'Gris',
+    stock: 16,
+    price: 19990,
+    image: '/design/foto-de-referencia3-a0985bfeba286626.png',
+  },
+];
+export const sampleCatalog: CatalogRepository = { list: async () => products };
+export const clp = (n: number) => '$' + new Intl.NumberFormat('es-CL').format(n);

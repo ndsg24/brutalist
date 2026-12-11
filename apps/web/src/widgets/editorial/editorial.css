@@ -1,0 +1,7651 @@
+/* Geometry and typography of individually editable Figma layers. --u scales one source pixel. */
+.ef4ada4371 {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+.e906f46f8d {
+  position: absolute;
+  background-color: #0e0e0e;
+  height: calc(84 * var(--u));
+  left: 0;
+  overflow: clip;
+  top: 0;
+  width: calc(1440 * var(--u));
+}
+.eeb8e61a8b {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'Bebas Neue', sans-serif;
+  font-weight: 400;
+  height: calc(44.478 * var(--u));
+  line-height: calc(37.402 * var(--u));
+  left: calc(42 * var(--u));
+  font-style: normal;
+  font-size: calc(38.413 * var(--u));
+  top: calc(19.76 * var(--u));
+  width: calc(186 * var(--u));
+  white-space: nowrap;
+}
+.ecf5c2931e {
+  position: absolute;
+  left: 0;
+  color: white;
+  top: calc(2.02 * var(--u));
+}
+.e5a94b8a59 {
+  position: absolute;
+  left: calc(80.87 * var(--u));
+  color: #ff3535;
+  top: calc(2.02 * var(--u));
+}
+.e509691c7d {
+  position: absolute;
+  left: calc(90.98 * var(--u));
+  color: white;
+  top: calc(2.02 * var(--u));
+}
+.e30f629e66 {
+  position: absolute;
+  display: block;
+  cursor: pointer;
+  height: calc(84 * var(--u));
+  left: calc(42 * var(--u));
+  overflow: clip;
+  top: 0;
+  width: calc(186 * var(--u));
+}
+.e11a912d6f {
+  position: absolute;
+  background-color: #ff3535;
+  height: calc(3 * var(--u));
+  left: calc(70 * var(--u));
+  top: calc(66 * var(--u));
+  width: calc(46 * var(--u));
+}
+.e43fed9298 {
+  position: absolute;
+  background-color: #c80012;
+  display: block;
+  cursor: pointer;
+  left: calc(1345.64 * var(--u));
+  overflow: clip;
+  width: calc(52.36 * var(--u));
+  height: calc(52.36 * var(--u));
+  top: calc(15.82 * var(--u));
+}
+.ef0a8f424f {
+  position: absolute;
+  left: calc(11.9 * var(--u));
+  width: calc(28.56 * var(--u));
+  height: calc(28.56 * var(--u));
+  top: calc(11.9 * var(--u));
+}
+.e0b91ac6d0 {
+  position: absolute;
+  display: block;
+  inset: 0;
+  max-width: none;
+  width: 100%;
+  height: 100%;
+}
+.e5ec9ce36f {
+  position: absolute;
+  background-color: #0e0e0e;
+  cursor: pointer;
+  height: calc(52.36 * var(--u));
+  left: calc(1201.65 * var(--u));
+  overflow: clip;
+  top: calc(15.82 * var(--u));
+  width: calc(135.66 * var(--u));
+}
+.e44c02ae0a {
+  position: absolute;
+  display: block;
+  height: calc(52.36 * var(--u));
+  left: 0;
+  overflow: clip;
+  top: 0;
+  width: calc(64.26 * var(--u));
+}
+.e135a78acf {
+  position: absolute;
+  background-color: #272729;
+  height: calc(45.22 * var(--u));
+  left: 0;
+  top: calc(3.57 * var(--u));
+  width: calc(59.5 * var(--u));
+}
+.e9a0a4857b {
+  position: absolute;
+  left: calc(4.76 * var(--u));
+  width: calc(20.23 * var(--u));
+  height: calc(20.23 * var(--u));
+  top: calc(15.47 * var(--u));
+}
+.e640401db7 {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'Bebas Neue', sans-serif;
+  font-weight: 400;
+  line-height: calc(23.8 * var(--u));
+  left: calc(30.94 * var(--u));
+  font-style: normal;
+  font-size: calc(20.23 * var(--u));
+  text-align: left;
+  color: white;
+  top: calc(14.28 * var(--u));
+  letter-spacing: calc(-0.4046 * var(--u));
+  white-space: nowrap;
+}
+.e3a7f70df9 {
+  position: absolute;
+  display: block;
+  height: calc(52.36 * var(--u));
+  left: calc(64.26 * var(--u));
+  top: 0;
+  width: calc(71.4 * var(--u));
+}
+.e17c03caf5 {
+  position: absolute;
+  align-content: stretch;
+  cursor: pointer;
+  display: flex;
+  height: calc(46.41 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: calc(491.81 * var(--u));
+  overflow: clip;
+  top: calc(18.8 * var(--u));
+  width: calc(147.274 * var(--u));
+}
+.ed59a7ecbe {
+  word-break: break-word;
+  font-family: 'Bebas Neue', sans-serif;
+  font-weight: 400;
+  line-height: calc(25 * var(--u));
+  font-style: normal;
+  position: relative;
+  flex-shrink: 0;
+  font-size: calc(21.42 * var(--u));
+  text-align: left;
+  color: white;
+  letter-spacing: calc(0.2142 * var(--u));
+  white-space: nowrap;
+}
+.eb0f960c2b {
+  position: absolute;
+  align-content: stretch;
+  cursor: pointer;
+  display: flex;
+  height: calc(46.41 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: calc(639.08 * var(--u));
+  overflow: clip;
+  top: calc(18.8 * var(--u));
+  width: calc(121.38 * var(--u));
+}
+.eb306e6327 {
+  position: absolute;
+  align-content: stretch;
+  cursor: pointer;
+  display: flex;
+  height: calc(46.41 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: calc(760.46 * var(--u));
+  overflow: clip;
+  top: calc(18.8 * var(--u));
+  width: calc(187.734 * var(--u));
+}
+.e064a7a65d {
+  position: absolute;
+  background-color: #0e0e0e;
+  height: calc(62 * var(--u));
+  left: 0;
+  overflow: clip;
+  top: 0;
+  width: calc(390 * var(--u));
+}
+.e6dc313646 {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'Bebas Neue', sans-serif;
+  font-weight: 400;
+  height: calc(33.239 * var(--u));
+  line-height: calc(27.951 * var(--u));
+  left: calc(14 * var(--u));
+  font-style: normal;
+  font-size: calc(28.707 * var(--u));
+  top: calc(14.38 * var(--u));
+  width: calc(139 * var(--u));
+  white-space: nowrap;
+}
+.ee90671e43 {
+  position: absolute;
+  left: 0;
+  color: white;
+  top: calc(1.51 * var(--u));
+}
+.e01610a826 {
+  position: absolute;
+  left: calc(60.43 * var(--u));
+  color: #ff3535;
+  top: calc(1.51 * var(--u));
+}
+.ed20f5ae1c {
+  position: absolute;
+  left: calc(67.99 * var(--u));
+  color: white;
+  top: calc(1.51 * var(--u));
+}
+.ef73fa9478 {
+  position: absolute;
+  display: block;
+  cursor: pointer;
+  height: calc(62 * var(--u));
+  left: calc(14 * var(--u));
+  overflow: clip;
+  top: 0;
+  width: calc(139 * var(--u));
+}
+.e041c3e3f5 {
+  position: absolute;
+  background-color: #ff3535;
+  height: calc(3 * var(--u));
+  left: calc(51 * var(--u));
+  top: calc(50 * var(--u));
+  width: calc(37 * var(--u));
+}
+.eb9db7ad1d {
+  position: absolute;
+  background-color: #c80012;
+  display: block;
+  cursor: pointer;
+  left: calc(332.88 * var(--u));
+  overflow: clip;
+  width: calc(43.12 * var(--u));
+  height: calc(43.12 * var(--u));
+  top: calc(9.44 * var(--u));
+}
+.ee6696a011 {
+  position: absolute;
+  left: calc(9.8 * var(--u));
+  width: calc(23.52 * var(--u));
+  height: calc(23.52 * var(--u));
+  top: calc(9.8 * var(--u));
+}
+.ea6a9103dd {
+  background-color: #c00000;
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+.e4e3a47b6f {
+  position: absolute;
+  height: calc(816 * var(--u));
+  left: calc(614 * var(--u));
+  top: 0;
+  width: calc(826 * var(--u));
+}
+.ea179b8695 {
+  position: absolute;
+  inset: 0;
+  max-width: none;
+  object-fit: cover;
+  pointer-events: none;
+  width: 100%;
+  height: 100%;
+}
+.ec378ba775 {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'IBM Plex Mono', sans-serif;
+  font-weight: 500;
+  line-height: calc(22 * var(--u));
+  left: calc(71.72 * var(--u));
+  font-style: normal;
+  font-size: calc(16 * var(--u));
+  color: white;
+  top: calc(95 * var(--u));
+  white-space: pre;
+}
+.e70fd9af8d {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'Bebas Neue', sans-serif;
+  font-weight: 400;
+  line-height: calc(154.8 * var(--u));
+  left: calc(60.72 * var(--u));
+  font-style: normal;
+  font-size: calc(159.96 * var(--u));
+  color: white;
+  top: calc(150 * var(--u));
+  white-space: nowrap;
+}
+.e8c0578177 {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'Bebas Neue', sans-serif;
+  font-weight: 400;
+  line-height: calc(202 * var(--u));
+  left: calc(60.72 * var(--u));
+  font-style: normal;
+  font-size: calc(208 * var(--u));
+  color: white;
+  top: calc(321 * var(--u));
+  white-space: nowrap;
+}
+.ee7ac6d5f8 {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'Inter Variable', sans-serif;
+  font-weight: 600;
+  font-weight: 600;
+  line-height: 0;
+  left: calc(71.72 * var(--u));
+  font-style: normal;
+  font-size: calc(21 * var(--u));
+  color: white;
+  top: calc(557 * var(--u));
+  white-space: nowrap;
+}
+.e12bc295f4 {
+  line-height: calc(30 * var(--u));
+  margin-bottom: 0;
+}
+.e446dfbac7 {
+  line-height: calc(30 * var(--u));
+}
+.eaf6173ca1 {
+  position: absolute;
+  background-color: #090909;
+  align-content: stretch;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  left: calc(71.72 * var(--u));
+  padding-left: calc(27.28 * var(--u));
+  padding-right: calc(16.72 * var(--u));
+  padding-block: calc(18 * var(--u));
+  top: calc(661 * var(--u));
+}
+.efc30cef86 {
+  word-break: break-word;
+  font-family: 'Inter Variable', sans-serif;
+  font-weight: 700;
+  font-weight: 700;
+  line-height: calc(20 * var(--u));
+  font-style: normal;
+  position: relative;
+  flex-shrink: 0;
+  font-size: calc(16 * var(--u));
+  text-align: left;
+  color: white;
+  white-space: pre;
+}
+.e23d63a106 {
+  position: absolute;
+  display: flex;
+  height: calc(140.078 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: calc(1010 * var(--u));
+  top: calc(592.04 * var(--u));
+  width: calc(368.171 * var(--u));
+}
+.e7b55ab419 {
+  rotate: -8deg;
+  flex: none;
+}
+.edfbf3f22c {
+  word-break: break-word;
+  background-color: var(--co-base, white);
+  display: block;
+  cursor: pointer;
+  height: calc(91 * var(--u));
+  font-style: normal;
+  overflow: clip;
+  position: relative;
+  text-align: left;
+  width: calc(359 * var(--u));
+  white-space: nowrap;
+}
+.e6cb609dab {
+  position: absolute;
+  font-family: 'Bebas Neue', sans-serif;
+  font-weight: 400;
+  line-height: calc(72 * var(--u));
+  left: calc(22 * var(--u));
+  font-size: calc(74 * var(--u));
+  color: var(--co-ink, #0e0e0e);
+  top: calc(9 * var(--u));
+}
+.e56bfaefdb {
+  position: absolute;
+  font-family: 'Inter Variable', sans-serif;
+  font-weight: 700;
+  font-weight: 700;
+  line-height: calc(59 * var(--u));
+  left: calc(291 * var(--u));
+  font-size: calc(46 * var(--u));
+  color: var(--co-accent, #c00000);
+  top: calc(15 * var(--u));
+}
+.ef066ad194 {
+  position: absolute;
+  left: calc(76.2 * var(--u));
+  width: calc(18.005 * var(--u));
+  height: calc(18.005 * var(--u));
+  top: calc(680 * var(--u));
+}
+.e74c3fb9df {
+  position: absolute;
+  left: 0;
+  width: calc(18.005 * var(--u));
+  height: calc(18.005 * var(--u));
+  top: 0;
+}
+.e0b69e77c9 {
+  position: absolute;
+  height: calc(440 * var(--u));
+  left: 0;
+  top: calc(342 * var(--u));
+  width: calc(390 * var(--u));
+}
+.ece2ee1fa0 {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'IBM Plex Mono', sans-serif;
+  font-weight: 500;
+  line-height: calc(18 * var(--u));
+  left: calc(22 * var(--u));
+  font-style: normal;
+  font-size: calc(13 * var(--u));
+  color: white;
+  top: calc(28 * var(--u));
+  white-space: pre;
+}
+.e35f66cad9 {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'Bebas Neue', sans-serif;
+  font-weight: 400;
+  line-height: calc(81.84 * var(--u));
+  left: calc(19 * var(--u));
+  font-style: normal;
+  font-size: calc(84.63 * var(--u));
+  color: white;
+  top: calc(70 * var(--u));
+  white-space: nowrap;
+}
+.efe9ed69f3 {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'Bebas Neue', sans-serif;
+  font-weight: 400;
+  line-height: calc(99 * var(--u));
+  left: calc(19 * var(--u));
+  font-style: normal;
+  font-size: calc(102 * var(--u));
+  color: white;
+  top: calc(151 * var(--u));
+  white-space: nowrap;
+}
+.e30771b9ad {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'Inter Variable', sans-serif;
+  font-weight: 600;
+  font-weight: 600;
+  line-height: calc(21 * var(--u));
+  left: calc(22 * var(--u));
+  font-style: normal;
+  font-size: calc(15 * var(--u));
+  color: white;
+  top: calc(265 * var(--u));
+  white-space: nowrap;
+}
+.e9b85d8da8 {
+  position: absolute;
+  background-color: #090909;
+  align-content: stretch;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  left: calc(22 * var(--u));
+  padding-left: calc(27.28 * var(--u));
+  padding-right: calc(16.72 * var(--u));
+  padding-block: calc(18 * var(--u));
+  top: calc(307 * var(--u));
+}
+.e6804d0842 {
+  position: absolute;
+  display: flex;
+  height: calc(81.711 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: calc(163 * var(--u));
+  top: calc(674.77 * var(--u));
+  width: calc(215.332 * var(--u));
+}
+.e9496e5b4e {
+  word-break: break-word;
+  background-color: var(--co-base, white);
+  display: block;
+  cursor: pointer;
+  height: calc(53 * var(--u));
+  font-style: normal;
+  overflow: clip;
+  position: relative;
+  text-align: left;
+  width: calc(210 * var(--u));
+  white-space: nowrap;
+}
+.e3cd786adb {
+  position: absolute;
+  font-family: 'Bebas Neue', sans-serif;
+  font-weight: 400;
+  line-height: calc(38 * var(--u));
+  left: calc(14 * var(--u));
+  font-size: calc(39 * var(--u));
+  color: var(--co-ink, #0e0e0e);
+  top: calc(7 * var(--u));
+}
+.e0420bf576 {
+  position: absolute;
+  font-family: 'Inter Variable', sans-serif;
+  font-weight: 700;
+  font-weight: 700;
+  line-height: calc(32 * var(--u));
+  left: calc(167 * var(--u));
+  font-size: calc(25 * var(--u));
+  color: var(--co-accent, #c00000);
+  top: calc(9 * var(--u));
+}
+.e9f3cc3e73 {
+  position: absolute;
+  left: calc(26.48 * var(--u));
+  width: calc(18.005 * var(--u));
+  height: calc(18.005 * var(--u));
+  top: calc(326 * var(--u));
+}
+.e93de9a46a {
+  word-break: break-word;
+  font-family: 'Inter Variable', sans-serif;
+  font-weight: 700;
+  font-weight: 700;
+  line-height: calc(20 * var(--u));
+  font-style: normal;
+  position: relative;
+  flex-shrink: 0;
+  font-size: calc(16 * var(--u));
+  text-align: left;
+  color: white;
+  white-space: nowrap;
+}
+.e5ff3a2d87 {
+  word-break: break-word;
+  background-color: var(--co-base, #111113);
+  display: block;
+  cursor: pointer;
+  height: calc(91 * var(--u));
+  font-style: normal;
+  overflow: clip;
+  position: relative;
+  text-align: left;
+  width: calc(359 * var(--u));
+  white-space: nowrap;
+}
+.ea70d4dc14 {
+  position: absolute;
+  font-family: 'Bebas Neue', sans-serif;
+  font-weight: 400;
+  line-height: calc(72 * var(--u));
+  left: calc(22 * var(--u));
+  font-size: calc(74 * var(--u));
+  color: var(--co-ink, #fafafa);
+  top: calc(9 * var(--u));
+}
+.e9b21fc584 {
+  position: absolute;
+  font-family: 'Inter Variable', sans-serif;
+  font-weight: 700;
+  font-weight: 700;
+  line-height: calc(59 * var(--u));
+  left: calc(291 * var(--u));
+  font-size: calc(46 * var(--u));
+  color: var(--co-accent, #ff6767);
+  top: calc(15 * var(--u));
+}
+.ed416a730d {
+  word-break: break-word;
+  background-color: var(--co-base, #111113);
+  display: block;
+  cursor: pointer;
+  height: calc(53 * var(--u));
+  font-style: normal;
+  overflow: clip;
+  position: relative;
+  text-align: left;
+  width: calc(210 * var(--u));
+  white-space: nowrap;
+}
+.ebdd84bb4a {
+  position: absolute;
+  font-family: 'Bebas Neue', sans-serif;
+  font-weight: 400;
+  line-height: calc(38 * var(--u));
+  left: calc(14 * var(--u));
+  font-size: calc(39 * var(--u));
+  color: var(--co-ink, #fafafa);
+  top: calc(7 * var(--u));
+}
+.e2f08bff29 {
+  position: absolute;
+  font-family: 'Inter Variable', sans-serif;
+  font-weight: 700;
+  font-weight: 700;
+  line-height: calc(32 * var(--u));
+  left: calc(167 * var(--u));
+  font-size: calc(25 * var(--u));
+  color: var(--co-accent, #ff6767);
+  top: calc(9 * var(--u));
+}
+.e37164d85a {
+  background-color: #090909;
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+.e60810c121 {
+  position: absolute;
+  background-color: #101011;
+  display: block;
+  cursor: pointer;
+  height: calc(112 * var(--u));
+  left: 0;
+  overflow: clip;
+  top: 0;
+  width: calc(1440 * var(--u));
+}
+.e09d7f717f {
+  position: absolute;
+  background-color: #c80012;
+  align-content: stretch;
+  display: flex;
+  height: calc(112 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: 0;
+  overflow: clip;
+  top: 0;
+  width: calc(366 * var(--u));
+}
+.ecd9890cce {
+  word-break: break-word;
+  font-family: 'Bebas Neue', sans-serif;
+  font-weight: 400;
+  line-height: calc(50 * var(--u));
+  font-style: normal;
+  position: relative;
+  flex-shrink: 0;
+  font-size: calc(42 * var(--u));
+  text-align: left;
+  color: white;
+  letter-spacing: calc(-0.84 * var(--u));
+  white-space: nowrap;
+}
+.e084c47f6c {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'Bebas Neue', sans-serif;
+  font-weight: 400;
+  line-height: calc(52 * var(--u));
+  left: calc(406 * var(--u));
+  font-style: normal;
+  font-size: calc(43 * var(--u));
+  text-align: left;
+  color: white;
+  top: calc(31 * var(--u));
+  white-space: pre;
+}
+.e52eb8c6c5 {
+  position: absolute;
+  background-color: #101011;
+  display: block;
+  cursor: pointer;
+  height: calc(66 * var(--u));
+  left: 0;
+  overflow: clip;
+  top: 0;
+  width: calc(390 * var(--u));
+}
+.eba28bfb54 {
+  position: absolute;
+  background-color: #c80012;
+  align-content: stretch;
+  display: flex;
+  height: calc(66 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: 0;
+  overflow: clip;
+  top: 0;
+  width: calc(183 * var(--u));
+}
+.e3e9aab101 {
+  word-break: break-word;
+  font-family: 'Bebas Neue', sans-serif;
+  font-weight: 400;
+  line-height: calc(28 * var(--u));
+  font-style: normal;
+  position: relative;
+  flex-shrink: 0;
+  font-size: calc(23 * var(--u));
+  text-align: left;
+  color: white;
+  letter-spacing: calc(-0.46 * var(--u));
+  white-space: nowrap;
+}
+.e1dfac6939 {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'Bebas Neue', sans-serif;
+  font-weight: 400;
+  line-height: calc(23 * var(--u));
+  left: calc(198 * var(--u));
+  font-style: normal;
+  font-size: calc(19 * var(--u));
+  text-align: left;
+  color: white;
+  top: calc(22 * var(--u));
+  white-space: pre;
+}
+.ee1280445a {
+  background-color: #101011;
+  height: calc(694 * var(--u));
+  overflow: clip;
+  position: relative;
+  width: calc(1440 * var(--u));
+}
+.e9f8ea4b35 {
+  position: absolute;
+  height: calc(694 * var(--u));
+  left: 0;
+  top: 0;
+  width: calc(1440 * var(--u));
+}
+.edcd28dbcc {
+  position: absolute;
+  background-image: linear-gradient(
+    to bottom,
+    var(--g-start),
+    var(--g-via) var(--g-stop),
+    var(--g-end)
+  );
+  --g-start: #09090a0a;
+  height: calc(694 * var(--u));
+  left: 0;
+  --g-end: #09090a;
+  top: 0;
+  --g-via: #09090a00;
+  --g-stop: 53%;
+  width: calc(1440 * var(--u));
+}
+.ec4e1d4256 {
+  word-break: break-word;
+  position: absolute;
+  align-content: stretch;
+  display: flex;
+  flex-direction: column;
+  font-family: 'Bebas Neue', sans-serif;
+  font-weight: 400;
+  align-items: flex-start;
+  line-height: calc(116 * var(--u));
+  left: calc(62 * var(--u));
+  font-style: normal;
+  font-size: calc(117 * var(--u));
+  top: calc(128 * var(--u));
+  letter-spacing: calc(-1.17 * var(--u));
+  white-space: nowrap;
+}
+.e1abce6901 {
+  margin-bottom: calc(-4 * var(--u));
+  position: relative;
+  flex-shrink: 0;
+  color: white;
+}
+.e58533de99 {
+  position: relative;
+  flex-shrink: 0;
+  color: #ff333c;
+}
+.ea6ad7529a {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'Inter Variable', sans-serif;
+  font-weight: 500;
+  font-weight: 500;
+  height: calc(90 * var(--u));
+  line-height: calc(26 * var(--u));
+  left: calc(68 * var(--u));
+  font-style: normal;
+  font-size: calc(19 * var(--u));
+  color: white;
+  top: calc(394 * var(--u));
+  letter-spacing: calc(-0.19 * var(--u));
+  width: calc(309 * var(--u));
+}
+.e28d4617b2 {
+  position: absolute;
+  height: calc(694 * var(--u));
+  left: 0;
+  overflow: clip;
+  top: 0;
+  width: calc(1440 * var(--u));
+}
+.eadc43379e {
+  position: absolute;
+  display: flex;
+  height: calc(187.337 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: calc(481.03 * var(--u));
+  top: calc(-6 * var(--u));
+  width: calc(33.971 * var(--u));
+}
+.ecb80004ec {
+  flex: none;
+  rotate: 80.29deg;
+}
+.e279fe5901 {
+  background-color: #e2dcd2;
+  height: calc(2 * var(--u));
+  position: relative;
+  width: calc(189.718 * var(--u));
+}
+.e19337af58 {
+  position: absolute;
+  display: flex;
+  height: calc(187.296 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: calc(490.02 * var(--u));
+  top: calc(-6 * var(--u));
+  width: calc(29.978 * var(--u));
+}
+.e974b08736 {
+  flex: none;
+  rotate: 81.48deg;
+}
+.e0fdb59a3e {
+  background-color: #b4b0a7;
+  height: calc(2 * var(--u));
+  position: relative;
+  width: calc(189.085 * var(--u));
+}
+.e9a34d9932 {
+  position: absolute;
+  display: flex;
+  height: calc(128.456 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: calc(761.05 * var(--u));
+  top: calc(-6.46 * var(--u));
+  width: calc(31.947 * var(--u));
+}
+.e3bafd9112 {
+  flex: none;
+  rotate: 103.19deg;
+}
+.eb18584f81 {
+  background-color: #e2dcd2;
+  height: calc(2 * var(--u));
+  position: relative;
+  width: calc(131.469 * var(--u));
+}
+.e6133c2b19 {
+  position: absolute;
+  display: flex;
+  height: calc(128.513 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: calc(766.07 * var(--u));
+  top: calc(-6.51 * var(--u));
+  width: calc(35.933 * var(--u));
+}
+.eea635d4e4 {
+  flex: none;
+  rotate: 104.88deg;
+}
+.e675535cd3 {
+  background-color: #b4b0a7;
+  height: calc(2 * var(--u));
+  position: relative;
+  width: calc(132.439 * var(--u));
+}
+.ed05dfb013 {
+  position: absolute;
+  display: flex;
+  height: calc(217.292 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: calc(972.02 * var(--u));
+  top: calc(-6 * var(--u));
+  width: calc(33.979 * var(--u));
+}
+.e5b0df3683 {
+  flex: none;
+  rotate: 81.61deg;
+}
+.efe8b1a9e2 {
+  background-color: #e2dcd2;
+  height: calc(2 * var(--u));
+  position: relative;
+  width: calc(219.347 * var(--u));
+}
+.eabc6fc5f6 {
+  position: absolute;
+  display: flex;
+  height: calc(217.256 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: calc(981.02 * var(--u));
+  top: calc(-6 * var(--u));
+  width: calc(29.984 * var(--u));
+}
+.e467c0c667 {
+  flex: none;
+  rotate: 82.65deg;
+}
+.ef29db62fd {
+  background-color: #b4b0a7;
+  height: calc(2 * var(--u));
+  position: relative;
+  width: calc(218.799 * var(--u));
+}
+.ea93bfffbf {
+  position: absolute;
+  display: flex;
+  height: calc(159.371 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: calc(1252.03 * var(--u));
+  top: calc(-6.37 * var(--u));
+  width: calc(31.965 * var(--u));
+}
+.e9f16f50f5 {
+  flex: none;
+  rotate: 100.68deg;
+}
+.edb6c2db91 {
+  background-color: #e2dcd2;
+  height: calc(2 * var(--u));
+  position: relative;
+  width: calc(161.805 * var(--u));
+}
+.e549c7713a {
+  position: absolute;
+  display: flex;
+  height: calc(159.418 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: calc(1257.04 * var(--u));
+  top: calc(-6.42 * var(--u));
+  width: calc(35.956 * var(--u));
+}
+.e9d9985cbf {
+  flex: none;
+  rotate: 102.07deg;
+}
+.eb33ad0419 {
+  background-color: #b4b0a7;
+  height: calc(2 * var(--u));
+  position: relative;
+  width: calc(162.595 * var(--u));
+}
+.e81fc0e5b5 {
+  position: absolute;
+  display: flex;
+  height: calc(337.686 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: calc(415.16 * var(--u));
+  top: calc(141.72 * var(--u));
+  width: calc(232.908 * var(--u));
+}
+.e410156db7 {
+  rotate: -6deg;
+  flex: none;
+}
+.e9b3f33e17 {
+  display: block;
+  cursor: pointer;
+  filter: drop-shadow(calc(1.93 * var(--u)) calc(9.65 * var(--u)) calc(6.755 * var(--u)) #00000066);
+  height: calc(318.45 * var(--u));
+  position: relative;
+  width: calc(200.72 * var(--u));
+}
+.e31e99a05a {
+  position: absolute;
+  height: calc(318.45 * var(--u));
+  left: 0;
+  top: 0;
+  width: calc(200.72 * var(--u));
+}
+.e1c47d2e27 {
+  position: absolute;
+  left: calc(85.4 * var(--u));
+  width: calc(29.915 * var(--u));
+  height: calc(29.915 * var(--u));
+  top: calc(13.99 * var(--u));
+}
+.e12aeeed8a {
+  position: absolute;
+  left: calc(88.78 * var(--u));
+  width: calc(23.16 * var(--u));
+  height: calc(23.16 * var(--u));
+  top: calc(17.37 * var(--u));
+}
+.e14c3d7c6e {
+  position: absolute;
+  left: calc(92.16 * var(--u));
+  width: calc(16.405 * var(--u));
+  height: calc(16.405 * var(--u));
+  top: calc(20.75 * var(--u));
+}
+.e6317860b4 {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'IBM Plex Mono', sans-serif;
+  font-weight: 500;
+  line-height: calc(13.51 * var(--u));
+  left: calc(15.44 * var(--u));
+  font-style: normal;
+  color: #101011;
+  font-size: calc(11.58 * var(--u));
+  text-align: left;
+  top: calc(211.33 * var(--u));
+  letter-spacing: calc(0.1158 * var(--u));
+  white-space: nowrap;
+}
+.e3f1734e85 {
+  position: absolute;
+  left: calc(156.33 * var(--u));
+  width: calc(23.16 * var(--u));
+  height: calc(23.16 * var(--u));
+  top: calc(267.3 * var(--u));
+}
+.e0437c7039 {
+  position: absolute;
+  height: calc(54.037 * var(--u));
+  left: calc(34.44 * var(--u));
+  top: calc(104.22 * var(--u));
+  width: calc(131.834 * var(--u));
+}
+.ef450b1dbe {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'IBM Plex Mono', sans-serif;
+  font-weight: 500;
+  line-height: calc(13.51 * var(--u));
+  left: calc(148.61 * var(--u));
+  font-style: normal;
+  color: #c80012;
+  font-size: calc(11.58 * var(--u));
+  text-align: left;
+  top: calc(211.34 * var(--u));
+  white-space: nowrap;
+}
+.e459bddab7 {
+  position: absolute;
+  display: flex;
+  height: calc(36.733 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: calc(95.05 * var(--u));
+  top: calc(-7.72 * var(--u));
+  width: calc(3.377 * var(--u));
+}
+.e128c4f2c9 {
+  flex: none;
+  rotate: 88.49deg;
+}
+.e0b1c97a6b {
+  background-color: #d7d1c8;
+  height: calc(2.412 * var(--u));
+  position: relative;
+  width: calc(36.683 * var(--u));
+}
+.e443b16fd0 {
+  position: absolute;
+  display: flex;
+  height: calc(36.797 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: calc(99.88 * var(--u));
+  top: calc(-7.85 * var(--u));
+  width: calc(4.339 * var(--u));
+}
+.ee91abe7e5 {
+  flex: none;
+  rotate: 93.01deg;
+}
+.ee29aa9f9e {
+  background-color: #beb9ad;
+  height: calc(2.412 * var(--u));
+  position: relative;
+  width: calc(36.721 * var(--u));
+}
+.e55ecaf2a4 {
+  position: absolute;
+  display: flex;
+  height: calc(331.676 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: calc(645.69 * var(--u));
+  top: calc(86.12 * var(--u));
+  width: calc(222.445 * var(--u));
+}
+.e3ebb374ca {
+  flex: none;
+  rotate: 4deg;
+}
+.e4689e5c51 {
+  position: absolute;
+  height: calc(69.207 * var(--u));
+  left: calc(48.89 * var(--u));
+  overflow: clip;
+  top: calc(96.64 * var(--u));
+  width: calc(102.936 * var(--u));
+}
+.ead03ba8ac {
+  position: absolute;
+  inset: 0.38% 0.42% 0.58% 0.28%;
+}
+.eb32151a69 {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'IBM Plex Mono', sans-serif;
+  font-weight: 500;
+  line-height: calc(13.51 * var(--u));
+  left: calc(148.61 * var(--u));
+  font-style: normal;
+  color: #c80012;
+  font-size: calc(11.58 * var(--u));
+  text-align: left;
+  top: calc(211.33 * var(--u));
+  white-space: nowrap;
+}
+.ee37acb0de {
+  position: absolute;
+  display: flex;
+  height: calc(331.676 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: calc(906.87 * var(--u));
+  top: calc(175.12 * var(--u));
+  width: calc(222.445 * var(--u));
+}
+.e52586abeb {
+  rotate: -4deg;
+  flex: none;
+}
+.e1889bf45f {
+  position: absolute;
+  height: calc(59.682 * var(--u));
+  left: calc(40.68 * var(--u));
+  top: calc(101.4 * var(--u));
+  width: calc(119.364 * var(--u));
+}
+.e4271044af {
+  position: absolute;
+  display: flex;
+  height: calc(337.686 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: calc(1126.93 * var(--u));
+  top: calc(113.72 * var(--u));
+  width: calc(232.908 * var(--u));
+}
+.e0a1ec62c7 {
+  flex: none;
+  rotate: 6deg;
+}
+.ecacd5a623 {
+  position: absolute;
+  height: calc(68.915 * var(--u));
+  left: calc(48.67 * var(--u));
+  overflow: clip;
+  top: calc(96.78 * var(--u));
+  width: calc(103.372 * var(--u));
+}
+.ea10836c31 {
+  position: absolute;
+  display: contents;
+  inset: 0;
+}
+.ee4ad05df7 {
+  position: absolute;
+  inset: 4.52% 0;
+  mask-mode: alpha;
+  mask-composite: intersect;
+  mask-clip: no-clip;
+  mask-repeat: no-repeat;
+  mask-position: calc(-0.326 * var(--u)) calc(-3.096 * var(--u));
+  mask-size: calc(110.009 * var(--u)) calc(79.343 * var(--u));
+}
+.e7f0bbb512 {
+  background-color: #d7d1c8;
+  height: calc(2.413 * var(--u));
+  position: relative;
+  width: calc(36.683 * var(--u));
+}
+.e1c1e498ea {
+  background-color: #beb9ad;
+  height: calc(2.413 * var(--u));
+  position: relative;
+  width: calc(36.721 * var(--u));
+}
+.e89548165d {
+  position: absolute;
+  align-content: stretch;
+  cursor: pointer;
+  display: flex;
+  gap: calc(12 * var(--u));
+  height: calc(66 * var(--u));
+  align-items: flex-start;
+  left: calc(469 * var(--u));
+  overflow: clip;
+  top: calc(571 * var(--u));
+  width: calc(890 * var(--u));
+}
+.ef6e61c3a6 {
+  display: block;
+  height: calc(60 * var(--u));
+  overflow: clip;
+  position: relative;
+  flex-shrink: 0;
+  width: calc(213.5 * var(--u));
+}
+.e04ff87c39 {
+  position: absolute;
+  align-content: stretch;
+  display: flex;
+  height: calc(60 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: 0;
+  overflow: clip;
+  top: 0;
+  width: calc(213.5 * var(--u));
+}
+.e3fc0bd80e {
+  word-break: break-word;
+  font-family: 'IBM Plex Mono', sans-serif;
+  font-weight: 500;
+  line-height: calc(24 * var(--u));
+  font-style: normal;
+  position: relative;
+  flex-shrink: 0;
+  color: #eae8e6;
+  font-size: calc(20 * var(--u));
+  text-align: left;
+  white-space: nowrap;
+}
+.eace41f5ed {
+  position: absolute;
+  background-color: #888889;
+  height: calc(2 * var(--u));
+  left: 0;
+  top: calc(56 * var(--u));
+  width: calc(213.5 * var(--u));
+}
+.e62fc71ea3 {
+  position: absolute;
+  height: calc(60 * var(--u));
+  left: 0;
+  overflow: clip;
+  top: 0;
+  width: calc(213.5 * var(--u));
+}
+.e3d1d934f8 {
+  position: absolute;
+  background-color: #ff222e;
+  height: calc(5 * var(--u));
+  left: 0;
+  top: calc(55 * var(--u));
+  width: calc(213.5 * var(--u));
+}
+.e6c4c293f6 {
+  background-color: #0e0e0e;
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+.e3752b2c58 {
+  position: absolute;
+  background-color: #101011;
+  height: calc(694 * var(--u));
+  left: 0;
+  overflow: clip;
+  top: 0;
+  width: calc(1440 * var(--u));
+}
+.ea7f949f7b {
+  position: absolute;
+  background-color: white;
+  align-content: stretch;
+  cursor: pointer;
+  display: flex;
+  gap: calc(24 * var(--u));
+  height: calc(67 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: calc(68 * var(--u));
+  overflow: clip;
+  top: calc(507 * var(--u));
+  width: calc(245 * var(--u));
+}
+.e665cd46a4 {
+  word-break: break-word;
+  font-family: 'Bebas Neue', sans-serif;
+  font-weight: 400;
+  line-height: calc(34 * var(--u));
+  font-style: normal;
+  position: relative;
+  flex-shrink: 0;
+  color: #101011;
+  font-size: calc(28 * var(--u));
+  text-align: left;
+  letter-spacing: calc(0.28 * var(--u));
+  white-space: nowrap;
+}
+.e4f0fa92d5 {
+  position: relative;
+  flex-shrink: 0;
+  width: calc(25 * var(--u));
+  height: calc(25 * var(--u));
+}
+.e2f27ddff4 {
+  background-color: #101011;
+  height: calc(888 * var(--u));
+  overflow: clip;
+  position: relative;
+  width: calc(390 * var(--u));
+}
+.e1c6389a46 {
+  position: absolute;
+  height: calc(888 * var(--u));
+  left: 0;
+  top: 0;
+  width: calc(390 * var(--u));
+}
+.e906a755e5 {
+  word-break: break-word;
+  position: absolute;
+  align-content: stretch;
+  display: flex;
+  font-family: 'Bebas Neue', sans-serif;
+  font-weight: 400;
+  gap: calc(11 * var(--u));
+  align-items: flex-start;
+  line-height: calc(57 * var(--u));
+  left: calc(20 * var(--u));
+  font-style: normal;
+  font-size: calc(58 * var(--u));
+  top: calc(27 * var(--u));
+  letter-spacing: calc(-0.58 * var(--u));
+  white-space: nowrap;
+}
+.eacf7ba7a0 {
+  position: relative;
+  flex-shrink: 0;
+  color: white;
+}
+.ea0f1f3391 {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'Inter Variable', sans-serif;
+  font-weight: 500;
+  font-weight: 500;
+  line-height: calc(19 * var(--u));
+  left: calc(22 * var(--u));
+  font-style: normal;
+  font-size: calc(14 * var(--u));
+  color: white;
+  top: calc(103 * var(--u));
+  letter-spacing: calc(-0.14 * var(--u));
+  white-space: nowrap;
+}
+.e173a35628 {
+  position: absolute;
+  height: calc(888 * var(--u));
+  left: 0;
+  overflow: clip;
+  top: 0;
+  width: calc(390 * var(--u));
+}
+.e0d6192ae0 {
+  position: absolute;
+  display: flex;
+  height: calc(53.301 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: calc(79.67 * var(--u));
+  top: calc(132 * var(--u));
+  width: calc(13.33 * var(--u));
+}
+.edd8871dc8 {
+  flex: none;
+  rotate: 77.24deg;
+}
+.ea64d8c62f {
+  background-color: #e2dcd2;
+  height: calc(1.364 * var(--u));
+  position: relative;
+  width: calc(54.342 * var(--u));
+}
+.e7c70cee13 {
+  position: absolute;
+  display: flex;
+  height: calc(53.204 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: calc(88.65 * var(--u));
+  top: calc(132 * var(--u));
+  width: calc(9.349 * var(--u));
+}
+.e66b9abdc1 {
+  flex: none;
+  rotate: 81.42deg;
+}
+.e50ed64588 {
+  background-color: #b4b0a7;
+  height: calc(1.364 * var(--u));
+  position: relative;
+  width: calc(53.6 * var(--u));
+}
+.e8871744ab {
+  position: absolute;
+  display: flex;
+  height: calc(31.419 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: calc(282.7 * var(--u));
+  top: calc(131.58 * var(--u));
+  width: calc(11.298 * var(--u));
+}
+.e8f066f6e8 {
+  flex: none;
+  rotate: 107.88deg;
+}
+.ee019637cc {
+  background-color: #e2dcd2;
+  height: calc(1.364 * var(--u));
+  position: relative;
+  width: calc(32.573 * var(--u));
+}
+.ec60f47edf {
+  position: absolute;
+  display: flex;
+  height: calc(31.561 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: calc(287.76 * var(--u));
+  top: calc(131.44 * var(--u));
+  width: calc(15.243 * var(--u));
+}
+.e11f41fd94 {
+  flex: none;
+  rotate: 114.3deg;
+}
+.ea8111556f {
+  background-color: #b4b0a7;
+  height: calc(1.364 * var(--u));
+  position: relative;
+  width: calc(34.015 * var(--u));
+}
+.e064a8bde2 {
+  position: absolute;
+  display: flex;
+  height: calc(67.201 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: calc(92.65 * var(--u));
+  top: calc(366.8 * var(--u));
+  width: calc(11.349 * var(--u));
+}
+.e4ec2ca613 {
+  flex: none;
+  rotate: 98.49deg;
+}
+.e32eade3a0 {
+  background-color: #e2dcd2;
+  height: calc(1.364 * var(--u));
+  position: relative;
+  width: calc(67.742 * var(--u));
+}
+.e598dcb271 {
+  position: absolute;
+  display: flex;
+  height: calc(67.279 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: calc(97.66 * var(--u));
+  top: calc(366.72 * var(--u));
+  width: calc(15.335 * var(--u));
+}
+.e6c7eb7b5a {
+  flex: none;
+  rotate: 101.8deg;
+}
+.e2b1c43a50 {
+  background-color: #b4b0a7;
+  height: calc(1.364 * var(--u));
+  position: relative;
+  width: calc(68.447 * var(--u));
+}
+.e2730da7f2 {
+  position: absolute;
+  display: flex;
+  height: calc(95.171 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: calc(272.65 * var(--u));
+  top: calc(367 * var(--u));
+  width: calc(13.353 * var(--u));
+}
+.e68875fcf6 {
+  flex: none;
+  rotate: 82.8deg;
+}
+.eb977ce9b0 {
+  background-color: #e2dcd2;
+  height: calc(1.364 * var(--u));
+  position: relative;
+  width: calc(95.755 * var(--u));
+}
+.ec1a470136 {
+  position: absolute;
+  display: flex;
+  height: calc(95.114 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: calc(281.64 * var(--u));
+  top: calc(367 * var(--u));
+  width: calc(9.359 * var(--u));
+}
+.e687171141 {
+  flex: none;
+  rotate: 85.19deg;
+}
+.e26c178522 {
+  background-color: #b4b0a7;
+  height: calc(1.364 * var(--u));
+  position: relative;
+  width: calc(95.336 * var(--u));
+}
+.e708f51339 {
+  position: absolute;
+  display: flex;
+  height: calc(236.567 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: calc(23.56 * var(--u));
+  top: calc(158.44 * var(--u));
+  width: calc(160.931 * var(--u));
+}
+.ea32608513 {
+  rotate: -5deg;
+  flex: none;
+}
+.eb1371d921 {
+  display: block;
+  cursor: pointer;
+  filter: drop-shadow(
+    calc(1.364 * var(--u)) calc(6.82 * var(--u)) calc(4.774 * var(--u)) #00000066
+  );
+  height: calc(225.06 * var(--u));
+  position: relative;
+  width: calc(141.856 * var(--u));
+}
+.e3a1b44561 {
+  position: absolute;
+  height: calc(225.06 * var(--u));
+  left: 0;
+  top: 0;
+  width: calc(141.856 * var(--u));
+}
+.e354f5ea7e {
+  position: absolute;
+  left: calc(60.36 * var(--u));
+  width: calc(21.142 * var(--u));
+  height: calc(21.142 * var(--u));
+  top: calc(9.89 * var(--u));
+}
+.e7bd006a77 {
+  position: absolute;
+  left: calc(62.74 * var(--u));
+  width: calc(16.368 * var(--u));
+  height: calc(16.368 * var(--u));
+  top: calc(12.28 * var(--u));
+}
+.e2036c4216 {
+  position: absolute;
+  left: calc(65.13 * var(--u));
+  width: calc(11.594 * var(--u));
+  height: calc(11.594 * var(--u));
+  top: calc(14.66 * var(--u));
+}
+.e599899742 {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'IBM Plex Mono', sans-serif;
+  font-weight: 500;
+  line-height: calc(9.548 * var(--u));
+  left: calc(10.91 * var(--u));
+  font-style: normal;
+  color: #101011;
+  font-size: calc(8.184 * var(--u));
+  text-align: left;
+  top: calc(149.36 * var(--u));
+  letter-spacing: calc(0.0818 * var(--u));
+  white-space: nowrap;
+}
+.ee37447787 {
+  position: absolute;
+  left: calc(110.48 * var(--u));
+  width: calc(16.368 * var(--u));
+  height: calc(16.368 * var(--u));
+  top: calc(188.91 * var(--u));
+}
+.ed76d36821 {
+  position: absolute;
+  height: calc(38.19 * var(--u));
+  left: calc(24.34 * var(--u));
+  top: calc(73.66 * var(--u));
+  width: calc(93.172 * var(--u));
+}
+.ec227eecf6 {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'IBM Plex Mono', sans-serif;
+  font-weight: 500;
+  line-height: calc(9.548 * var(--u));
+  left: calc(105.03 * var(--u));
+  font-style: normal;
+  color: #c80012;
+  font-size: calc(8.184 * var(--u));
+  text-align: left;
+  top: calc(149.36 * var(--u));
+  white-space: nowrap;
+}
+.e4ec65009a {
+  position: absolute;
+  display: flex;
+  height: calc(25.961 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: calc(67.18 * var(--u));
+  top: calc(-5.46 * var(--u));
+  width: calc(2.386 * var(--u));
+}
+.e5d938c70c {
+  background-color: #d7d1c8;
+  height: calc(1.705 * var(--u));
+  position: relative;
+  width: calc(25.925 * var(--u));
+}
+.eecce5ebe8 {
+  position: absolute;
+  display: flex;
+  height: calc(26.006 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: calc(70.59 * var(--u));
+  top: calc(-5.55 * var(--u));
+  width: calc(3.067 * var(--u));
+}
+.e83ecae203 {
+  background-color: #beb9ad;
+  height: calc(1.705 * var(--u));
+  position: relative;
+  width: calc(25.952 * var(--u));
+}
+.eaff3ac7f6 {
+  position: absolute;
+  display: flex;
+  height: calc(234.407 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: calc(201.97 * var(--u));
+  top: calc(137.64 * var(--u));
+  width: calc(157.21 * var(--u));
+}
+.ec163b69c8 {
+  position: absolute;
+  height: calc(48.911 * var(--u));
+  left: calc(34.55 * var(--u));
+  overflow: clip;
+  top: calc(68.3 * var(--u));
+  width: calc(72.748 * var(--u));
+}
+.e2a784ffbf {
+  position: absolute;
+  display: flex;
+  height: calc(234.407 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: calc(11.97 * var(--u));
+  top: calc(408.64 * var(--u));
+  width: calc(157.21 * var(--u));
+}
+.e0cd0a66c2 {
+  position: absolute;
+  height: calc(42.179 * var(--u));
+  left: calc(28.75 * var(--u));
+  top: calc(71.66 * var(--u));
+  width: calc(84.359 * var(--u));
+}
+.e33adca15a {
+  position: absolute;
+  display: flex;
+  height: calc(234.407 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: calc(216.82 * var(--u));
+  top: calc(436.64 * var(--u));
+  width: calc(157.21 * var(--u));
+}
+.e1db9955f1 {
+  position: absolute;
+  height: calc(48.705 * var(--u));
+  left: calc(34.4 * var(--u));
+  overflow: clip;
+  top: calc(68.4 * var(--u));
+  width: calc(73.057 * var(--u));
+}
+.e5f7784cf7 {
+  position: absolute;
+  inset: 4.52% 0;
+  mask-mode: alpha;
+  mask-composite: intersect;
+  mask-clip: no-clip;
+  mask-repeat: no-repeat;
+  mask-position: calc(-0.152 * var(--u)) calc(-2.193 * var(--u));
+  mask-size: calc(76.277 * var(--u)) calc(53.682 * var(--u));
+}
+.e21ff7c01a {
+  position: absolute;
+  align-content: stretch;
+  cursor: pointer;
+  display: flex;
+  gap: calc(4 * var(--u));
+  height: calc(58 * var(--u));
+  align-items: flex-start;
+  left: calc(19 * var(--u));
+  overflow: clip;
+  top: calc(696 * var(--u));
+  width: calc(352 * var(--u));
+}
+.e8e70db421 {
+  display: block;
+  height: calc(54 * var(--u));
+  overflow: clip;
+  position: relative;
+  flex-shrink: 0;
+  width: calc(85 * var(--u));
+}
+.e0d9a012fe {
+  position: absolute;
+  align-content: stretch;
+  display: flex;
+  height: calc(54 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: 0;
+  overflow: clip;
+  top: 0;
+  width: calc(85 * var(--u));
+}
+.eff77d9ac4 {
+  word-break: break-word;
+  font-family: 'IBM Plex Mono', sans-serif;
+  font-weight: 500;
+  line-height: calc(18 * var(--u));
+  font-style: normal;
+  position: relative;
+  flex-shrink: 0;
+  color: #eae8e6;
+  font-size: calc(15 * var(--u));
+  text-align: left;
+  white-space: nowrap;
+}
+.ec391e801f {
+  position: absolute;
+  background-color: #888889;
+  height: calc(2 * var(--u));
+  left: 0;
+  top: calc(50 * var(--u));
+  width: calc(85 * var(--u));
+}
+.e291679a41 {
+  position: absolute;
+  height: calc(54 * var(--u));
+  left: 0;
+  overflow: clip;
+  top: 0;
+  width: calc(85 * var(--u));
+}
+.e0e404ecb4 {
+  position: absolute;
+  background-color: #ff222e;
+  height: calc(5 * var(--u));
+  left: 0;
+  top: calc(49 * var(--u));
+  width: calc(85 * var(--u));
+}
+.e6287703a3 {
+  position: absolute;
+  background-color: #101011;
+  height: calc(888 * var(--u));
+  left: 0;
+  overflow: clip;
+  top: 0;
+  width: calc(390 * var(--u));
+}
+.e73cf12ece {
+  position: absolute;
+  background-color: white;
+  align-content: stretch;
+  cursor: pointer;
+  display: flex;
+  gap: calc(18 * var(--u));
+  height: calc(60 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: calc(22 * var(--u));
+  overflow: clip;
+  top: calc(794 * var(--u));
+  width: calc(346 * var(--u));
+}
+.e98ef81ce1 {
+  word-break: break-word;
+  font-family: 'Bebas Neue', sans-serif;
+  font-weight: 400;
+  line-height: calc(30 * var(--u));
+  font-style: normal;
+  position: relative;
+  flex-shrink: 0;
+  color: #101011;
+  font-size: calc(25 * var(--u));
+  text-align: left;
+  letter-spacing: calc(0.25 * var(--u));
+  white-space: nowrap;
+}
+.edc24a44dd {
+  position: relative;
+  flex-shrink: 0;
+  width: calc(22 * var(--u));
+  height: calc(22 * var(--u));
+}
+.e5ca786222 {
+  height: calc(144 * var(--u));
+  overflow: clip;
+  position: relative;
+  width: calc(216 * var(--u));
+}
+.e5e163a602 {
+  position: absolute;
+  inset: 4.52% 0;
+  mask-mode: alpha;
+  mask-composite: intersect;
+  mask-clip: no-clip;
+  mask-repeat: no-repeat;
+  mask-position: calc(0 * var(--u)) calc(-6.504 * var(--u));
+  mask-size: calc(216 * var(--u)) calc(144 * var(--u));
+}
+.e1a1d1d205 {
+  height: calc(330 * var(--u));
+  position: relative;
+  width: calc(208 * var(--u));
+}
+.e8e5226a5b {
+  position: absolute;
+  height: calc(330 * var(--u));
+  left: 0;
+  top: 0;
+  width: calc(208 * var(--u));
+}
+.e8666d38a8 {
+  position: absolute;
+  left: calc(88.5 * var(--u));
+  width: calc(31 * var(--u));
+  height: calc(31 * var(--u));
+  top: calc(14.5 * var(--u));
+}
+.e829c86188 {
+  position: absolute;
+  left: calc(92 * var(--u));
+  width: calc(24 * var(--u));
+  height: calc(24 * var(--u));
+  top: calc(18 * var(--u));
+}
+.efd59cbc39 {
+  position: absolute;
+  left: calc(95.5 * var(--u));
+  width: calc(17 * var(--u));
+  height: calc(17 * var(--u));
+  top: calc(21.5 * var(--u));
+}
+.e4cb72b640 {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'IBM Plex Mono', sans-serif;
+  font-weight: 500;
+  line-height: calc(14 * var(--u));
+  left: calc(16 * var(--u));
+  font-style: normal;
+  color: #101011;
+  font-size: calc(12 * var(--u));
+  top: calc(219 * var(--u));
+  letter-spacing: calc(0.12 * var(--u));
+  white-space: nowrap;
+}
+.e6d7fec609 {
+  position: absolute;
+  left: calc(162 * var(--u));
+  width: calc(24 * var(--u));
+  height: calc(24 * var(--u));
+  top: calc(277 * var(--u));
+}
+.ee2e654bd3 {
+  height: calc(144 * var(--u));
+  position: relative;
+  width: calc(288 * var(--u));
+}
+.ef75c9f4c2 {
+  height: calc(144 * var(--u));
+  overflow: clip;
+  position: relative;
+  width: calc(214.18 * var(--u));
+}
+.e051cb34bd {
+  height: calc(144 * var(--u));
+  position: relative;
+  width: calc(351.32 * var(--u));
+}
+.e732c69db5 {
+  background-color: var(--co-base, white);
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+.e3f113bf28 {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'Bebas Neue', sans-serif;
+  font-weight: 400;
+  line-height: calc(114 * var(--u));
+  left: calc(72 * var(--u));
+  font-style: normal;
+  font-size: calc(118 * var(--u));
+  color: var(--co-ink, #0e0e0e);
+  top: calc(64 * var(--u));
+  white-space: nowrap;
+}
+.eb4c5a2e00 {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'IBM Plex Mono', sans-serif;
+  font-weight: 500;
+  line-height: calc(20 * var(--u));
+  left: calc(967 * var(--u));
+  font-style: normal;
+  font-size: calc(15 * var(--u));
+  color: var(--co-ink, #0e0e0e);
+  top: calc(122 * var(--u));
+  white-space: pre;
+}
+.e10197327e {
+  position: absolute;
+  display: block;
+  cursor: pointer;
+  height: calc(514 * var(--u));
+  left: calc(72 * var(--u));
+  top: calc(230 * var(--u));
+  width: calc(555 * var(--u));
+}
+.e7062b99db {
+  position: absolute;
+  display: block;
+  cursor: pointer;
+  height: calc(395 * var(--u));
+  left: calc(641 * var(--u));
+  top: calc(230 * var(--u));
+  width: calc(358 * var(--u));
+}
+.eb0c8e30f2 {
+  position: absolute;
+  display: block;
+  cursor: pointer;
+  height: calc(395 * var(--u));
+  left: calc(1013 * var(--u));
+  top: calc(230 * var(--u));
+  width: calc(355 * var(--u));
+}
+.eee91199d8 {
+  word-break: break-word;
+  position: absolute;
+  display: block;
+  cursor: pointer;
+  font-family: 'Bebas Neue', sans-serif;
+  font-weight: 400;
+  line-height: 0;
+  left: calc(72 * var(--u));
+  font-style: normal;
+  font-size: calc(54 * var(--u));
+  color: var(--co-ink, #0e0e0e);
+  text-align: left;
+  top: calc(751 * var(--u));
+  white-space: nowrap;
+}
+.e60e09baf6 {
+  line-height: calc(52 * var(--u));
+}
+.e2d59bed70 {
+  word-break: break-word;
+  position: absolute;
+  display: block;
+  cursor: pointer;
+  font-family: 'Bebas Neue', sans-serif;
+  font-weight: 400;
+  line-height: 0;
+  left: calc(641 * var(--u));
+  font-style: normal;
+  font-size: calc(49 * var(--u));
+  color: var(--co-ink, #0e0e0e);
+  text-align: left;
+  top: calc(640 * var(--u));
+  white-space: nowrap;
+}
+.e0d87556e2 {
+  line-height: calc(48 * var(--u));
+}
+.eb84ffbdee {
+  word-break: break-word;
+  position: absolute;
+  display: block;
+  cursor: pointer;
+  font-family: 'Bebas Neue', sans-serif;
+  font-weight: 400;
+  line-height: 0;
+  left: calc(1013 * var(--u));
+  font-style: normal;
+  font-size: calc(49 * var(--u));
+  color: var(--co-ink, #0e0e0e);
+  text-align: left;
+  top: calc(640 * var(--u));
+  white-space: nowrap;
+}
+.e4eb80e9a7 {
+  word-break: break-word;
+  position: absolute;
+  display: block;
+  cursor: pointer;
+  font-family: 'IBM Plex Mono', sans-serif;
+  font-weight: 500;
+  line-height: 0;
+  left: calc(670.36 * var(--u));
+  font-style: normal;
+  font-size: calc(18 * var(--u));
+  color: var(--co-accent, #c00000);
+  text-align: left;
+  top: calc(750 * var(--u));
+  white-space: nowrap;
+}
+.e47bb5c7e9 {
+  line-height: calc(24 * var(--u));
+  white-space: pre;
+}
+.e4eb297118 {
+  position: absolute;
+  left: calc(643 * var(--u));
+  width: calc(20.52 * var(--u));
+  height: calc(20.52 * var(--u));
+  top: calc(751.08 * var(--u));
+}
+.e053bd38fd {
+  position: absolute;
+  left: 0;
+  width: calc(20.52 * var(--u));
+  height: calc(20.52 * var(--u));
+  top: 0;
+}
+.e81f29151e {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'Bebas Neue', sans-serif;
+  font-weight: 400;
+  line-height: calc(60 * var(--u));
+  left: calc(22 * var(--u));
+  font-style: normal;
+  font-size: calc(62 * var(--u));
+  color: var(--co-ink, #0e0e0e);
+  top: calc(37 * var(--u));
+  white-space: nowrap;
+}
+.e959967018 {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'IBM Plex Mono', sans-serif;
+  font-weight: 500;
+  line-height: calc(16 * var(--u));
+  left: calc(22 * var(--u));
+  font-style: normal;
+  font-size: calc(12 * var(--u));
+  color: var(--co-ink, #0e0e0e);
+  top: calc(114 * var(--u));
+  white-space: pre;
+}
+.ee62ae6102 {
+  position: absolute;
+  display: block;
+  cursor: pointer;
+  height: calc(302 * var(--u));
+  left: calc(22 * var(--u));
+  top: calc(159 * var(--u));
+  width: calc(346 * var(--u));
+}
+.e3860fd3c5 {
+  position: absolute;
+  display: block;
+  cursor: pointer;
+  height: calc(239 * var(--u));
+  left: calc(22 * var(--u));
+  top: calc(520 * var(--u));
+  width: calc(167 * var(--u));
+}
+.ec0504ab2a {
+  position: absolute;
+  display: block;
+  cursor: pointer;
+  height: calc(239 * var(--u));
+  left: calc(201 * var(--u));
+  top: calc(520 * var(--u));
+  width: calc(167 * var(--u));
+}
+.e80f76dfe4 {
+  word-break: break-word;
+  position: absolute;
+  display: block;
+  cursor: pointer;
+  font-family: 'Bebas Neue', sans-serif;
+  font-weight: 400;
+  line-height: 0;
+  left: calc(22 * var(--u));
+  font-style: normal;
+  font-size: calc(30 * var(--u));
+  color: var(--co-ink, #0e0e0e);
+  text-align: left;
+  top: calc(470 * var(--u));
+  white-space: nowrap;
+}
+.e3c8c25a20 {
+  line-height: calc(29 * var(--u));
+}
+.e050ae2618 {
+  word-break: break-word;
+  position: absolute;
+  display: block;
+  cursor: pointer;
+  font-family: 'Bebas Neue', sans-serif;
+  font-weight: 400;
+  line-height: 0;
+  left: calc(22 * var(--u));
+  font-style: normal;
+  font-size: calc(31 * var(--u));
+  color: var(--co-ink, #0e0e0e);
+  text-align: left;
+  top: calc(769 * var(--u));
+  white-space: nowrap;
+}
+.ee2cd8a50b {
+  word-break: break-word;
+  position: absolute;
+  display: block;
+  cursor: pointer;
+  font-family: 'Bebas Neue', sans-serif;
+  font-weight: 400;
+  line-height: 0;
+  left: calc(201 * var(--u));
+  font-style: normal;
+  font-size: calc(31 * var(--u));
+  color: var(--co-ink, #0e0e0e);
+  text-align: left;
+  top: calc(769 * var(--u));
+  white-space: nowrap;
+}
+.ea1de550cf {
+  word-break: break-word;
+  position: absolute;
+  display: block;
+  cursor: pointer;
+  font-family: 'IBM Plex Mono', sans-serif;
+  font-weight: 500;
+  line-height: 0;
+  left: calc(43.28 * var(--u));
+  font-style: normal;
+  font-size: calc(14 * var(--u));
+  color: var(--co-accent, #c00000);
+  text-align: left;
+  top: calc(847 * var(--u));
+  white-space: nowrap;
+}
+.e1d2597261 {
+  line-height: calc(19 * var(--u));
+  white-space: pre;
+}
+.e64d9b566c {
+  position: absolute;
+  left: calc(22 * var(--u));
+  width: calc(15.96 * var(--u));
+  height: calc(15.96 * var(--u));
+  top: calc(847.84 * var(--u));
+}
+.e763a8ef1b {
+  position: absolute;
+  left: 0;
+  width: calc(15.96 * var(--u));
+  height: calc(15.96 * var(--u));
+  top: 0;
+}
+.e17db8132b {
+  background-color: var(--co-base, #111113);
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+.e5191275bb {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'Bebas Neue', sans-serif;
+  font-weight: 400;
+  line-height: calc(114 * var(--u));
+  left: calc(72 * var(--u));
+  font-style: normal;
+  font-size: calc(118 * var(--u));
+  color: var(--co-ink, #fafafa);
+  top: calc(64 * var(--u));
+  white-space: nowrap;
+}
+.ee56654049 {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'IBM Plex Mono', sans-serif;
+  font-weight: 500;
+  line-height: calc(20 * var(--u));
+  left: calc(967 * var(--u));
+  font-style: normal;
+  font-size: calc(15 * var(--u));
+  color: var(--co-ink, #fafafa);
+  top: calc(122 * var(--u));
+  white-space: pre;
+}
+.e3bed3b53c {
+  word-break: break-word;
+  position: absolute;
+  display: block;
+  cursor: pointer;
+  font-family: 'Bebas Neue', sans-serif;
+  font-weight: 400;
+  line-height: 0;
+  left: calc(72 * var(--u));
+  font-style: normal;
+  font-size: calc(54 * var(--u));
+  color: var(--co-ink, #fafafa);
+  text-align: left;
+  top: calc(751 * var(--u));
+  white-space: nowrap;
+}
+.e47066d332 {
+  word-break: break-word;
+  position: absolute;
+  display: block;
+  cursor: pointer;
+  font-family: 'Bebas Neue', sans-serif;
+  font-weight: 400;
+  line-height: 0;
+  left: calc(641 * var(--u));
+  font-style: normal;
+  font-size: calc(49 * var(--u));
+  color: var(--co-ink, #fafafa);
+  text-align: left;
+  top: calc(640 * var(--u));
+  white-space: nowrap;
+}
+.ee6413a9d2 {
+  word-break: break-word;
+  position: absolute;
+  display: block;
+  cursor: pointer;
+  font-family: 'Bebas Neue', sans-serif;
+  font-weight: 400;
+  line-height: 0;
+  left: calc(1013 * var(--u));
+  font-style: normal;
+  font-size: calc(49 * var(--u));
+  color: var(--co-ink, #fafafa);
+  text-align: left;
+  top: calc(640 * var(--u));
+  white-space: nowrap;
+}
+.e50b268de2 {
+  word-break: break-word;
+  position: absolute;
+  display: block;
+  cursor: pointer;
+  font-family: 'IBM Plex Mono', sans-serif;
+  font-weight: 500;
+  line-height: 0;
+  left: calc(670.36 * var(--u));
+  font-style: normal;
+  font-size: calc(18 * var(--u));
+  color: var(--co-accent, #ff6767);
+  text-align: left;
+  top: calc(750 * var(--u));
+  white-space: nowrap;
+}
+.ee0a7c1461 {
+  line-height: calc(24 * var(--u));
+}
+.e61c392fba {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'Bebas Neue', sans-serif;
+  font-weight: 400;
+  line-height: calc(60 * var(--u));
+  left: calc(22 * var(--u));
+  font-style: normal;
+  font-size: calc(62 * var(--u));
+  color: var(--co-ink, #fafafa);
+  top: calc(37 * var(--u));
+  white-space: nowrap;
+}
+.efb673602d {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'IBM Plex Mono', sans-serif;
+  font-weight: 500;
+  line-height: calc(16 * var(--u));
+  left: calc(22 * var(--u));
+  font-style: normal;
+  font-size: calc(12 * var(--u));
+  color: var(--co-ink, #fafafa);
+  top: calc(114 * var(--u));
+  white-space: pre;
+}
+.e8d90e4982 {
+  word-break: break-word;
+  position: absolute;
+  display: block;
+  cursor: pointer;
+  font-family: 'Bebas Neue', sans-serif;
+  font-weight: 400;
+  line-height: 0;
+  left: calc(22 * var(--u));
+  font-style: normal;
+  font-size: calc(30 * var(--u));
+  color: var(--co-ink, #fafafa);
+  text-align: left;
+  top: calc(470 * var(--u));
+  white-space: nowrap;
+}
+.e0898566c7 {
+  word-break: break-word;
+  position: absolute;
+  display: block;
+  cursor: pointer;
+  font-family: 'Bebas Neue', sans-serif;
+  font-weight: 400;
+  line-height: 0;
+  left: calc(22 * var(--u));
+  font-style: normal;
+  font-size: calc(31 * var(--u));
+  color: var(--co-ink, #fafafa);
+  text-align: left;
+  top: calc(769 * var(--u));
+  white-space: nowrap;
+}
+.e0101a9b87 {
+  word-break: break-word;
+  position: absolute;
+  display: block;
+  cursor: pointer;
+  font-family: 'Bebas Neue', sans-serif;
+  font-weight: 400;
+  line-height: 0;
+  left: calc(201 * var(--u));
+  font-style: normal;
+  font-size: calc(31 * var(--u));
+  color: var(--co-ink, #fafafa);
+  text-align: left;
+  top: calc(769 * var(--u));
+  white-space: nowrap;
+}
+.e1f379ef57 {
+  word-break: break-word;
+  position: absolute;
+  display: block;
+  cursor: pointer;
+  font-family: 'IBM Plex Mono', sans-serif;
+  font-weight: 500;
+  line-height: 0;
+  left: calc(43.28 * var(--u));
+  font-style: normal;
+  font-size: calc(14 * var(--u));
+  color: var(--co-accent, #ff6767);
+  text-align: left;
+  top: calc(847 * var(--u));
+  white-space: nowrap;
+}
+.e627fa5da0 {
+  line-height: calc(19 * var(--u));
+}
+.ef69f2491c {
+  background-color: #c80012;
+  height: calc(424 * var(--u));
+  overflow: clip;
+  position: relative;
+  width: calc(1440 * var(--u));
+}
+.e3ef0855e9 {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'Bebas Neue', sans-serif;
+  font-weight: 400;
+  line-height: calc(83 * var(--u));
+  left: calc(72 * var(--u));
+  font-style: normal;
+  font-size: calc(77 * var(--u));
+  color: white;
+  top: calc(46 * var(--u));
+  letter-spacing: calc(-0.77 * var(--u));
+  white-space: nowrap;
+}
+.ea6f8bcafb {
+  position: absolute;
+  display: block;
+  cursor: pointer;
+  height: calc(148 * var(--u));
+  left: calc(72 * var(--u));
+  overflow: clip;
+  top: calc(180 * var(--u));
+  width: calc(419 * var(--u));
+}
+.edc20ee3fb {
+  position: absolute;
+  background-color: white;
+  height: calc(3 * var(--u));
+  left: 0;
+  top: 0;
+  width: calc(419 * var(--u));
+}
+.e836f1007b {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'IBM Plex Mono', sans-serif;
+  font-weight: 500;
+  line-height: calc(30 * var(--u));
+  left: 0;
+  font-style: normal;
+  font-size: calc(25 * var(--u));
+  text-align: left;
+  color: white;
+  top: calc(21 * var(--u));
+  white-space: nowrap;
+}
+.e19029d38d {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'Inter Variable', sans-serif;
+  font-weight: 600;
+  font-weight: 600;
+  line-height: calc(31 * var(--u));
+  left: 0;
+  font-style: normal;
+  font-size: calc(26 * var(--u));
+  text-align: left;
+  color: white;
+  top: calc(74 * var(--u));
+  letter-spacing: calc(-0.78 * var(--u));
+  white-space: nowrap;
+}
+.e553065ed0 {
+  position: absolute;
+  display: block;
+  cursor: pointer;
+  height: calc(148 * var(--u));
+  left: calc(510 * var(--u));
+  overflow: clip;
+  top: calc(180 * var(--u));
+  width: calc(419 * var(--u));
+}
+.efc4b29104 {
+  position: absolute;
+  display: block;
+  cursor: pointer;
+  height: calc(148 * var(--u));
+  left: calc(948 * var(--u));
+  overflow: clip;
+  top: calc(180 * var(--u));
+  width: calc(419 * var(--u));
+}
+.eb224d92c2 {
+  position: absolute;
+  background-color: white;
+  align-content: stretch;
+  cursor: pointer;
+  display: flex;
+  height: calc(64 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: calc(834 * var(--u));
+  overflow: clip;
+  top: calc(56 * var(--u));
+  width: calc(261 * var(--u));
+}
+.ed7684cf74 {
+  word-break: break-word;
+  font-family: 'Inter Variable', sans-serif;
+  font-weight: 600;
+  font-weight: 600;
+  line-height: calc(24 * var(--u));
+  font-style: normal;
+  position: relative;
+  flex-shrink: 0;
+  color: #101011;
+  font-size: calc(20 * var(--u));
+  text-align: left;
+  letter-spacing: calc(-0.4 * var(--u));
+  white-space: nowrap;
+}
+.ebd246fdbd {
+  position: absolute;
+  border-width: var(--u);
+  border-style: solid;
+  border-color: #fff;
+  align-content: stretch;
+  cursor: pointer;
+  display: flex;
+  height: calc(64 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: calc(1107 * var(--u));
+  overflow: clip;
+  top: calc(56 * var(--u));
+  width: calc(261 * var(--u));
+}
+.e3bd937a26 {
+  word-break: break-word;
+  font-family: 'Inter Variable', sans-serif;
+  font-weight: 600;
+  font-weight: 600;
+  line-height: calc(24 * var(--u));
+  font-style: normal;
+  position: relative;
+  flex-shrink: 0;
+  font-size: calc(20 * var(--u));
+  text-align: left;
+  color: white;
+  letter-spacing: calc(-0.4 * var(--u));
+  white-space: nowrap;
+}
+.e54039b3aa {
+  background-color: var(--co-soft, #f5f5f5);
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+.e947fd5dd2 {
+  position: absolute;
+  background-color: #c80012;
+  height: calc(424 * var(--u));
+  left: 0;
+  overflow: clip;
+  top: 0;
+  width: calc(1440 * var(--u));
+}
+.eb0da1b3c0 {
+  background-color: #c80012;
+  height: calc(572 * var(--u));
+  overflow: clip;
+  position: relative;
+  width: calc(390 * var(--u));
+}
+.e47f0ec8b1 {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'Bebas Neue', sans-serif;
+  font-weight: 400;
+  line-height: calc(46 * var(--u));
+  left: calc(22 * var(--u));
+  font-style: normal;
+  font-size: calc(43 * var(--u));
+  color: white;
+  top: calc(29 * var(--u));
+  letter-spacing: calc(-0.43 * var(--u));
+  white-space: nowrap;
+}
+.e155b8a413 {
+  position: absolute;
+  display: block;
+  cursor: pointer;
+  height: calc(111.333 * var(--u));
+  left: calc(22 * var(--u));
+  overflow: clip;
+  top: calc(135 * var(--u));
+  width: calc(346 * var(--u));
+}
+.ea230ab90b {
+  position: absolute;
+  background-color: white;
+  height: calc(3 * var(--u));
+  left: 0;
+  top: 0;
+  width: calc(346 * var(--u));
+}
+.ea02aaee7a {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'IBM Plex Mono', sans-serif;
+  font-weight: 500;
+  line-height: calc(20 * var(--u));
+  left: 0;
+  font-style: normal;
+  font-size: calc(17 * var(--u));
+  text-align: left;
+  color: white;
+  top: calc(42.67 * var(--u));
+  white-space: nowrap;
+}
+.ea69ff24f2 {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'Inter Variable', sans-serif;
+  font-weight: 600;
+  font-weight: 600;
+  line-height: calc(20 * var(--u));
+  left: calc(42 * var(--u));
+  font-style: normal;
+  font-size: calc(17 * var(--u));
+  text-align: left;
+  color: white;
+  top: calc(42.67 * var(--u));
+  letter-spacing: calc(-0.51 * var(--u));
+  white-space: nowrap;
+}
+.e641a0bef2 {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'Inter Variable', sans-serif;
+  font-weight: 600;
+  font-weight: 600;
+  line-height: calc(22 * var(--u));
+  left: calc(318 * var(--u));
+  font-style: normal;
+  font-size: calc(18 * var(--u));
+  text-align: left;
+  color: white;
+  top: calc(42.67 * var(--u));
+  white-space: nowrap;
+}
+.e05697bb6c {
+  position: absolute;
+  display: block;
+  cursor: pointer;
+  height: calc(111.333 * var(--u));
+  left: calc(22 * var(--u));
+  overflow: clip;
+  top: calc(246.33 * var(--u));
+  width: calc(346 * var(--u));
+}
+.ee16eee8be {
+  position: absolute;
+  display: block;
+  cursor: pointer;
+  height: calc(111.333 * var(--u));
+  left: calc(22 * var(--u));
+  overflow: clip;
+  top: calc(357.67 * var(--u));
+  width: calc(346 * var(--u));
+}
+.ea2afab145 {
+  position: absolute;
+  background-color: white;
+  align-content: stretch;
+  cursor: pointer;
+  display: flex;
+  height: calc(50 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: calc(22 * var(--u));
+  overflow: clip;
+  top: calc(494 * var(--u));
+  width: calc(166 * var(--u));
+}
+.e01c9e3758 {
+  word-break: break-word;
+  font-family: 'Inter Variable', sans-serif;
+  font-weight: 600;
+  font-weight: 600;
+  line-height: calc(17 * var(--u));
+  font-style: normal;
+  position: relative;
+  flex-shrink: 0;
+  color: #101011;
+  font-size: calc(14 * var(--u));
+  text-align: left;
+  letter-spacing: calc(-0.28 * var(--u));
+  white-space: nowrap;
+}
+.ea3007bbcd {
+  position: absolute;
+  border-width: var(--u);
+  border-style: solid;
+  border-color: #fff;
+  align-content: stretch;
+  cursor: pointer;
+  display: flex;
+  height: calc(50 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: calc(200 * var(--u));
+  overflow: clip;
+  top: calc(494 * var(--u));
+  width: calc(166 * var(--u));
+}
+.e1bf797419 {
+  word-break: break-word;
+  font-family: 'Inter Variable', sans-serif;
+  font-weight: 600;
+  font-weight: 600;
+  line-height: calc(17 * var(--u));
+  font-style: normal;
+  position: relative;
+  flex-shrink: 0;
+  font-size: calc(14 * var(--u));
+  text-align: left;
+  color: white;
+  letter-spacing: calc(-0.28 * var(--u));
+  white-space: nowrap;
+}
+.ee8799809f {
+  position: absolute;
+  background-color: #c80012;
+  height: calc(572 * var(--u));
+  left: 0;
+  overflow: clip;
+  top: 0;
+  width: calc(390 * var(--u));
+}
+.e918be81e5 {
+  background-color: var(--co-soft, #222225);
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+.e6ff22254e {
+  cursor: pointer;
+  height: calc(590 * var(--u));
+  overflow: clip;
+  position: relative;
+  width: calc(657 * var(--u));
+}
+.ea58692a7a {
+  position: absolute;
+  display: block;
+  height: calc(590 * var(--u));
+  left: 0;
+  overflow: clip;
+  top: 0;
+  width: calc(341 * var(--u));
+}
+.e38e1b152b {
+  position: absolute;
+  background-color: #08090bc2;
+  left: calc(140 * var(--u));
+  overflow: clip;
+  border-radius: calc(31 * var(--u));
+  width: calc(62 * var(--u));
+  height: calc(62 * var(--u));
+  top: calc(264 * var(--u));
+}
+.ed181bbff7 {
+  position: absolute;
+  left: calc(16.74 * var(--u));
+  width: calc(31 * var(--u));
+  height: calc(31 * var(--u));
+  top: calc(15.5 * var(--u));
+}
+.e505c1b6ef {
+  position: absolute;
+  display: block;
+  height: calc(290 * var(--u));
+  left: calc(351 * var(--u));
+  overflow: clip;
+  top: 0;
+  width: calc(148 * var(--u));
+}
+.e795981ce5 {
+  position: absolute;
+  background-color: #08090bc2;
+  left: calc(51 * var(--u));
+  overflow: clip;
+  border-radius: calc(23 * var(--u));
+  width: calc(46 * var(--u));
+  height: calc(46 * var(--u));
+  top: calc(122 * var(--u));
+}
+.e81b160a94 {
+  position: absolute;
+  left: calc(12.42 * var(--u));
+  width: calc(23 * var(--u));
+  height: calc(23 * var(--u));
+  top: calc(11.5 * var(--u));
+}
+.eb508d6973 {
+  position: absolute;
+  display: block;
+  height: calc(290 * var(--u));
+  left: calc(509 * var(--u));
+  overflow: clip;
+  top: 0;
+  width: calc(148 * var(--u));
+}
+.eabfdbfc59 {
+  position: absolute;
+  display: block;
+  height: calc(290 * var(--u));
+  left: calc(351 * var(--u));
+  overflow: clip;
+  top: calc(300 * var(--u));
+  width: calc(148 * var(--u));
+}
+.e3c813ead0 {
+  position: absolute;
+  display: block;
+  height: calc(290 * var(--u));
+  left: calc(509 * var(--u));
+  overflow: clip;
+  top: calc(300 * var(--u));
+  width: calc(148 * var(--u));
+}
+.e76d73ba76 {
+  background-color: #c80012;
+  height: calc(590 * var(--u));
+  overflow: clip;
+  position: relative;
+  width: calc(1440 * var(--u));
+}
+.e48cfb34f1 {
+  position: absolute;
+  cursor: pointer;
+  height: calc(590 * var(--u));
+  left: calc(783 * var(--u));
+  overflow: clip;
+  top: 0;
+  width: calc(657 * var(--u));
+}
+.ee4af71f93 {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'Bebas Neue', sans-serif;
+  font-weight: 400;
+  line-height: calc(80 * var(--u));
+  left: calc(74 * var(--u));
+  font-style: normal;
+  font-size: calc(74 * var(--u));
+  color: white;
+  top: calc(56 * var(--u));
+  letter-spacing: calc(-0.74 * var(--u));
+  white-space: nowrap;
+}
+.e18b7a68ff {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'Bebas Neue', sans-serif;
+  font-weight: 400;
+  line-height: calc(174 * var(--u));
+  left: calc(71 * var(--u));
+  font-style: normal;
+  font-size: calc(161 * var(--u));
+  color: white;
+  top: calc(139 * var(--u));
+  letter-spacing: calc(-8.05 * var(--u));
+  white-space: nowrap;
+}
+.ebbe02f4bc {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'Inter Variable', sans-serif;
+  font-weight: 500;
+  font-weight: 500;
+  line-height: calc(30 * var(--u));
+  left: calc(74 * var(--u));
+  font-style: normal;
+  font-size: calc(25 * var(--u));
+  color: white;
+  top: calc(319 * var(--u));
+  letter-spacing: calc(-0.5 * var(--u));
+  white-space: nowrap;
+}
+.e75b114984 {
+  position: absolute;
+  background-color: #101011;
+  align-content: stretch;
+  cursor: pointer;
+  display: flex;
+  height: calc(64 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: calc(74 * var(--u));
+  overflow: clip;
+  top: calc(483 * var(--u));
+  width: calc(185 * var(--u));
+}
+.e3f3a918a1 {
+  word-break: break-word;
+  font-family: 'Inter Variable', sans-serif;
+  font-weight: 600;
+  font-weight: 600;
+  line-height: calc(25 * var(--u));
+  font-style: normal;
+  position: relative;
+  flex-shrink: 0;
+  font-size: calc(21 * var(--u));
+  text-align: left;
+  color: white;
+  letter-spacing: calc(-0.42 * var(--u));
+  white-space: nowrap;
+}
+.e14c2c00bb {
+  position: absolute;
+  background-color: #101011;
+  align-content: stretch;
+  cursor: pointer;
+  display: flex;
+  height: calc(64 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: calc(270 * var(--u));
+  overflow: clip;
+  top: calc(483 * var(--u));
+  width: calc(185 * var(--u));
+}
+.ea72ae6ea8 {
+  position: absolute;
+  background-color: #101011;
+  align-content: stretch;
+  cursor: pointer;
+  display: flex;
+  height: calc(64 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: calc(466 * var(--u));
+  overflow: clip;
+  top: calc(483 * var(--u));
+  width: calc(185 * var(--u));
+}
+.eb251b0270 {
+  position: absolute;
+  display: block;
+  cursor: pointer;
+  height: calc(62 * var(--u));
+  left: calc(74 * var(--u));
+  top: calc(398 * var(--u));
+  width: calc(347.374 * var(--u));
+}
+.e334582746 {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'Inter Variable', sans-serif;
+  font-weight: 600;
+  font-weight: 600;
+  line-height: normal;
+  left: 0;
+  font-style: normal;
+  font-size: calc(22.915 * var(--u));
+  text-align: left;
+  color: white;
+  top: calc(17 * var(--u));
+  white-space: pre;
+}
+.e26ca5e126 {
+  position: absolute;
+  background-color: #c80012;
+  height: calc(590 * var(--u));
+  left: 0;
+  overflow: clip;
+  top: 0;
+  width: calc(1440 * var(--u));
+}
+.e3d69c4e30 {
+  cursor: pointer;
+  height: calc(273 * var(--u));
+  overflow: clip;
+  position: relative;
+  width: calc(390 * var(--u));
+}
+.e4d2c51488 {
+  position: absolute;
+  display: block;
+  height: calc(273 * var(--u));
+  left: 0;
+  overflow: clip;
+  top: 0;
+  width: calc(204 * var(--u));
+}
+.e007c7d21e {
+  position: absolute;
+  background-color: #08090bc2;
+  left: calc(84 * var(--u));
+  overflow: clip;
+  border-radius: calc(18 * var(--u));
+  width: calc(36 * var(--u));
+  height: calc(36 * var(--u));
+  top: calc(119 * var(--u));
+}
+.e7b34be62d {
+  position: absolute;
+  left: calc(9.72 * var(--u));
+  width: calc(18 * var(--u));
+  height: calc(18 * var(--u));
+  top: calc(9 * var(--u));
+}
+.e417919dd7 {
+  position: absolute;
+  display: block;
+  height: calc(134 * var(--u));
+  left: calc(209 * var(--u));
+  overflow: clip;
+  top: 0;
+  width: calc(88 * var(--u));
+}
+.e7b35c5c76 {
+  position: absolute;
+  background-color: #08090bc2;
+  left: calc(31 * var(--u));
+  overflow: clip;
+  border-radius: calc(13.5 * var(--u));
+  width: calc(27 * var(--u));
+  height: calc(27 * var(--u));
+  top: calc(54 * var(--u));
+}
+.e05d5c17d2 {
+  position: absolute;
+  left: calc(7.29 * var(--u));
+  width: calc(13.5 * var(--u));
+  height: calc(13.5 * var(--u));
+  top: calc(6.75 * var(--u));
+}
+.edcd6b9291 {
+  position: absolute;
+  display: block;
+  height: calc(134 * var(--u));
+  left: calc(302 * var(--u));
+  overflow: clip;
+  top: 0;
+  width: calc(88 * var(--u));
+}
+.ecd9caa0d5 {
+  position: absolute;
+  display: block;
+  height: calc(134 * var(--u));
+  left: calc(209 * var(--u));
+  overflow: clip;
+  top: calc(139 * var(--u));
+  width: calc(88 * var(--u));
+}
+.e34efdba75 {
+  position: absolute;
+  display: block;
+  height: calc(134 * var(--u));
+  left: calc(302 * var(--u));
+  overflow: clip;
+  top: calc(139 * var(--u));
+  width: calc(88 * var(--u));
+}
+.e33302270b {
+  background-color: #c80012;
+  height: calc(708 * var(--u));
+  overflow: clip;
+  position: relative;
+  width: calc(390 * var(--u));
+}
+.efd7c23c21 {
+  position: absolute;
+  cursor: pointer;
+  height: calc(273 * var(--u));
+  left: 0;
+  overflow: clip;
+  top: 0;
+  width: calc(390 * var(--u));
+}
+.e8ca95975e {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'Bebas Neue', sans-serif;
+  font-weight: 400;
+  line-height: calc(48 * var(--u));
+  left: calc(22 * var(--u));
+  font-style: normal;
+  font-size: calc(44 * var(--u));
+  color: white;
+  top: calc(309 * var(--u));
+  letter-spacing: calc(-0.44 * var(--u));
+  white-space: nowrap;
+}
+.e9d9e73167 {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'Bebas Neue', sans-serif;
+  font-weight: 400;
+  line-height: calc(94 * var(--u));
+  left: calc(19 * var(--u));
+  font-style: normal;
+  font-size: calc(87 * var(--u));
+  color: white;
+  top: calc(375 * var(--u));
+  letter-spacing: calc(-4.35 * var(--u));
+  white-space: nowrap;
+}
+.e1b83f9925 {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'Inter Variable', sans-serif;
+  font-weight: 500;
+  font-weight: 500;
+  line-height: calc(22 * var(--u));
+  left: calc(22 * var(--u));
+  font-style: normal;
+  font-size: calc(18 * var(--u));
+  color: white;
+  top: calc(476 * var(--u));
+  letter-spacing: calc(-0.36 * var(--u));
+  white-space: nowrap;
+}
+.e43f4c2e6d {
+  position: absolute;
+  background-color: #101011;
+  align-content: stretch;
+  cursor: pointer;
+  display: flex;
+  height: calc(52 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: calc(22 * var(--u));
+  overflow: clip;
+  top: calc(616 * var(--u));
+  width: calc(110 * var(--u));
+}
+.e6a2770136 {
+  position: absolute;
+  background-color: #101011;
+  align-content: stretch;
+  cursor: pointer;
+  display: flex;
+  height: calc(52 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: calc(140 * var(--u));
+  overflow: clip;
+  top: calc(616 * var(--u));
+  width: calc(110 * var(--u));
+}
+.eb86ed788a {
+  position: absolute;
+  background-color: #101011;
+  align-content: stretch;
+  cursor: pointer;
+  display: flex;
+  height: calc(52 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: calc(258 * var(--u));
+  overflow: clip;
+  top: calc(616 * var(--u));
+  width: calc(110 * var(--u));
+}
+.eb781d75ee {
+  position: absolute;
+  display: block;
+  cursor: pointer;
+  height: calc(48 * var(--u));
+  left: calc(22 * var(--u));
+  top: calc(545 * var(--u));
+  width: calc(269.258 * var(--u));
+}
+.e3c35d5324 {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'Inter Variable', sans-serif;
+  font-weight: 600;
+  font-weight: 600;
+  line-height: normal;
+  left: 0;
+  font-style: normal;
+  font-size: calc(17.741 * var(--u));
+  text-align: left;
+  color: white;
+  top: calc(13.5 * var(--u));
+  white-space: pre;
+}
+.e349ff6d1b {
+  position: absolute;
+  background-color: #c80012;
+  height: calc(708 * var(--u));
+  left: 0;
+  overflow: clip;
+  top: 0;
+  width: calc(390 * var(--u));
+}
+.e5f85f9fde {
+  background-color: var(--co-base, white);
+  height: calc(620 * var(--u));
+  overflow: clip;
+  position: relative;
+  width: calc(1440 * var(--u));
+}
+.eefdc1fd61 {
+  position: absolute;
+  height: calc(514 * var(--u));
+  left: calc(72 * var(--u));
+  top: calc(53 * var(--u));
+  width: calc(609 * var(--u));
+}
+.e557afab0a {
+  position: absolute;
+  display: flex;
+  height: calc(88.312 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: calc(100 * var(--u));
+  top: calc(451.36 * var(--u));
+  width: calc(278.771 * var(--u));
+}
+.e90c1e3243 {
+  background-color: #c80012;
+  align-content: stretch;
+  display: flex;
+  height: calc(60 * var(--u));
+  align-items: center;
+  justify-content: center;
+  overflow: clip;
+  position: relative;
+  width: calc(274 * var(--u));
+}
+.e8546160cf {
+  word-break: break-word;
+  font-family: 'IBM Plex Mono', sans-serif;
+  font-weight: 500;
+  line-height: calc(24 * var(--u));
+  font-style: normal;
+  position: relative;
+  flex-shrink: 0;
+  font-size: calc(20 * var(--u));
+  color: white;
+  white-space: pre;
+}
+.ec15308314 {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'IBM Plex Mono', sans-serif;
+  font-weight: 500;
+  line-height: calc(19 * var(--u));
+  left: calc(747 * var(--u));
+  font-style: normal;
+  font-size: calc(16 * var(--u));
+  color: var(--co-accent, #c80012);
+  top: calc(78 * var(--u));
+  letter-spacing: calc(0.16 * var(--u));
+  white-space: pre;
+}
+.e90cf64320 {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'Bebas Neue', sans-serif;
+  font-weight: 400;
+  line-height: calc(92 * var(--u));
+  left: calc(746 * var(--u));
+  font-style: normal;
+  font-size: calc(85 * var(--u));
+  color: var(--co-ink, #101011);
+  top: calc(119 * var(--u));
+  letter-spacing: calc(-0.85 * var(--u));
+  white-space: nowrap;
+}
+.e9a9fcf952 {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'Inter Variable', sans-serif;
+  font-weight: 700;
+  font-weight: 700;
+  line-height: calc(28 * var(--u));
+  left: calc(747 * var(--u));
+  font-style: normal;
+  font-size: calc(23 * var(--u));
+  color: var(--co-ink, #101011);
+  top: calc(222 * var(--u));
+  letter-spacing: calc(-0.46 * var(--u));
+  white-space: pre;
+}
+.edc62f6d50 {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'Inter Variable', sans-serif;
+  font-weight: 400;
+  font-weight: 400;
+  height: var(--u);
+  line-height: calc(28 * var(--u));
+  left: calc(747 * var(--u));
+  font-style: normal;
+  font-size: calc(21 * var(--u));
+  color: var(--co-ink, #101011);
+  top: calc(276 * var(--u));
+  letter-spacing: calc(-0.21 * var(--u));
+  width: calc(615 * var(--u));
+}
+.ecfbd22976 {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'Inter Variable', sans-serif;
+  font-weight: 400;
+  font-weight: 400;
+  height: var(--u);
+  line-height: calc(28 * var(--u));
+  left: calc(747 * var(--u));
+  font-style: normal;
+  font-size: calc(21 * var(--u));
+  color: var(--co-ink, #101011);
+  top: calc(384 * var(--u));
+  letter-spacing: calc(-0.21 * var(--u));
+  width: calc(615 * var(--u));
+}
+.e65e3cfd16 {
+  position: absolute;
+  background-color: #c80012;
+  align-content: stretch;
+  cursor: pointer;
+  display: flex;
+  height: calc(55 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: calc(747 * var(--u));
+  overflow: clip;
+  top: calc(484 * var(--u));
+  width: calc(264 * var(--u));
+}
+.e9fd5aae3c {
+  word-break: break-word;
+  font-family: 'Inter Variable', sans-serif;
+  font-weight: 600;
+  font-weight: 600;
+  line-height: calc(22 * var(--u));
+  font-style: normal;
+  position: relative;
+  flex-shrink: 0;
+  font-size: calc(18 * var(--u));
+  text-align: left;
+  color: white;
+  letter-spacing: calc(-0.36 * var(--u));
+  white-space: pre;
+}
+.e927dba6d8 {
+  position: absolute;
+  background-color: var(--co-base, white);
+  height: calc(620 * var(--u));
+  left: 0;
+  overflow: clip;
+  top: 0;
+  width: calc(1440 * var(--u));
+}
+.e3f18a4546 {
+  background-color: var(--co-base, white);
+  height: calc(769 * var(--u));
+  overflow: clip;
+  position: relative;
+  width: calc(390 * var(--u));
+}
+.e107cbd9b8 {
+  position: absolute;
+  height: calc(339 * var(--u));
+  left: 0;
+  top: 0;
+  width: calc(390 * var(--u));
+}
+.e297980ac2 {
+  position: absolute;
+  display: flex;
+  height: calc(62.625 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: calc(15 * var(--u));
+  top: calc(261.14 * var(--u));
+  width: calc(193.454 * var(--u));
+}
+.efa11f0f18 {
+  background-color: #c80012;
+  align-content: stretch;
+  display: flex;
+  height: calc(43 * var(--u));
+  align-items: center;
+  justify-content: center;
+  overflow: clip;
+  position: relative;
+  width: calc(190 * var(--u));
+}
+.e0362c8add {
+  word-break: break-word;
+  font-family: 'IBM Plex Mono', sans-serif;
+  font-weight: 500;
+  line-height: calc(17 * var(--u));
+  font-style: normal;
+  position: relative;
+  flex-shrink: 0;
+  font-size: calc(14 * var(--u));
+  color: white;
+  white-space: pre;
+}
+.e3ebf166cb {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'IBM Plex Mono', sans-serif;
+  font-weight: 500;
+  line-height: calc(14 * var(--u));
+  left: calc(22 * var(--u));
+  font-style: normal;
+  font-size: calc(12 * var(--u));
+  color: var(--co-accent, #c80012);
+  top: calc(355 * var(--u));
+  letter-spacing: calc(0.12 * var(--u));
+  white-space: pre;
+}
+.e5e8fc2586 {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'Bebas Neue', sans-serif;
+  font-weight: 400;
+  line-height: calc(46 * var(--u));
+  left: calc(21 * var(--u));
+  font-style: normal;
+  font-size: calc(43 * var(--u));
+  color: var(--co-ink, #101011);
+  top: calc(382 * var(--u));
+  letter-spacing: calc(-0.43 * var(--u));
+  white-space: nowrap;
+}
+.e129c80d86 {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'Inter Variable', sans-serif;
+  font-weight: 700;
+  font-weight: 700;
+  line-height: calc(19 * var(--u));
+  left: calc(22 * var(--u));
+  font-style: normal;
+  font-size: calc(16 * var(--u));
+  color: var(--co-ink, #101011);
+  top: calc(438 * var(--u));
+  letter-spacing: calc(-0.32 * var(--u));
+  white-space: pre;
+}
+.e2bf73f0b3 {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'Inter Variable', sans-serif;
+  font-weight: 400;
+  font-weight: 400;
+  height: var(--u);
+  line-height: calc(21 * var(--u));
+  left: calc(22 * var(--u));
+  font-style: normal;
+  font-size: calc(16 * var(--u));
+  color: var(--co-ink, #101011);
+  top: calc(477 * var(--u));
+  letter-spacing: calc(-0.16 * var(--u));
+  width: calc(346 * var(--u));
+}
+.e9ba6d527c {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'Inter Variable', sans-serif;
+  font-weight: 400;
+  font-weight: 400;
+  height: var(--u);
+  line-height: calc(21 * var(--u));
+  left: calc(22 * var(--u));
+  font-style: normal;
+  font-size: calc(16 * var(--u));
+  color: var(--co-ink, #101011);
+  top: calc(577 * var(--u));
+  letter-spacing: calc(-0.16 * var(--u));
+  width: calc(346 * var(--u));
+}
+.ef58f856ef {
+  position: absolute;
+  background-color: #c80012;
+  align-content: stretch;
+  cursor: pointer;
+  display: flex;
+  height: calc(44 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: calc(22 * var(--u));
+  overflow: clip;
+  top: calc(698 * var(--u));
+  width: calc(202 * var(--u));
+}
+.ea58ec3c60 {
+  word-break: break-word;
+  font-family: 'Inter Variable', sans-serif;
+  font-weight: 600;
+  font-weight: 600;
+  line-height: calc(18 * var(--u));
+  font-style: normal;
+  position: relative;
+  flex-shrink: 0;
+  font-size: calc(15 * var(--u));
+  text-align: left;
+  color: white;
+  letter-spacing: calc(-0.3 * var(--u));
+  white-space: pre;
+}
+.e2f17909ad {
+  position: absolute;
+  background-color: var(--co-base, white);
+  height: calc(769 * var(--u));
+  left: 0;
+  overflow: clip;
+  top: 0;
+  width: calc(390 * var(--u));
+}
+.eceebf1507 {
+  position: absolute;
+  background-color: var(--co-base, #111113);
+  height: calc(620 * var(--u));
+  left: 0;
+  overflow: clip;
+  top: 0;
+  width: calc(1440 * var(--u));
+}
+.e1b189fe21 {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'IBM Plex Mono', sans-serif;
+  font-weight: 500;
+  line-height: calc(19 * var(--u));
+  left: calc(747 * var(--u));
+  font-style: normal;
+  font-size: calc(16 * var(--u));
+  color: var(--co-accent, #ff6767);
+  top: calc(78 * var(--u));
+  letter-spacing: calc(0.16 * var(--u));
+  white-space: pre;
+}
+.e427080720 {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'Bebas Neue', sans-serif;
+  font-weight: 400;
+  line-height: calc(92 * var(--u));
+  left: calc(746 * var(--u));
+  font-style: normal;
+  font-size: calc(85 * var(--u));
+  color: var(--co-ink, #fafafa);
+  top: calc(119 * var(--u));
+  letter-spacing: calc(-0.85 * var(--u));
+  white-space: nowrap;
+}
+.e336e31760 {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'Inter Variable', sans-serif;
+  font-weight: 700;
+  font-weight: 700;
+  line-height: calc(28 * var(--u));
+  left: calc(747 * var(--u));
+  font-style: normal;
+  font-size: calc(23 * var(--u));
+  color: var(--co-ink, #fafafa);
+  top: calc(222 * var(--u));
+  letter-spacing: calc(-0.46 * var(--u));
+  white-space: pre;
+}
+.efcaf7f406 {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'Inter Variable', sans-serif;
+  font-weight: 400;
+  font-weight: 400;
+  height: var(--u);
+  line-height: calc(28 * var(--u));
+  left: calc(747 * var(--u));
+  font-style: normal;
+  font-size: calc(21 * var(--u));
+  color: var(--co-ink, #fafafa);
+  top: calc(276 * var(--u));
+  letter-spacing: calc(-0.21 * var(--u));
+  width: calc(615 * var(--u));
+}
+.e767abe0c2 {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'Inter Variable', sans-serif;
+  font-weight: 400;
+  font-weight: 400;
+  height: var(--u);
+  line-height: calc(28 * var(--u));
+  left: calc(747 * var(--u));
+  font-style: normal;
+  font-size: calc(21 * var(--u));
+  color: var(--co-ink, #fafafa);
+  top: calc(384 * var(--u));
+  letter-spacing: calc(-0.21 * var(--u));
+  width: calc(615 * var(--u));
+}
+.e1e45f44f9 {
+  word-break: break-word;
+  font-family: 'Inter Variable', sans-serif;
+  font-weight: 600;
+  font-weight: 600;
+  line-height: calc(22 * var(--u));
+  font-style: normal;
+  position: relative;
+  flex-shrink: 0;
+  font-size: calc(18 * var(--u));
+  text-align: left;
+  color: white;
+  letter-spacing: calc(-0.36 * var(--u));
+  white-space: nowrap;
+}
+.e7198ae6f3 {
+  position: absolute;
+  background-color: var(--co-base, #111113);
+  height: calc(769 * var(--u));
+  left: 0;
+  overflow: clip;
+  top: 0;
+  width: calc(390 * var(--u));
+}
+.ecb5aaf6c6 {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'IBM Plex Mono', sans-serif;
+  font-weight: 500;
+  line-height: calc(14 * var(--u));
+  left: calc(22 * var(--u));
+  font-style: normal;
+  font-size: calc(12 * var(--u));
+  color: var(--co-accent, #ff6767);
+  top: calc(355 * var(--u));
+  letter-spacing: calc(0.12 * var(--u));
+  white-space: pre;
+}
+.e8db20ed57 {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'Bebas Neue', sans-serif;
+  font-weight: 400;
+  line-height: calc(46 * var(--u));
+  left: calc(21 * var(--u));
+  font-style: normal;
+  font-size: calc(43 * var(--u));
+  color: var(--co-ink, #fafafa);
+  top: calc(382 * var(--u));
+  letter-spacing: calc(-0.43 * var(--u));
+  white-space: nowrap;
+}
+.ed8c0e5ade {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'Inter Variable', sans-serif;
+  font-weight: 700;
+  font-weight: 700;
+  line-height: calc(19 * var(--u));
+  left: calc(22 * var(--u));
+  font-style: normal;
+  font-size: calc(16 * var(--u));
+  color: var(--co-ink, #fafafa);
+  top: calc(438 * var(--u));
+  letter-spacing: calc(-0.32 * var(--u));
+  white-space: pre;
+}
+.e29441785c {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'Inter Variable', sans-serif;
+  font-weight: 400;
+  font-weight: 400;
+  height: var(--u);
+  line-height: calc(21 * var(--u));
+  left: calc(22 * var(--u));
+  font-style: normal;
+  font-size: calc(16 * var(--u));
+  color: var(--co-ink, #fafafa);
+  top: calc(477 * var(--u));
+  letter-spacing: calc(-0.16 * var(--u));
+  width: calc(346 * var(--u));
+}
+.e52cb6988e {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'Inter Variable', sans-serif;
+  font-weight: 400;
+  font-weight: 400;
+  height: var(--u);
+  line-height: calc(21 * var(--u));
+  left: calc(22 * var(--u));
+  font-style: normal;
+  font-size: calc(16 * var(--u));
+  color: var(--co-ink, #fafafa);
+  top: calc(577 * var(--u));
+  letter-spacing: calc(-0.16 * var(--u));
+  width: calc(346 * var(--u));
+}
+.e621a52360 {
+  word-break: break-word;
+  font-family: 'Inter Variable', sans-serif;
+  font-weight: 600;
+  font-weight: 600;
+  line-height: calc(18 * var(--u));
+  font-style: normal;
+  position: relative;
+  flex-shrink: 0;
+  font-size: calc(15 * var(--u));
+  text-align: left;
+  color: white;
+  letter-spacing: calc(-0.3 * var(--u));
+  white-space: nowrap;
+}
+.e747d2619e {
+  background-color: #101011;
+  height: calc(495 * var(--u));
+  overflow: clip;
+  position: relative;
+  width: calc(1440 * var(--u));
+}
+.e2d74cf31e {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'IBM Plex Mono', sans-serif;
+  font-weight: 500;
+  line-height: calc(22 * var(--u));
+  left: calc(72 * var(--u));
+  font-style: normal;
+  font-size: calc(18 * var(--u));
+  color: white;
+  top: calc(78.5 * var(--u));
+  letter-spacing: calc(0.18 * var(--u));
+  white-space: pre;
+}
+.eecd9b64d7 {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'Bebas Neue', sans-serif;
+  font-weight: 400;
+  line-height: calc(116 * var(--u));
+  left: calc(72 * var(--u));
+  font-style: normal;
+  font-size: calc(107 * var(--u));
+  color: white;
+  top: calc(120.5 * var(--u));
+  letter-spacing: calc(-1.07 * var(--u));
+  white-space: nowrap;
+}
+.ed4b650e48 {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'Inter Variable', sans-serif;
+  font-weight: 500;
+  font-weight: 500;
+  line-height: 0;
+  left: calc(72 * var(--u));
+  font-style: normal;
+  font-size: calc(21 * var(--u));
+  color: white;
+  top: calc(246.5 * var(--u));
+  letter-spacing: calc(-0.21 * var(--u));
+  white-space: nowrap;
+}
+.ead17ed70f {
+  line-height: calc(28 * var(--u));
+  margin-bottom: 0;
+  white-space: pre;
+}
+.e63354504e {
+  line-height: calc(28 * var(--u));
+  white-space: pre;
+}
+.e57172d83f {
+  position: absolute;
+  background-color: white;
+  align-content: stretch;
+  cursor: pointer;
+  display: flex;
+  height: calc(68 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: calc(72 * var(--u));
+  overflow: clip;
+  top: calc(337.5 * var(--u));
+  width: calc(254 * var(--u));
+}
+.e2e859beb2 {
+  word-break: break-word;
+  font-family: 'Inter Variable', sans-serif;
+  font-weight: 600;
+  font-weight: 600;
+  line-height: calc(25 * var(--u));
+  font-style: normal;
+  position: relative;
+  flex-shrink: 0;
+  color: #101011;
+  font-size: calc(21 * var(--u));
+  text-align: left;
+  letter-spacing: calc(-0.42 * var(--u));
+  white-space: nowrap;
+}
+.e4be29c52b {
+  position: absolute;
+  border-width: var(--u);
+  border-style: solid;
+  border-color: #fff;
+  align-content: stretch;
+  cursor: pointer;
+  display: flex;
+  gap: calc(6.6 * var(--u));
+  height: calc(68 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: calc(344 * var(--u));
+  overflow: clip;
+  top: calc(337.5 * var(--u));
+  width: calc(236 * var(--u));
+}
+.ebdca82248 {
+  position: absolute;
+  left: 0;
+  width: calc(22 * var(--u));
+  height: calc(22 * var(--u));
+  top: 0;
+}
+.e5c2450f39 {
+  word-break: break-word;
+  font-family: 'Inter Variable', sans-serif;
+  font-weight: 600;
+  font-weight: 600;
+  line-height: calc(25 * var(--u));
+  font-style: normal;
+  position: relative;
+  flex-shrink: 0;
+  font-size: calc(21 * var(--u));
+  text-align: left;
+  color: white;
+  letter-spacing: calc(-0.42 * var(--u));
+  white-space: pre;
+}
+.ee508b0152 {
+  position: absolute;
+  display: block;
+  cursor: pointer;
+  height: calc(247 * var(--u));
+  left: calc(72 * var(--u));
+  top: calc(78.5 * var(--u));
+  width: calc(612 * var(--u));
+}
+.e693d89a38 {
+  position: absolute;
+  background-color: #535255;
+  display: block;
+  cursor: pointer;
+  height: calc(495 * var(--u));
+  left: calc(763.2 * var(--u));
+  overflow: clip;
+  top: 0;
+  width: calc(676.8 * var(--u));
+}
+.ed7c1bd1b4 {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  left: calc(-802.07 * var(--u));
+  width: calc(2316.125 * var(--u));
+  height: calc(2316.125 * var(--u));
+  top: calc(-935.31 * var(--u));
+}
+.eb7ed8f644 {
+  rotate: -24deg;
+  flex: none;
+}
+.e5dabf8457 {
+  position: relative;
+  width: calc(1754.266 * var(--u));
+  height: calc(1754.266 * var(--u));
+}
+.ecd42859da {
+  position: absolute;
+  background-color: #1c1b1c;
+  height: calc(179.163 * var(--u));
+  left: calc(236.28 * var(--u));
+  border-radius: calc(6 * var(--u));
+  top: calc(810.81 * var(--u));
+  width: calc(185.283 * var(--u));
+}
+.ed8b3f66fa {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(169.163 * var(--u));
+  left: calc(241.28 * var(--u));
+  border-radius: calc(3 * var(--u));
+  top: calc(815.81 * var(--u));
+  width: calc(105.523 * var(--u));
+}
+.e5fa212e7f {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(98.206 * var(--u));
+  left: calc(351.81 * var(--u));
+  border-radius: calc(3 * var(--u));
+  top: calc(815.81 * var(--u));
+  width: calc(64.76 * var(--u));
+}
+.e38a140ce9 {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(65.957 * var(--u));
+  left: calc(351.81 * var(--u));
+  border-radius: calc(3 * var(--u));
+  top: calc(919.01 * var(--u));
+  width: calc(64.76 * var(--u));
+}
+.ecd097eefe {
+  position: absolute;
+  background-color: #1c1b1c;
+  height: calc(179.163 * var(--u));
+  left: calc(236.28 * var(--u));
+  border-radius: calc(6 * var(--u));
+  top: calc(1036.21 * var(--u));
+  width: calc(185.283 * var(--u));
+}
+.e210391cde {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(169.163 * var(--u));
+  left: calc(241.28 * var(--u));
+  border-radius: calc(3 * var(--u));
+  top: calc(1041.21 * var(--u));
+  width: calc(57.349 * var(--u));
+}
+.ef4117fb06 {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(62.374 * var(--u));
+  left: calc(303.63 * var(--u));
+  border-radius: calc(3 * var(--u));
+  top: calc(1041.21 * var(--u));
+  width: calc(112.934 * var(--u));
+}
+.eac7cec0fd {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(101.79 * var(--u));
+  left: calc(303.63 * var(--u));
+  border-radius: calc(3 * var(--u));
+  top: calc(1108.58 * var(--u));
+  width: calc(112.934 * var(--u));
+}
+.e20a3c1f8a {
+  position: absolute;
+  background-color: #1c1b1c;
+  left: calc(455.57 * var(--u));
+  border-radius: calc(6 * var(--u));
+  width: calc(185.283 * var(--u));
+  height: calc(185.283 * var(--u));
+  top: calc(372.24 * var(--u));
+}
+.e9a7babcd3 {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(175.283 * var(--u));
+  left: calc(460.57 * var(--u));
+  border-radius: calc(3 * var(--u));
+  top: calc(377.24 * var(--u));
+  width: calc(57.349 * var(--u));
+}
+.e39ce6cf53 {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(101.817 * var(--u));
+  left: calc(522.92 * var(--u));
+  border-radius: calc(3 * var(--u));
+  top: calc(377.24 * var(--u));
+  width: calc(112.934 * var(--u));
+}
+.e62678be1e {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(68.466 * var(--u));
+  left: calc(522.92 * var(--u));
+  border-radius: calc(3 * var(--u));
+  top: calc(484.06 * var(--u));
+  width: calc(112.934 * var(--u));
+}
+.e0fc6206fc {
+  position: absolute;
+  background-color: #1c1b1c;
+  left: calc(455.57 * var(--u));
+  border-radius: calc(6 * var(--u));
+  width: calc(185.283 * var(--u));
+  height: calc(185.283 * var(--u));
+  top: calc(591.52 * var(--u));
+}
+.eb88829fe7 {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(175.283 * var(--u));
+  left: calc(460.57 * var(--u));
+  border-radius: calc(3 * var(--u));
+  top: calc(596.52 * var(--u));
+  width: calc(105.523 * var(--u));
+}
+.eb0c018fde {
+  position: absolute;
+  background-color: #2e2d30;
+  left: calc(571.09 * var(--u));
+  border-radius: calc(3 * var(--u));
+  width: calc(64.76 * var(--u));
+  height: calc(64.76 * var(--u));
+  top: calc(596.52 * var(--u));
+}
+.eebabbd7e4 {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(105.523 * var(--u));
+  left: calc(571.09 * var(--u));
+  border-radius: calc(3 * var(--u));
+  top: calc(666.28 * var(--u));
+  width: calc(64.76 * var(--u));
+}
+.efa158740b {
+  position: absolute;
+  background-color: #1c1b1c;
+  height: calc(179.163 * var(--u));
+  left: calc(455.57 * var(--u));
+  border-radius: calc(6 * var(--u));
+  top: calc(810.81 * var(--u));
+  width: calc(185.283 * var(--u));
+}
+.efad117b15 {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(169.163 * var(--u));
+  left: calc(460.57 * var(--u));
+  border-radius: calc(3 * var(--u));
+  top: calc(815.81 * var(--u));
+  width: calc(57.349 * var(--u));
+}
+.e23d250b69 {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(98.206 * var(--u));
+  left: calc(522.92 * var(--u));
+  border-radius: calc(3 * var(--u));
+  top: calc(815.81 * var(--u));
+  width: calc(112.934 * var(--u));
+}
+.eb60bf9a65 {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(65.957 * var(--u));
+  left: calc(522.92 * var(--u));
+  border-radius: calc(3 * var(--u));
+  top: calc(919.01 * var(--u));
+  width: calc(112.934 * var(--u));
+}
+.e5385ee9ba {
+  position: absolute;
+  background-color: #1c1b1c;
+  height: calc(179.163 * var(--u));
+  left: calc(455.57 * var(--u));
+  border-radius: calc(6 * var(--u));
+  top: calc(1036.21 * var(--u));
+  width: calc(185.283 * var(--u));
+}
+.e4515681bc {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(169.163 * var(--u));
+  left: calc(460.57 * var(--u));
+  border-radius: calc(3 * var(--u));
+  top: calc(1041.21 * var(--u));
+  width: calc(105.523 * var(--u));
+}
+.efdcd85f32 {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(62.374 * var(--u));
+  left: calc(571.09 * var(--u));
+  border-radius: calc(3 * var(--u));
+  top: calc(1041.21 * var(--u));
+  width: calc(64.76 * var(--u));
+}
+.e6884a6873 {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(101.79 * var(--u));
+  left: calc(571.09 * var(--u));
+  border-radius: calc(3 * var(--u));
+  top: calc(1108.58 * var(--u));
+  width: calc(64.76 * var(--u));
+}
+.eedb627037 {
+  position: absolute;
+  background-color: #1c1b1c;
+  left: calc(674.85 * var(--u));
+  border-radius: calc(6 * var(--u));
+  width: calc(185.283 * var(--u));
+  height: calc(185.283 * var(--u));
+  top: calc(372.24 * var(--u));
+}
+.e7ae17fc00 {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(175.283 * var(--u));
+  left: calc(679.85 * var(--u));
+  border-radius: calc(3 * var(--u));
+  top: calc(377.24 * var(--u));
+  width: calc(105.523 * var(--u));
+}
+.e1ac8ea8cc {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(101.817 * var(--u));
+  left: calc(790.37 * var(--u));
+  border-radius: calc(3 * var(--u));
+  top: calc(377.24 * var(--u));
+  width: calc(64.76 * var(--u));
+}
+.ee64d03097 {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(68.466 * var(--u));
+  left: calc(790.37 * var(--u));
+  border-radius: calc(3 * var(--u));
+  top: calc(484.06 * var(--u));
+  width: calc(64.76 * var(--u));
+}
+.e506e995c7 {
+  position: absolute;
+  background-color: #1c1b1c;
+  left: calc(674.85 * var(--u));
+  border-radius: calc(6 * var(--u));
+  width: calc(185.283 * var(--u));
+  height: calc(185.283 * var(--u));
+  top: calc(591.52 * var(--u));
+}
+.ebd1165560 {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(175.283 * var(--u));
+  left: calc(679.85 * var(--u));
+  border-radius: calc(3 * var(--u));
+  top: calc(596.52 * var(--u));
+  width: calc(57.349 * var(--u));
+}
+.e51686b2f2 {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(64.76 * var(--u));
+  left: calc(742.2 * var(--u));
+  border-radius: calc(3 * var(--u));
+  top: calc(596.52 * var(--u));
+  width: calc(112.934 * var(--u));
+}
+.e1dc3b9f09 {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(105.523 * var(--u));
+  left: calc(742.2 * var(--u));
+  border-radius: calc(3 * var(--u));
+  top: calc(666.28 * var(--u));
+  width: calc(112.934 * var(--u));
+}
+.eeeb193f3e {
+  position: absolute;
+  background-color: #1c1b1c;
+  height: calc(179.163 * var(--u));
+  left: calc(674.85 * var(--u));
+  border-radius: calc(6 * var(--u));
+  top: calc(810.81 * var(--u));
+  width: calc(185.283 * var(--u));
+}
+.e30ba65a84 {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(169.163 * var(--u));
+  left: calc(679.85 * var(--u));
+  border-radius: calc(3 * var(--u));
+  top: calc(815.81 * var(--u));
+  width: calc(105.523 * var(--u));
+}
+.e36c98f1fe {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(98.206 * var(--u));
+  left: calc(790.37 * var(--u));
+  border-radius: calc(3 * var(--u));
+  top: calc(815.81 * var(--u));
+  width: calc(64.76 * var(--u));
+}
+.e6b3251193 {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(65.957 * var(--u));
+  left: calc(790.37 * var(--u));
+  border-radius: calc(3 * var(--u));
+  top: calc(919.01 * var(--u));
+  width: calc(64.76 * var(--u));
+}
+.e5c9a8e1f9 {
+  position: absolute;
+  background-color: #1c1b1c;
+  height: calc(179.163 * var(--u));
+  left: calc(674.85 * var(--u));
+  border-radius: calc(6 * var(--u));
+  top: calc(1036.21 * var(--u));
+  width: calc(185.283 * var(--u));
+}
+.ebc6f1ce15 {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(169.163 * var(--u));
+  left: calc(679.85 * var(--u));
+  border-radius: calc(3 * var(--u));
+  top: calc(1041.21 * var(--u));
+  width: calc(57.349 * var(--u));
+}
+.ec9470bfb4 {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(62.374 * var(--u));
+  left: calc(742.2 * var(--u));
+  border-radius: calc(3 * var(--u));
+  top: calc(1041.21 * var(--u));
+  width: calc(112.934 * var(--u));
+}
+.e18911b495 {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(101.79 * var(--u));
+  left: calc(742.2 * var(--u));
+  border-radius: calc(3 * var(--u));
+  top: calc(1108.58 * var(--u));
+  width: calc(112.934 * var(--u));
+}
+.e514df0918 {
+  position: absolute;
+  background-color: #1c1b1c;
+  left: calc(894.13 * var(--u));
+  border-radius: calc(6 * var(--u));
+  width: calc(185.283 * var(--u));
+  height: calc(185.283 * var(--u));
+  top: calc(591.52 * var(--u));
+}
+.ef402d1d7c {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(175.283 * var(--u));
+  left: calc(899.13 * var(--u));
+  border-radius: calc(3 * var(--u));
+  top: calc(596.52 * var(--u));
+  width: calc(105.523 * var(--u));
+}
+.e5e62ab076 {
+  position: absolute;
+  background-color: #2e2d30;
+  left: calc(1009.66 * var(--u));
+  border-radius: calc(3 * var(--u));
+  width: calc(64.76 * var(--u));
+  height: calc(64.76 * var(--u));
+  top: calc(596.52 * var(--u));
+}
+.e061b072bd {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(105.523 * var(--u));
+  left: calc(1009.66 * var(--u));
+  border-radius: calc(3 * var(--u));
+  top: calc(666.28 * var(--u));
+  width: calc(64.76 * var(--u));
+}
+.e0728774dc {
+  position: absolute;
+  background-color: #1c1b1c;
+  height: calc(179.163 * var(--u));
+  left: calc(894.13 * var(--u));
+  border-radius: calc(6 * var(--u));
+  top: calc(810.81 * var(--u));
+  width: calc(185.283 * var(--u));
+}
+.ef694ffb78 {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(169.163 * var(--u));
+  left: calc(899.13 * var(--u));
+  border-radius: calc(3 * var(--u));
+  top: calc(815.81 * var(--u));
+  width: calc(57.349 * var(--u));
+}
+.ea7c1cd65d {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(98.206 * var(--u));
+  left: calc(961.48 * var(--u));
+  border-radius: calc(3 * var(--u));
+  top: calc(815.81 * var(--u));
+  width: calc(112.934 * var(--u));
+}
+.e05d0f3cd7 {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(65.957 * var(--u));
+  left: calc(961.48 * var(--u));
+  border-radius: calc(3 * var(--u));
+  top: calc(919.01 * var(--u));
+  width: calc(112.934 * var(--u));
+}
+.e19cc28c4c {
+  position: absolute;
+  background-color: #1c1b1c;
+  height: calc(179.163 * var(--u));
+  left: calc(894.13 * var(--u));
+  border-radius: calc(6 * var(--u));
+  top: calc(1036.21 * var(--u));
+  width: calc(185.283 * var(--u));
+}
+.e92bf4523b {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(169.163 * var(--u));
+  left: calc(899.13 * var(--u));
+  border-radius: calc(3 * var(--u));
+  top: calc(1041.21 * var(--u));
+  width: calc(105.523 * var(--u));
+}
+.e140f9f3a4 {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(62.374 * var(--u));
+  left: calc(1009.66 * var(--u));
+  border-radius: calc(3 * var(--u));
+  top: calc(1041.21 * var(--u));
+  width: calc(64.76 * var(--u));
+}
+.e895333b77 {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(101.79 * var(--u));
+  left: calc(1009.66 * var(--u));
+  border-radius: calc(3 * var(--u));
+  top: calc(1108.58 * var(--u));
+  width: calc(64.76 * var(--u));
+}
+.e759b7ab07 {
+  position: absolute;
+  background-color: #1c1b1c;
+  left: calc(894.13 * var(--u));
+  border-radius: calc(6 * var(--u));
+  width: calc(185.283 * var(--u));
+  height: calc(185.283 * var(--u));
+  top: calc(1249.37 * var(--u));
+}
+.ec5e881c31 {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(175.283 * var(--u));
+  left: calc(899.13 * var(--u));
+  border-radius: calc(3 * var(--u));
+  top: calc(1254.37 * var(--u));
+  width: calc(57.349 * var(--u));
+}
+.ed2d85ef45 {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(101.817 * var(--u));
+  left: calc(961.48 * var(--u));
+  border-radius: calc(3 * var(--u));
+  top: calc(1254.37 * var(--u));
+  width: calc(112.934 * var(--u));
+}
+.e1f45527ae {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(68.466 * var(--u));
+  left: calc(961.48 * var(--u));
+  border-radius: calc(3 * var(--u));
+  top: calc(1361.19 * var(--u));
+  width: calc(112.934 * var(--u));
+}
+.e0e8f679c9 {
+  position: absolute;
+  background-color: #1c1b1c;
+  left: calc(1113.42 * var(--u));
+  border-radius: calc(6 * var(--u));
+  width: calc(185.283 * var(--u));
+  height: calc(185.283 * var(--u));
+  top: calc(591.52 * var(--u));
+}
+.ec0fafd3a4 {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(175.283 * var(--u));
+  left: calc(1118.42 * var(--u));
+  border-radius: calc(3 * var(--u));
+  top: calc(596.52 * var(--u));
+  width: calc(57.349 * var(--u));
+}
+.ef36992ab9 {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(64.76 * var(--u));
+  left: calc(1180.77 * var(--u));
+  border-radius: calc(3 * var(--u));
+  top: calc(596.52 * var(--u));
+  width: calc(112.934 * var(--u));
+}
+.e6c0166ba7 {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(105.523 * var(--u));
+  left: calc(1180.77 * var(--u));
+  border-radius: calc(3 * var(--u));
+  top: calc(666.28 * var(--u));
+  width: calc(112.934 * var(--u));
+}
+.e8ff278495 {
+  position: absolute;
+  background-color: #1c1b1c;
+  height: calc(179.163 * var(--u));
+  left: calc(1113.42 * var(--u));
+  border-radius: calc(6 * var(--u));
+  top: calc(810.81 * var(--u));
+  width: calc(185.283 * var(--u));
+}
+.e323f6e7d0 {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(169.163 * var(--u));
+  left: calc(1118.42 * var(--u));
+  border-radius: calc(3 * var(--u));
+  top: calc(815.81 * var(--u));
+  width: calc(105.523 * var(--u));
+}
+.e6d5a86860 {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(98.206 * var(--u));
+  left: calc(1228.94 * var(--u));
+  border-radius: calc(3 * var(--u));
+  top: calc(815.81 * var(--u));
+  width: calc(64.76 * var(--u));
+}
+.e96132968a {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(65.957 * var(--u));
+  left: calc(1228.94 * var(--u));
+  border-radius: calc(3 * var(--u));
+  top: calc(919.01 * var(--u));
+  width: calc(64.76 * var(--u));
+}
+.efddf1f472 {
+  position: absolute;
+  background-color: #1c1b1c;
+  height: calc(179.163 * var(--u));
+  left: calc(1113.42 * var(--u));
+  border-radius: calc(6 * var(--u));
+  top: calc(1036.21 * var(--u));
+  width: calc(185.283 * var(--u));
+}
+.efa359d80c {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(169.163 * var(--u));
+  left: calc(1118.42 * var(--u));
+  border-radius: calc(3 * var(--u));
+  top: calc(1041.21 * var(--u));
+  width: calc(57.349 * var(--u));
+}
+.ebf917dfa3 {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(62.374 * var(--u));
+  left: calc(1180.77 * var(--u));
+  border-radius: calc(3 * var(--u));
+  top: calc(1041.21 * var(--u));
+  width: calc(112.934 * var(--u));
+}
+.ea08a54318 {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(101.79 * var(--u));
+  left: calc(1180.77 * var(--u));
+  border-radius: calc(3 * var(--u));
+  top: calc(1108.58 * var(--u));
+  width: calc(112.934 * var(--u));
+}
+.eb748b272a {
+  position: absolute;
+  background-color: #1c1b1c;
+  left: calc(1113.42 * var(--u));
+  border-radius: calc(6 * var(--u));
+  width: calc(185.283 * var(--u));
+  height: calc(185.283 * var(--u));
+  top: calc(1249.37 * var(--u));
+}
+.e55dc1554c {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(175.283 * var(--u));
+  left: calc(1118.42 * var(--u));
+  border-radius: calc(3 * var(--u));
+  top: calc(1254.37 * var(--u));
+  width: calc(105.523 * var(--u));
+}
+.e2bd02259b {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(101.817 * var(--u));
+  left: calc(1228.94 * var(--u));
+  border-radius: calc(3 * var(--u));
+  top: calc(1254.37 * var(--u));
+  width: calc(64.76 * var(--u));
+}
+.ea7b314900 {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(68.466 * var(--u));
+  left: calc(1228.94 * var(--u));
+  border-radius: calc(3 * var(--u));
+  top: calc(1361.19 * var(--u));
+  width: calc(64.76 * var(--u));
+}
+.e0fbd59bd9 {
+  position: absolute;
+  background-color: #fa1d28;
+  height: calc(1754.266 * var(--u));
+  left: calc(860.13 * var(--u));
+  top: 0;
+  width: calc(34 * var(--u));
+}
+.e0dcdff825 {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'Inter Variable', sans-serif;
+  font-weight: 600;
+  font-weight: 600;
+  line-height: calc(20 * var(--u));
+  left: calc(945.77 * var(--u));
+  font-style: normal;
+  color: #f1f1f4;
+  font-size: calc(17 * var(--u));
+  text-align: left;
+  top: calc(783.81 * var(--u));
+  white-space: nowrap;
+}
+.e615e748a3 {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'Inter Variable', sans-serif;
+  font-weight: 600;
+  font-weight: 600;
+  line-height: calc(20 * var(--u));
+  left: calc(689.64 * var(--u));
+  font-style: normal;
+  color: #f1f1f4;
+  font-size: calc(17 * var(--u));
+  text-align: left;
+  top: calc(1003.09 * var(--u));
+  white-space: nowrap;
+}
+.e5b2f1050a {
+  position: absolute;
+  display: flex;
+  height: calc(74 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: calc(867.13 * var(--u));
+  top: calc(863.16 * var(--u));
+  width: calc(20 * var(--u));
+}
+.ebbf7ed3a2 {
+  rotate: -90deg;
+  flex: none;
+}
+.e563a41b2c {
+  word-break: break-word;
+  font-family: 'Inter Variable', sans-serif;
+  font-weight: 600;
+  font-weight: 600;
+  line-height: calc(20 * var(--u));
+  font-style: normal;
+  position: relative;
+  font-size: calc(17 * var(--u));
+  text-align: left;
+  color: white;
+  white-space: nowrap;
+}
+.ec8f57419d {
+  position: absolute;
+  display: flex;
+  height: calc(50 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: calc(1086.92 * var(--u));
+  top: calc(847.75 * var(--u));
+  width: calc(19 * var(--u));
+}
+.ea9bc515d7 {
+  word-break: break-word;
+  font-family: 'Inter Variable', sans-serif;
+  font-weight: 600;
+  font-weight: 600;
+  line-height: calc(19 * var(--u));
+  font-style: normal;
+  position: relative;
+  color: #f1f1f4;
+  font-size: calc(16 * var(--u));
+  text-align: left;
+  white-space: nowrap;
+}
+.ee22aefb96 {
+  position: absolute;
+  display: flex;
+  height: calc(46 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: calc(648.35 * var(--u));
+  top: calc(672.13 * var(--u));
+  width: calc(19 * var(--u));
+}
+.e8ff62730a {
+  position: absolute;
+  left: calc(290.2 * var(--u));
+  width: calc(56.68 * var(--u));
+  height: calc(56.68 * var(--u));
+  top: calc(211.09 * var(--u));
+}
+.e640058a63 {
+  position: absolute;
+  left: calc(305.54 * var(--u));
+  width: calc(26 * var(--u));
+  height: calc(26 * var(--u));
+  top: calc(226.43 * var(--u));
+}
+.e7c77e2af8 {
+  position: absolute;
+  display: flex;
+  height: calc(87.304 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: calc(43.91 * var(--u));
+  top: calc(195.78 * var(--u));
+  width: calc(249.25 * var(--u));
+}
+.e87619eb5d {
+  rotate: -7deg;
+  flex: none;
+}
+.ebe4b19951 {
+  background-color: #fa1d28;
+  align-content: stretch;
+  display: flex;
+  height: calc(58 * var(--u));
+  align-items: center;
+  justify-content: center;
+  overflow: clip;
+  position: relative;
+  width: calc(244 * var(--u));
+}
+.ed2f181f68 {
+  word-break: break-word;
+  font-family: 'Bebas Neue', sans-serif;
+  font-weight: 400;
+  line-height: calc(43 * var(--u));
+  font-style: normal;
+  position: relative;
+  flex-shrink: 0;
+  font-size: calc(36 * var(--u));
+  text-align: left;
+  color: white;
+  letter-spacing: calc(-0.72 * var(--u));
+  white-space: nowrap;
+}
+.ec1554b12c {
+  position: absolute;
+  background-color: white;
+  align-content: stretch;
+  display: flex;
+  height: calc(47 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: calc(494.8 * var(--u));
+  overflow: clip;
+  top: calc(430 * var(--u));
+  width: calc(164 * var(--u));
+}
+.e347db2ec8 {
+  word-break: break-word;
+  font-family: 'Inter Variable', sans-serif;
+  font-weight: 600;
+  font-weight: 600;
+  line-height: calc(22 * var(--u));
+  font-style: normal;
+  position: relative;
+  flex-shrink: 0;
+  color: #101011;
+  font-size: calc(18 * var(--u));
+  text-align: left;
+  letter-spacing: calc(-0.36 * var(--u));
+  white-space: pre;
+}
+.e096e84eb2 {
+  position: absolute;
+  background-color: #101011;
+  height: calc(495 * var(--u));
+  left: 0;
+  overflow: clip;
+  top: 0;
+  width: calc(1440 * var(--u));
+}
+.ef339e3047 {
+  background-color: #101011;
+  height: calc(476 * var(--u));
+  overflow: clip;
+  position: relative;
+  width: calc(390 * var(--u));
+}
+.e3fd006fa7 {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'IBM Plex Mono', sans-serif;
+  font-weight: 500;
+  line-height: calc(16 * var(--u));
+  left: calc(22 * var(--u));
+  font-style: normal;
+  font-size: calc(13 * var(--u));
+  color: white;
+  top: calc(220 * var(--u));
+  letter-spacing: calc(0.13 * var(--u));
+  white-space: pre;
+}
+.e7f9f65553 {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'Bebas Neue', sans-serif;
+  font-weight: 400;
+  line-height: calc(64 * var(--u));
+  left: calc(22 * var(--u));
+  font-style: normal;
+  font-size: calc(59 * var(--u));
+  color: white;
+  top: calc(247 * var(--u));
+  letter-spacing: calc(-0.59 * var(--u));
+  white-space: nowrap;
+}
+.ed0aedb54a {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'Inter Variable', sans-serif;
+  font-weight: 500;
+  font-weight: 500;
+  line-height: 0;
+  left: calc(22 * var(--u));
+  font-style: normal;
+  font-size: calc(16 * var(--u));
+  color: white;
+  top: calc(323 * var(--u));
+  letter-spacing: calc(-0.16 * var(--u));
+  white-space: nowrap;
+}
+.e97c7652bf {
+  line-height: calc(21 * var(--u));
+  margin-bottom: 0;
+  white-space: pre;
+}
+.efdc0bbca4 {
+  line-height: calc(21 * var(--u));
+  white-space: pre;
+}
+.e2030b8926 {
+  position: absolute;
+  background-color: white;
+  align-content: stretch;
+  cursor: pointer;
+  display: flex;
+  height: calc(52 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: calc(22 * var(--u));
+  overflow: clip;
+  top: calc(398 * var(--u));
+  width: calc(168 * var(--u));
+}
+.ec40a875e0 {
+  word-break: break-word;
+  font-family: 'Inter Variable', sans-serif;
+  font-weight: 600;
+  font-weight: 600;
+  line-height: calc(19 * var(--u));
+  font-style: normal;
+  position: relative;
+  flex-shrink: 0;
+  color: #101011;
+  font-size: calc(16 * var(--u));
+  text-align: left;
+  letter-spacing: calc(-0.32 * var(--u));
+  white-space: nowrap;
+}
+.eb039458e7 {
+  position: absolute;
+  border-width: var(--u);
+  border-style: solid;
+  border-color: #fff;
+  align-content: stretch;
+  cursor: pointer;
+  display: flex;
+  gap: calc(5.76 * var(--u));
+  height: calc(52 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: calc(199 * var(--u));
+  overflow: clip;
+  top: calc(398 * var(--u));
+  width: calc(169 * var(--u));
+}
+.e53e271dd8 {
+  position: relative;
+  flex-shrink: 0;
+  width: calc(19.2 * var(--u));
+  height: calc(19.2 * var(--u));
+}
+.e24d555a73 {
+  position: absolute;
+  left: 0;
+  width: calc(19.2 * var(--u));
+  height: calc(19.2 * var(--u));
+  top: 0;
+}
+.ed7ee4e8a0 {
+  word-break: break-word;
+  font-family: 'Inter Variable', sans-serif;
+  font-weight: 600;
+  font-weight: 600;
+  line-height: calc(19 * var(--u));
+  font-style: normal;
+  position: relative;
+  flex-shrink: 0;
+  font-size: calc(16 * var(--u));
+  text-align: left;
+  color: white;
+  letter-spacing: calc(-0.32 * var(--u));
+  white-space: pre;
+}
+.e9167616f2 {
+  position: absolute;
+  display: block;
+  cursor: pointer;
+  height: calc(166 * var(--u));
+  left: calc(22 * var(--u));
+  top: calc(220 * var(--u));
+  width: calc(343 * var(--u));
+}
+.e99e2163ef {
+  position: absolute;
+  background-color: #535255;
+  display: block;
+  cursor: pointer;
+  height: calc(196 * var(--u));
+  left: 0;
+  overflow: clip;
+  top: 0;
+  width: calc(390 * var(--u));
+}
+.ea823b67c9 {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  left: calc(-364.17 * var(--u));
+  width: calc(1138.611 * var(--u));
+  height: calc(1138.611 * var(--u));
+  top: calc(-487.11 * var(--u));
+}
+.e452eff92b {
+  position: relative;
+  width: calc(862.4 * var(--u));
+  height: calc(862.4 * var(--u));
+}
+.eed7ceef59 {
+  position: absolute;
+  background-color: #1c1b1c;
+  left: calc(118.3 * var(--u));
+  border-radius: calc(3 * var(--u));
+  width: calc(86.8 * var(--u));
+  height: calc(86.8 * var(--u));
+  top: calc(292.94 * var(--u));
+}
+.ef9a254383 {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(80.8 * var(--u));
+  left: calc(121.3 * var(--u));
+  border-radius: calc(2 * var(--u));
+  top: calc(295.94 * var(--u));
+  width: calc(25.88 * var(--u));
+}
+.eaf4a9089a {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(29.352 * var(--u));
+  left: calc(150.18 * var(--u));
+  border-radius: calc(2 * var(--u));
+  top: calc(295.94 * var(--u));
+  width: calc(51.92 * var(--u));
+}
+.e578456de6 {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(48.448 * var(--u));
+  left: calc(150.18 * var(--u));
+  border-radius: calc(2 * var(--u));
+  top: calc(328.29 * var(--u));
+  width: calc(51.92 * var(--u));
+}
+.e039188176 {
+  position: absolute;
+  background-color: #1c1b1c;
+  height: calc(83.02 * var(--u));
+  left: calc(118.3 * var(--u));
+  border-radius: calc(3 * var(--u));
+  top: calc(400.74 * var(--u));
+  width: calc(86.8 * var(--u));
+}
+.e757209b2d {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(77.02 * var(--u));
+  left: calc(121.3 * var(--u));
+  border-radius: calc(2 * var(--u));
+  top: calc(403.74 * var(--u));
+  width: calc(48.448 * var(--u));
+}
+.e39b043729 {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(44.482 * var(--u));
+  left: calc(172.75 * var(--u));
+  border-radius: calc(2 * var(--u));
+  top: calc(403.74 * var(--u));
+  width: calc(29.352 * var(--u));
+}
+.e2ec995361 {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(29.538 * var(--u));
+  left: calc(172.75 * var(--u));
+  border-radius: calc(2 * var(--u));
+  top: calc(451.22 * var(--u));
+  width: calc(29.352 * var(--u));
+}
+.e6dac9d280 {
+  position: absolute;
+  background-color: #1c1b1c;
+  left: calc(226.1 * var(--u));
+  border-radius: calc(3 * var(--u));
+  width: calc(86.8 * var(--u));
+  height: calc(86.8 * var(--u));
+  top: calc(185.14 * var(--u));
+}
+.efa9cd22e0 {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(80.8 * var(--u));
+  left: calc(229.1 * var(--u));
+  border-radius: calc(2 * var(--u));
+  top: calc(188.14 * var(--u));
+  width: calc(25.88 * var(--u));
+}
+.e38924673a {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(46.712 * var(--u));
+  left: calc(257.98 * var(--u));
+  border-radius: calc(2 * var(--u));
+  top: calc(188.14 * var(--u));
+  width: calc(51.92 * var(--u));
+}
+.e37cd81c3f {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(31.088 * var(--u));
+  left: calc(257.98 * var(--u));
+  border-radius: calc(2 * var(--u));
+  top: calc(237.85 * var(--u));
+  width: calc(51.92 * var(--u));
+}
+.e9b4cd94d5 {
+  position: absolute;
+  background-color: #1c1b1c;
+  left: calc(226.1 * var(--u));
+  border-radius: calc(3 * var(--u));
+  width: calc(86.8 * var(--u));
+  height: calc(86.8 * var(--u));
+  top: calc(292.94 * var(--u));
+}
+.e0cc07540d {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(80.8 * var(--u));
+  left: calc(229.1 * var(--u));
+  border-radius: calc(2 * var(--u));
+  top: calc(295.94 * var(--u));
+  width: calc(48.448 * var(--u));
+}
+.ee6d092f2a {
+  position: absolute;
+  background-color: #2e2d30;
+  left: calc(280.55 * var(--u));
+  border-radius: calc(2 * var(--u));
+  width: calc(29.352 * var(--u));
+  height: calc(29.352 * var(--u));
+  top: calc(295.94 * var(--u));
+}
+.e26753f465 {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(48.448 * var(--u));
+  left: calc(280.55 * var(--u));
+  border-radius: calc(2 * var(--u));
+  top: calc(328.29 * var(--u));
+  width: calc(29.352 * var(--u));
+}
+.ed00a935ef {
+  position: absolute;
+  background-color: #1c1b1c;
+  height: calc(83.02 * var(--u));
+  left: calc(226.1 * var(--u));
+  border-radius: calc(3 * var(--u));
+  top: calc(400.74 * var(--u));
+  width: calc(86.8 * var(--u));
+}
+.e80718b5ea {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(77.02 * var(--u));
+  left: calc(229.1 * var(--u));
+  border-radius: calc(2 * var(--u));
+  top: calc(403.74 * var(--u));
+  width: calc(25.88 * var(--u));
+}
+.e71f118676 {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(44.482 * var(--u));
+  left: calc(257.98 * var(--u));
+  border-radius: calc(2 * var(--u));
+  top: calc(403.74 * var(--u));
+  width: calc(51.92 * var(--u));
+}
+.ebd731dbcb {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(29.538 * var(--u));
+  left: calc(257.98 * var(--u));
+  border-radius: calc(2 * var(--u));
+  top: calc(451.22 * var(--u));
+  width: calc(51.92 * var(--u));
+}
+.efb7df2735 {
+  position: absolute;
+  background-color: #1c1b1c;
+  height: calc(83.02 * var(--u));
+  left: calc(226.1 * var(--u));
+  border-radius: calc(3 * var(--u));
+  top: calc(512.32 * var(--u));
+  width: calc(86.8 * var(--u));
+}
+.e46e2a5a6f {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(77.02 * var(--u));
+  left: calc(229.1 * var(--u));
+  border-radius: calc(2 * var(--u));
+  top: calc(515.32 * var(--u));
+  width: calc(48.448 * var(--u));
+}
+.e40a42f8d0 {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(27.878 * var(--u));
+  left: calc(280.55 * var(--u));
+  border-radius: calc(2 * var(--u));
+  top: calc(515.32 * var(--u));
+  width: calc(29.352 * var(--u));
+}
+.eb2cb3fc97 {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(46.142 * var(--u));
+  left: calc(280.55 * var(--u));
+  border-radius: calc(2 * var(--u));
+  top: calc(546.19 * var(--u));
+  width: calc(29.352 * var(--u));
+}
+.e51a9af8e4 {
+  position: absolute;
+  background-color: #1c1b1c;
+  left: calc(333.9 * var(--u));
+  border-radius: calc(3 * var(--u));
+  width: calc(86.8 * var(--u));
+  height: calc(86.8 * var(--u));
+  top: calc(185.14 * var(--u));
+}
+.efb8ae29ea {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(80.8 * var(--u));
+  left: calc(336.9 * var(--u));
+  border-radius: calc(2 * var(--u));
+  top: calc(188.14 * var(--u));
+  width: calc(48.448 * var(--u));
+}
+.ea01bd11a8 {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(46.712 * var(--u));
+  left: calc(388.35 * var(--u));
+  border-radius: calc(2 * var(--u));
+  top: calc(188.14 * var(--u));
+  width: calc(29.352 * var(--u));
+}
+.e7d4c905d8 {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(31.088 * var(--u));
+  left: calc(388.35 * var(--u));
+  border-radius: calc(2 * var(--u));
+  top: calc(237.85 * var(--u));
+  width: calc(29.352 * var(--u));
+}
+.ebae71001d {
+  position: absolute;
+  background-color: #1c1b1c;
+  left: calc(333.9 * var(--u));
+  border-radius: calc(3 * var(--u));
+  width: calc(86.8 * var(--u));
+  height: calc(86.8 * var(--u));
+  top: calc(292.94 * var(--u));
+}
+.e3f38e8670 {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(80.8 * var(--u));
+  left: calc(336.9 * var(--u));
+  border-radius: calc(2 * var(--u));
+  top: calc(295.94 * var(--u));
+  width: calc(25.88 * var(--u));
+}
+.ec2f2fddf8 {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(29.352 * var(--u));
+  left: calc(365.78 * var(--u));
+  border-radius: calc(2 * var(--u));
+  top: calc(295.94 * var(--u));
+  width: calc(51.92 * var(--u));
+}
+.e798b80749 {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(48.448 * var(--u));
+  left: calc(365.78 * var(--u));
+  border-radius: calc(2 * var(--u));
+  top: calc(328.29 * var(--u));
+  width: calc(51.92 * var(--u));
+}
+.e1d68377b4 {
+  position: absolute;
+  background-color: #1c1b1c;
+  height: calc(83.02 * var(--u));
+  left: calc(333.9 * var(--u));
+  border-radius: calc(3 * var(--u));
+  top: calc(400.74 * var(--u));
+  width: calc(86.8 * var(--u));
+}
+.e45ba961b6 {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(77.02 * var(--u));
+  left: calc(336.9 * var(--u));
+  border-radius: calc(2 * var(--u));
+  top: calc(403.74 * var(--u));
+  width: calc(48.448 * var(--u));
+}
+.e0a6e13fb5 {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(44.482 * var(--u));
+  left: calc(388.35 * var(--u));
+  border-radius: calc(2 * var(--u));
+  top: calc(403.74 * var(--u));
+  width: calc(29.352 * var(--u));
+}
+.e2f4a4ef81 {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(29.538 * var(--u));
+  left: calc(388.35 * var(--u));
+  border-radius: calc(2 * var(--u));
+  top: calc(451.22 * var(--u));
+  width: calc(29.352 * var(--u));
+}
+.e3a86d6098 {
+  position: absolute;
+  background-color: #1c1b1c;
+  height: calc(83.02 * var(--u));
+  left: calc(333.9 * var(--u));
+  border-radius: calc(3 * var(--u));
+  top: calc(512.32 * var(--u));
+  width: calc(86.8 * var(--u));
+}
+.e4ba5e421f {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(77.02 * var(--u));
+  left: calc(336.9 * var(--u));
+  border-radius: calc(2 * var(--u));
+  top: calc(515.32 * var(--u));
+  width: calc(25.88 * var(--u));
+}
+.e934319f7b {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(27.878 * var(--u));
+  left: calc(365.78 * var(--u));
+  border-radius: calc(2 * var(--u));
+  top: calc(515.32 * var(--u));
+  width: calc(51.92 * var(--u));
+}
+.e6606b81d5 {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(46.142 * var(--u));
+  left: calc(365.78 * var(--u));
+  border-radius: calc(2 * var(--u));
+  top: calc(546.19 * var(--u));
+  width: calc(51.92 * var(--u));
+}
+.ebde9b623a {
+  position: absolute;
+  background-color: #1c1b1c;
+  left: calc(441.7 * var(--u));
+  border-radius: calc(3 * var(--u));
+  width: calc(86.8 * var(--u));
+  height: calc(86.8 * var(--u));
+  top: calc(292.94 * var(--u));
+}
+.e19c5dded3 {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(80.8 * var(--u));
+  left: calc(444.7 * var(--u));
+  border-radius: calc(2 * var(--u));
+  top: calc(295.94 * var(--u));
+  width: calc(48.448 * var(--u));
+}
+.e7a19df474 {
+  position: absolute;
+  background-color: #2e2d30;
+  left: calc(496.15 * var(--u));
+  border-radius: calc(2 * var(--u));
+  width: calc(29.352 * var(--u));
+  height: calc(29.352 * var(--u));
+  top: calc(295.94 * var(--u));
+}
+.e049ce7c8e {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(48.448 * var(--u));
+  left: calc(496.15 * var(--u));
+  border-radius: calc(2 * var(--u));
+  top: calc(328.29 * var(--u));
+  width: calc(29.352 * var(--u));
+}
+.e9ed0f888e {
+  position: absolute;
+  background-color: #1c1b1c;
+  height: calc(83.02 * var(--u));
+  left: calc(441.7 * var(--u));
+  border-radius: calc(3 * var(--u));
+  top: calc(400.74 * var(--u));
+  width: calc(86.8 * var(--u));
+}
+.edfd7fc35e {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(77.02 * var(--u));
+  left: calc(444.7 * var(--u));
+  border-radius: calc(2 * var(--u));
+  top: calc(403.74 * var(--u));
+  width: calc(25.88 * var(--u));
+}
+.e58a72d557 {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(44.482 * var(--u));
+  left: calc(473.58 * var(--u));
+  border-radius: calc(2 * var(--u));
+  top: calc(403.74 * var(--u));
+  width: calc(51.92 * var(--u));
+}
+.e9d7886df6 {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(29.538 * var(--u));
+  left: calc(473.58 * var(--u));
+  border-radius: calc(2 * var(--u));
+  top: calc(451.22 * var(--u));
+  width: calc(51.92 * var(--u));
+}
+.e94154f6c2 {
+  position: absolute;
+  background-color: #1c1b1c;
+  height: calc(83.02 * var(--u));
+  left: calc(441.7 * var(--u));
+  border-radius: calc(3 * var(--u));
+  top: calc(512.32 * var(--u));
+  width: calc(86.8 * var(--u));
+}
+.e750825078 {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(77.02 * var(--u));
+  left: calc(444.7 * var(--u));
+  border-radius: calc(2 * var(--u));
+  top: calc(515.32 * var(--u));
+  width: calc(48.448 * var(--u));
+}
+.e5d25e1a15 {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(27.878 * var(--u));
+  left: calc(496.15 * var(--u));
+  border-radius: calc(2 * var(--u));
+  top: calc(515.32 * var(--u));
+  width: calc(29.352 * var(--u));
+}
+.eed4878a6f {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(46.142 * var(--u));
+  left: calc(496.15 * var(--u));
+  border-radius: calc(2 * var(--u));
+  top: calc(546.19 * var(--u));
+  width: calc(29.352 * var(--u));
+}
+.ea1382ff4f {
+  position: absolute;
+  background-color: #1c1b1c;
+  left: calc(441.7 * var(--u));
+  border-radius: calc(3 * var(--u));
+  width: calc(86.8 * var(--u));
+  height: calc(86.8 * var(--u));
+  top: calc(616.34 * var(--u));
+}
+.e6e2cc284d {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(80.8 * var(--u));
+  left: calc(444.7 * var(--u));
+  border-radius: calc(2 * var(--u));
+  top: calc(619.34 * var(--u));
+  width: calc(25.88 * var(--u));
+}
+.ef271162b5 {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(46.712 * var(--u));
+  left: calc(473.58 * var(--u));
+  border-radius: calc(2 * var(--u));
+  top: calc(619.34 * var(--u));
+  width: calc(51.92 * var(--u));
+}
+.e948b910df {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(31.088 * var(--u));
+  left: calc(473.58 * var(--u));
+  border-radius: calc(2 * var(--u));
+  top: calc(669.05 * var(--u));
+  width: calc(51.92 * var(--u));
+}
+.eaffe2822a {
+  position: absolute;
+  background-color: #1c1b1c;
+  left: calc(549.5 * var(--u));
+  border-radius: calc(3 * var(--u));
+  width: calc(86.8 * var(--u));
+  height: calc(86.8 * var(--u));
+  top: calc(292.94 * var(--u));
+}
+.ef2aae5933 {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(80.8 * var(--u));
+  left: calc(552.5 * var(--u));
+  border-radius: calc(2 * var(--u));
+  top: calc(295.94 * var(--u));
+  width: calc(25.88 * var(--u));
+}
+.ee7e1ed907 {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(29.352 * var(--u));
+  left: calc(581.38 * var(--u));
+  border-radius: calc(2 * var(--u));
+  top: calc(295.94 * var(--u));
+  width: calc(51.92 * var(--u));
+}
+.e555faa8e2 {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(48.448 * var(--u));
+  left: calc(581.38 * var(--u));
+  border-radius: calc(2 * var(--u));
+  top: calc(328.29 * var(--u));
+  width: calc(51.92 * var(--u));
+}
+.e227eed6e4 {
+  position: absolute;
+  background-color: #1c1b1c;
+  height: calc(83.02 * var(--u));
+  left: calc(549.5 * var(--u));
+  border-radius: calc(3 * var(--u));
+  top: calc(400.74 * var(--u));
+  width: calc(86.8 * var(--u));
+}
+.e5d9e6d831 {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(77.02 * var(--u));
+  left: calc(552.5 * var(--u));
+  border-radius: calc(2 * var(--u));
+  top: calc(403.74 * var(--u));
+  width: calc(48.448 * var(--u));
+}
+.e9eb6bb9c7 {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(44.482 * var(--u));
+  left: calc(603.95 * var(--u));
+  border-radius: calc(2 * var(--u));
+  top: calc(403.74 * var(--u));
+  width: calc(29.352 * var(--u));
+}
+.e63d0d79ce {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(29.538 * var(--u));
+  left: calc(603.95 * var(--u));
+  border-radius: calc(2 * var(--u));
+  top: calc(451.22 * var(--u));
+  width: calc(29.352 * var(--u));
+}
+.eec81010f2 {
+  position: absolute;
+  background-color: #1c1b1c;
+  height: calc(83.02 * var(--u));
+  left: calc(549.5 * var(--u));
+  border-radius: calc(3 * var(--u));
+  top: calc(512.32 * var(--u));
+  width: calc(86.8 * var(--u));
+}
+.ece1b69b3e {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(77.02 * var(--u));
+  left: calc(552.5 * var(--u));
+  border-radius: calc(2 * var(--u));
+  top: calc(515.32 * var(--u));
+  width: calc(25.88 * var(--u));
+}
+.ee16c1667b {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(27.878 * var(--u));
+  left: calc(581.38 * var(--u));
+  border-radius: calc(2 * var(--u));
+  top: calc(515.32 * var(--u));
+  width: calc(51.92 * var(--u));
+}
+.e440fc1d90 {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(46.142 * var(--u));
+  left: calc(581.38 * var(--u));
+  border-radius: calc(2 * var(--u));
+  top: calc(546.19 * var(--u));
+  width: calc(51.92 * var(--u));
+}
+.e6eb14a5ed {
+  position: absolute;
+  background-color: #1c1b1c;
+  left: calc(549.5 * var(--u));
+  border-radius: calc(3 * var(--u));
+  width: calc(86.8 * var(--u));
+  height: calc(86.8 * var(--u));
+  top: calc(616.34 * var(--u));
+}
+.e12b3593e5 {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(80.8 * var(--u));
+  left: calc(552.5 * var(--u));
+  border-radius: calc(2 * var(--u));
+  top: calc(619.34 * var(--u));
+  width: calc(48.448 * var(--u));
+}
+.e3ed53ae77 {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(46.712 * var(--u));
+  left: calc(603.95 * var(--u));
+  border-radius: calc(2 * var(--u));
+  top: calc(619.34 * var(--u));
+  width: calc(29.352 * var(--u));
+}
+.e57cb117e5 {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(31.088 * var(--u));
+  left: calc(603.95 * var(--u));
+  border-radius: calc(2 * var(--u));
+  top: calc(669.05 * var(--u));
+  width: calc(29.352 * var(--u));
+}
+.ec2f9ad1fc {
+  position: absolute;
+  background-color: #1c1b1c;
+  height: calc(83.02 * var(--u));
+  left: calc(657.3 * var(--u));
+  border-radius: calc(3 * var(--u));
+  top: calc(400.74 * var(--u));
+  width: calc(86.8 * var(--u));
+}
+.ec6bb6c78c {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(77.02 * var(--u));
+  left: calc(660.3 * var(--u));
+  border-radius: calc(2 * var(--u));
+  top: calc(403.74 * var(--u));
+  width: calc(25.88 * var(--u));
+}
+.e41b9d3f98 {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(44.482 * var(--u));
+  left: calc(689.18 * var(--u));
+  border-radius: calc(2 * var(--u));
+  top: calc(403.74 * var(--u));
+  width: calc(51.92 * var(--u));
+}
+.e017adb345 {
+  position: absolute;
+  background-color: #2e2d30;
+  height: calc(29.538 * var(--u));
+  left: calc(689.18 * var(--u));
+  border-radius: calc(2 * var(--u));
+  top: calc(451.22 * var(--u));
+  width: calc(51.92 * var(--u));
+}
+.efa8424985 {
+  position: absolute;
+  background-color: #fa1d28;
+  height: calc(862.4 * var(--u));
+  left: calc(420.7 * var(--u));
+  top: 0;
+  width: calc(21 * var(--u));
+}
+.e075c6c5c8 {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'Inter Variable', sans-serif;
+  font-weight: 600;
+  font-weight: 600;
+  line-height: calc(16 * var(--u));
+  left: calc(446.6 * var(--u));
+  font-style: normal;
+  color: #f1f1f4;
+  font-size: calc(13 * var(--u));
+  text-align: left;
+  top: calc(382.24 * var(--u));
+  white-space: nowrap;
+}
+.ef922b2ec0 {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'Inter Variable', sans-serif;
+  font-weight: 600;
+  font-weight: 600;
+  line-height: calc(14 * var(--u));
+  left: calc(334.75 * var(--u));
+  font-style: normal;
+  color: #f1f1f4;
+  font-size: calc(12 * var(--u));
+  text-align: left;
+  top: calc(491.04 * var(--u));
+  white-space: nowrap;
+}
+.e05de7d960 {
+  position: absolute;
+  display: flex;
+  height: calc(57 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: calc(423.2 * var(--u));
+  top: calc(414.02 * var(--u));
+  width: calc(16 * var(--u));
+}
+.e7bf135f84 {
+  word-break: break-word;
+  font-family: 'Inter Variable', sans-serif;
+  font-weight: 600;
+  font-weight: 600;
+  line-height: calc(16 * var(--u));
+  font-style: normal;
+  position: relative;
+  font-size: calc(13 * var(--u));
+  text-align: left;
+  color: white;
+  white-space: nowrap;
+}
+.e96e249c36 {
+  position: absolute;
+  left: calc(167.1 * var(--u));
+  width: calc(39.24 * var(--u));
+  height: calc(39.24 * var(--u));
+  top: calc(70.78 * var(--u));
+}
+.e45169eb36 {
+  position: absolute;
+  left: calc(177.72 * var(--u));
+  width: calc(18 * var(--u));
+  height: calc(18 * var(--u));
+  top: calc(81.4 * var(--u));
+}
+.e12d45606f {
+  position: absolute;
+  display: flex;
+  height: calc(52.045 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: calc(25.12 * var(--u));
+  top: calc(64.38 * var(--u));
+  width: calc(145.207 * var(--u));
+}
+.e9e861fd07 {
+  background-color: #fa1d28;
+  align-content: stretch;
+  display: flex;
+  height: calc(35 * var(--u));
+  align-items: center;
+  justify-content: center;
+  overflow: clip;
+  position: relative;
+  width: calc(142 * var(--u));
+}
+.e50f7e7497 {
+  word-break: break-word;
+  font-family: 'Bebas Neue', sans-serif;
+  font-weight: 400;
+  line-height: calc(26 * var(--u));
+  font-style: normal;
+  position: relative;
+  flex-shrink: 0;
+  font-size: calc(22 * var(--u));
+  text-align: left;
+  color: white;
+  letter-spacing: calc(-0.44 * var(--u));
+  white-space: nowrap;
+}
+.e5e7b02f31 {
+  position: absolute;
+  background-color: white;
+  align-content: stretch;
+  display: flex;
+  height: calc(32 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: calc(264 * var(--u));
+  overflow: clip;
+  top: calc(155 * var(--u));
+  width: calc(117 * var(--u));
+}
+.e5c1fe5408 {
+  word-break: break-word;
+  font-family: 'Inter Variable', sans-serif;
+  font-weight: 600;
+  font-weight: 600;
+  line-height: calc(17 * var(--u));
+  font-style: normal;
+  position: relative;
+  flex-shrink: 0;
+  color: #101011;
+  font-size: calc(14 * var(--u));
+  text-align: left;
+  letter-spacing: calc(-0.28 * var(--u));
+  white-space: pre;
+}
+.e4679b81eb {
+  position: absolute;
+  background-color: #101011;
+  height: calc(476 * var(--u));
+  left: 0;
+  overflow: clip;
+  top: 0;
+  width: calc(390 * var(--u));
+}
+.edea9107c4 {
+  position: relative;
+  width: calc(24 * var(--u));
+  height: calc(24 * var(--u));
+}
+.ecd52cc90c {
+  position: absolute;
+  left: 0;
+  width: calc(24 * var(--u));
+  height: calc(24 * var(--u));
+  top: 0;
+}
+.e00e168ea9 {
+  background-color: #101011;
+  height: calc(287 * var(--u));
+  overflow: clip;
+  position: relative;
+  width: calc(1440 * var(--u));
+}
+.ead25636b6 {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'Bebas Neue', sans-serif;
+  font-weight: 400;
+  line-height: calc(62 * var(--u));
+  left: calc(72 * var(--u));
+  font-style: normal;
+  font-size: calc(57 * var(--u));
+  color: white;
+  top: calc(27 * var(--u));
+  letter-spacing: calc(-0.57 * var(--u));
+  white-space: nowrap;
+}
+.eda73518b7 {
+  position: absolute;
+  background-color: #c80012;
+  align-content: stretch;
+  cursor: pointer;
+  display: flex;
+  height: calc(55 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: calc(1170 * var(--u));
+  overflow: clip;
+  top: calc(29 * var(--u));
+  width: calc(197 * var(--u));
+}
+.e004bdaa4d {
+  word-break: break-word;
+  font-family: 'Inter Variable', sans-serif;
+  font-weight: 600;
+  font-weight: 600;
+  line-height: calc(24 * var(--u));
+  font-style: normal;
+  position: relative;
+  flex-shrink: 0;
+  font-size: calc(20 * var(--u));
+  text-align: left;
+  color: white;
+  letter-spacing: calc(-0.4 * var(--u));
+  white-space: pre;
+}
+.ebd094fa10 {
+  position: absolute;
+  display: block;
+  cursor: pointer;
+  height: calc(140 * var(--u));
+  left: calc(72 * var(--u));
+  overflow: clip;
+  top: calc(113 * var(--u));
+  width: calc(419 * var(--u));
+}
+.e041673b36 {
+  position: absolute;
+  background-color: #c80012;
+  height: calc(3 * var(--u));
+  left: 0;
+  top: 0;
+  width: calc(419 * var(--u));
+}
+.e2afb0c5bd {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'Inter Variable', sans-serif;
+  font-weight: 700;
+  font-weight: 700;
+  line-height: calc(26 * var(--u));
+  left: var(--u);
+  font-style: normal;
+  font-size: calc(22 * var(--u));
+  text-align: left;
+  color: white;
+  top: calc(21 * var(--u));
+  letter-spacing: calc(-0.66 * var(--u));
+  white-space: nowrap;
+}
+.e120843903 {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'Inter Variable', sans-serif;
+  font-weight: 700;
+  font-weight: 700;
+  line-height: calc(26 * var(--u));
+  left: calc(382 * var(--u));
+  font-style: normal;
+  font-size: calc(22 * var(--u));
+  text-align: left;
+  color: white;
+  top: calc(19 * var(--u));
+  white-space: nowrap;
+}
+.ecaa135cd7 {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'Inter Variable', sans-serif;
+  font-weight: 400;
+  font-weight: 400;
+  height: var(--u);
+  line-height: calc(23 * var(--u));
+  left: var(--u);
+  font-style: normal;
+  font-size: calc(18 * var(--u));
+  text-align: left;
+  color: white;
+  top: calc(61 * var(--u));
+  letter-spacing: calc(-0.18 * var(--u));
+  width: calc(409 * var(--u));
+}
+.eaddbe48b4 {
+  position: absolute;
+  display: block;
+  cursor: pointer;
+  height: calc(140 * var(--u));
+  left: calc(509 * var(--u));
+  overflow: clip;
+  top: calc(113 * var(--u));
+  width: calc(419 * var(--u));
+}
+.eef4fb8a23 {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'Inter Variable', sans-serif;
+  font-weight: 400;
+  font-weight: 400;
+  height: var(--u);
+  line-height: calc(23 * var(--u));
+  left: calc(28.36 * var(--u));
+  font-style: normal;
+  font-size: calc(18 * var(--u));
+  text-align: left;
+  color: white;
+  top: calc(61 * var(--u));
+  letter-spacing: calc(-0.18 * var(--u));
+  width: calc(381.64 * var(--u));
+}
+.ebddf2ef07 {
+  position: absolute;
+  left: var(--u);
+  width: calc(20.52 * var(--u));
+  height: calc(20.52 * var(--u));
+  top: calc(62.08 * var(--u));
+}
+.e71d2fecc9 {
+  position: absolute;
+  display: block;
+  cursor: pointer;
+  height: calc(140 * var(--u));
+  left: calc(946 * var(--u));
+  overflow: clip;
+  top: calc(113 * var(--u));
+  width: calc(419 * var(--u));
+}
+.e3fcbf8ce4 {
+  position: absolute;
+  background-color: #101011;
+  height: calc(287 * var(--u));
+  left: 0;
+  overflow: clip;
+  top: 0;
+  width: calc(1440 * var(--u));
+}
+.eb430254b8 {
+  background-color: #101011;
+  height: calc(399 * var(--u));
+  overflow: clip;
+  position: relative;
+  width: calc(390 * var(--u));
+}
+.edc40ad777 {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'Bebas Neue', sans-serif;
+  font-weight: 400;
+  line-height: calc(40 * var(--u));
+  left: calc(22 * var(--u));
+  font-style: normal;
+  font-size: calc(37 * var(--u));
+  color: white;
+  top: calc(22 * var(--u));
+  letter-spacing: calc(-0.37 * var(--u));
+  white-space: nowrap;
+}
+.e9b30c3458 {
+  position: absolute;
+  background-color: #c80012;
+  align-content: stretch;
+  cursor: pointer;
+  display: flex;
+  height: calc(43 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: calc(270 * var(--u));
+  overflow: clip;
+  top: calc(22 * var(--u));
+  width: calc(98 * var(--u));
+}
+.ee5175a403 {
+  position: absolute;
+  display: block;
+  cursor: pointer;
+  height: calc(92 * var(--u));
+  left: calc(22 * var(--u));
+  overflow: clip;
+  top: calc(85 * var(--u));
+  width: calc(346 * var(--u));
+}
+.e3c08f5009 {
+  position: absolute;
+  background-color: #c80012;
+  height: calc(3 * var(--u));
+  left: 0;
+  top: 0;
+  width: calc(346 * var(--u));
+}
+.ebd7820978 {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'Inter Variable', sans-serif;
+  font-weight: 700;
+  font-weight: 700;
+  line-height: calc(20 * var(--u));
+  left: var(--u);
+  font-style: normal;
+  font-size: calc(17 * var(--u));
+  text-align: left;
+  color: white;
+  top: calc(12 * var(--u));
+  letter-spacing: calc(-0.51 * var(--u));
+  white-space: nowrap;
+}
+.eb99b86743 {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'Inter Variable', sans-serif;
+  font-weight: 700;
+  font-weight: 700;
+  line-height: calc(22 * var(--u));
+  left: calc(309 * var(--u));
+  font-style: normal;
+  font-size: calc(18 * var(--u));
+  text-align: left;
+  color: white;
+  top: calc(10 * var(--u));
+  white-space: nowrap;
+}
+.ef11a11306 {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'Inter Variable', sans-serif;
+  font-weight: 400;
+  font-weight: 400;
+  height: var(--u);
+  line-height: calc(19 * var(--u));
+  left: var(--u);
+  font-style: normal;
+  font-size: calc(15 * var(--u));
+  text-align: left;
+  color: white;
+  top: calc(40 * var(--u));
+  letter-spacing: calc(-0.15 * var(--u));
+  width: calc(336 * var(--u));
+}
+.ee9b5b7497 {
+  position: absolute;
+  display: block;
+  cursor: pointer;
+  height: calc(92 * var(--u));
+  left: calc(22 * var(--u));
+  overflow: clip;
+  top: calc(184 * var(--u));
+  width: calc(346 * var(--u));
+}
+.e65c6c77b3 {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'Inter Variable', sans-serif;
+  font-weight: 400;
+  font-weight: 400;
+  height: var(--u);
+  line-height: calc(19 * var(--u));
+  left: calc(23.8 * var(--u));
+  font-style: normal;
+  font-size: calc(15 * var(--u));
+  text-align: left;
+  color: white;
+  top: calc(40 * var(--u));
+  letter-spacing: calc(-0.15 * var(--u));
+  width: calc(313.2 * var(--u));
+}
+.e4e44f48d1 {
+  position: absolute;
+  left: var(--u);
+  width: calc(17.1 * var(--u));
+  height: calc(17.1 * var(--u));
+  top: calc(40.9 * var(--u));
+}
+.eae782f59b {
+  position: absolute;
+  left: 0;
+  width: calc(17.1 * var(--u));
+  height: calc(17.1 * var(--u));
+  top: 0;
+}
+.eff9360c3c {
+  position: absolute;
+  display: block;
+  cursor: pointer;
+  height: calc(92 * var(--u));
+  left: calc(22 * var(--u));
+  overflow: clip;
+  top: calc(283 * var(--u));
+  width: calc(346 * var(--u));
+}
+.e446aaeccd {
+  position: absolute;
+  background-color: #101011;
+  height: calc(399 * var(--u));
+  left: 0;
+  overflow: clip;
+  top: 0;
+  width: calc(390 * var(--u));
+}
+.e3feb71756 {
+  background-color: #c80012;
+  height: calc(237 * var(--u));
+  overflow: clip;
+  position: relative;
+  width: calc(1440 * var(--u));
+}
+.ee0ca7d81f {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'Bebas Neue', sans-serif;
+  font-weight: 400;
+  line-height: calc(92 * var(--u));
+  left: calc(72 * var(--u));
+  font-style: normal;
+  font-size: calc(85 * var(--u));
+  color: white;
+  top: calc(43.5 * var(--u));
+  letter-spacing: calc(-0.85 * var(--u));
+  white-space: nowrap;
+}
+.e6a34f00f4 {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'Inter Variable', sans-serif;
+  font-weight: 500;
+  font-weight: 500;
+  line-height: calc(28 * var(--u));
+  left: calc(72 * var(--u));
+  font-style: normal;
+  font-size: calc(23 * var(--u));
+  color: white;
+  top: calc(151.5 * var(--u));
+  letter-spacing: calc(-0.46 * var(--u));
+  white-space: nowrap;
+}
+.ecc41caf5b {
+  position: absolute;
+  background-color: white;
+  align-content: stretch;
+  cursor: pointer;
+  display: flex;
+  height: calc(77 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: calc(1067 * var(--u));
+  overflow: clip;
+  top: calc(80 * var(--u));
+  width: calc(302 * var(--u));
+}
+.e2c6f95409 {
+  word-break: break-word;
+  font-family: 'Inter Variable', sans-serif;
+  font-weight: 700;
+  font-weight: 700;
+  line-height: calc(26 * var(--u));
+  font-style: normal;
+  position: relative;
+  flex-shrink: 0;
+  color: #101011;
+  font-size: calc(22 * var(--u));
+  text-align: left;
+  letter-spacing: calc(-0.44 * var(--u));
+  white-space: nowrap;
+}
+.e0904b1ec2 {
+  position: absolute;
+  background-color: #c80012;
+  height: calc(237 * var(--u));
+  left: 0;
+  overflow: clip;
+  top: 0;
+  width: calc(1440 * var(--u));
+}
+.e518efb80c {
+  background-color: #c80012;
+  height: calc(239 * var(--u));
+  overflow: clip;
+  position: relative;
+  width: calc(390 * var(--u));
+}
+.e8072039cc {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'Bebas Neue', sans-serif;
+  font-weight: 400;
+  line-height: calc(52 * var(--u));
+  left: calc(22 * var(--u));
+  font-style: normal;
+  font-size: calc(48 * var(--u));
+  color: white;
+  top: calc(37 * var(--u));
+  letter-spacing: calc(-0.48 * var(--u));
+  white-space: nowrap;
+}
+.e1142af7c9 {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'Inter Variable', sans-serif;
+  font-weight: 500;
+  font-weight: 500;
+  line-height: calc(19 * var(--u));
+  left: calc(22 * var(--u));
+  font-style: normal;
+  font-size: calc(16 * var(--u));
+  color: white;
+  top: calc(100 * var(--u));
+  letter-spacing: calc(-0.32 * var(--u));
+  white-space: nowrap;
+}
+.e885032b5c {
+  position: absolute;
+  background-color: white;
+  align-content: stretch;
+  cursor: pointer;
+  display: flex;
+  height: calc(55 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: calc(22 * var(--u));
+  overflow: clip;
+  top: calc(157 * var(--u));
+  width: calc(243 * var(--u));
+}
+.ee659b128a {
+  word-break: break-word;
+  font-family: 'Inter Variable', sans-serif;
+  font-weight: 700;
+  font-weight: 700;
+  line-height: calc(19 * var(--u));
+  font-style: normal;
+  position: relative;
+  flex-shrink: 0;
+  color: #101011;
+  font-size: calc(16 * var(--u));
+  text-align: left;
+  letter-spacing: calc(-0.32 * var(--u));
+  white-space: nowrap;
+}
+.efa20eb679 {
+  position: absolute;
+  background-color: #c80012;
+  height: calc(239 * var(--u));
+  left: 0;
+  overflow: clip;
+  top: 0;
+  width: calc(390 * var(--u));
+}
+.e9a4ed6e0b {
+  position: relative;
+  width: calc(54 * var(--u));
+  height: calc(54 * var(--u));
+}
+.e8c6f7df16 {
+  position: absolute;
+  background-color: #c80012;
+  left: var(--u);
+  width: calc(52 * var(--u));
+  height: calc(52 * var(--u));
+  top: var(--u);
+}
+.ee90f8eabd {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'Inter Variable', sans-serif;
+  font-weight: 400;
+  font-weight: 900;
+  line-height: normal;
+  left: calc(9.5 * var(--u));
+  font-style: normal;
+  font-size: calc(34 * var(--u));
+  color: white;
+  top: calc(4.5 * var(--u));
+  white-space: nowrap;
+}
+.eb62b913cc {
+  align-content: stretch;
+  cursor: pointer;
+  display: flex;
+  gap: calc(14 * var(--u));
+  height: calc(60 * var(--u));
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  width: calc(260 * var(--u));
+}
+.ef9c4d8192 {
+  word-break: break-word;
+  font-family: 'Inter Variable', sans-serif;
+  font-weight: 400;
+  font-weight: 400;
+  line-height: 0;
+  font-style: normal;
+  position: relative;
+  flex-shrink: 0;
+  color: #acaeb4;
+  font-size: calc(14 * var(--u));
+  text-align: left;
+  white-space: nowrap;
+}
+.e43d42ce9c {
+  cursor: pointer;
+  line-height: calc(20 * var(--u));
+}
+.e2cf762618 {
+  height: calc(38 * var(--u));
+  overflow: clip;
+  position: relative;
+  flex-shrink: 0;
+  width: calc(112 * var(--u));
+}
+.eb3f126780 {
+  position: absolute;
+  inset: 0 0.14%;
+}
+.e41a800be7 {
+  background-color: #101011;
+  height: calc(294 * var(--u));
+  overflow: clip;
+  position: relative;
+  width: calc(1440 * var(--u));
+}
+.ec01c78ce3 {
+  position: absolute;
+  background-color: #454548;
+  height: var(--u);
+  left: 0;
+  top: 0;
+  width: calc(1440 * var(--u));
+}
+.ec1c48be30 {
+  position: absolute;
+  align-content: stretch;
+  display: flex;
+  height: calc(70 * var(--u));
+  align-items: center;
+  left: calc(72 * var(--u));
+  overflow: clip;
+  top: calc(40 * var(--u));
+  width: calc(260 * var(--u));
+}
+.eee597e783 {
+  word-break: break-word;
+  font-family: 'Bebas Neue', sans-serif;
+  font-weight: 400;
+  line-height: calc(65 * var(--u));
+  font-style: normal;
+  position: relative;
+  flex-shrink: 0;
+  font-size: calc(54 * var(--u));
+  color: white;
+  letter-spacing: calc(-1.08 * var(--u));
+  white-space: nowrap;
+}
+.eabf2f133b {
+  word-break: break-word;
+  position: absolute;
+  display: block;
+  cursor: pointer;
+  font-family: 'Inter Variable', sans-serif;
+  font-weight: 700;
+  font-weight: 700;
+  line-height: 0;
+  left: calc(415 * var(--u));
+  font-style: normal;
+  font-size: calc(22 * var(--u));
+  text-align: left;
+  color: white;
+  top: calc(48 * var(--u));
+  letter-spacing: calc(-0.44 * var(--u));
+  white-space: nowrap;
+}
+.eb5c94db91 {
+  line-height: calc(26 * var(--u));
+}
+.ef53967189 {
+  word-break: break-word;
+  position: absolute;
+  display: block;
+  cursor: pointer;
+  font-family: 'Inter Variable', sans-serif;
+  font-weight: 400;
+  font-weight: 400;
+  line-height: 0;
+  left: calc(415 * var(--u));
+  font-style: normal;
+  font-size: calc(18 * var(--u));
+  text-align: left;
+  color: white;
+  top: calc(88 * var(--u));
+  letter-spacing: calc(-0.18 * var(--u));
+  white-space: nowrap;
+}
+.eb1fd38640 {
+  line-height: calc(24 * var(--u));
+  margin-bottom: 0;
+  white-space: pre;
+}
+.ef9b005fb3 {
+  word-break: break-word;
+  position: absolute;
+  display: block;
+  cursor: pointer;
+  font-family: 'Inter Variable', sans-serif;
+  font-weight: 600;
+  font-weight: 600;
+  line-height: 0;
+  left: calc(952.8 * var(--u));
+  font-style: normal;
+  font-size: calc(23 * var(--u));
+  text-align: left;
+  color: white;
+  top: calc(48 * var(--u));
+  letter-spacing: calc(-0.46 * var(--u));
+  white-space: nowrap;
+}
+.e9a535fd39 {
+  position: absolute;
+  align-content: stretch;
+  cursor: pointer;
+  display: flex;
+  height: calc(61 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: calc(905 * var(--u));
+  overflow: clip;
+  top: calc(84 * var(--u));
+  width: calc(152 * var(--u));
+}
+.e80cd84d5c {
+  word-break: break-word;
+  font-family: 'Inter Variable', sans-serif;
+  font-weight: 500;
+  font-weight: 500;
+  line-height: calc(25 * var(--u));
+  font-style: normal;
+  position: relative;
+  flex-shrink: 0;
+  font-size: calc(21 * var(--u));
+  text-align: left;
+  color: white;
+  letter-spacing: calc(-0.42 * var(--u));
+  white-space: nowrap;
+}
+.e4ebccf1ed {
+  position: absolute;
+  align-content: stretch;
+  cursor: pointer;
+  display: flex;
+  height: calc(61 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: calc(1061 * var(--u));
+  overflow: clip;
+  top: calc(84 * var(--u));
+  width: calc(152 * var(--u));
+}
+.e02dc789de {
+  position: absolute;
+  align-content: stretch;
+  cursor: pointer;
+  display: flex;
+  height: calc(61 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: calc(1217 * var(--u));
+  overflow: clip;
+  top: calc(84 * var(--u));
+  width: calc(152 * var(--u));
+}
+.e8bcaf3543 {
+  position: absolute;
+  background-color: #454548;
+  height: var(--u);
+  left: calc(72 * var(--u));
+  top: calc(199 * var(--u));
+  width: calc(1296 * var(--u));
+}
+.e50658d6d6 {
+  position: absolute;
+  align-content: stretch;
+  cursor: pointer;
+  display: flex;
+  height: calc(60 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: calc(1120 * var(--u));
+  overflow: clip;
+  top: calc(215 * var(--u));
+  width: calc(173 * var(--u));
+}
+.ecdb61ba41 {
+  word-break: break-word;
+  font-family: 'Inter Variable', sans-serif;
+  font-weight: 500;
+  font-weight: 500;
+  line-height: calc(22 * var(--u));
+  font-style: normal;
+  position: relative;
+  flex-shrink: 0;
+  font-size: calc(18 * var(--u));
+  text-align: left;
+  color: white;
+  letter-spacing: calc(-0.36 * var(--u));
+  white-space: nowrap;
+}
+.e527c32d1f {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'IBM Plex Mono', sans-serif;
+  font-weight: 500;
+  line-height: calc(19 * var(--u));
+  left: calc(72 * var(--u));
+  font-style: normal;
+  font-size: calc(16 * var(--u));
+  color: white;
+  top: calc(234 * var(--u));
+  white-space: pre;
+}
+.e3b9422304 {
+  position: absolute;
+  background-color: white;
+  align-content: stretch;
+  cursor: pointer;
+  display: flex;
+  height: calc(44 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: calc(72 * var(--u));
+  overflow: clip;
+  top: calc(129 * var(--u));
+  width: calc(229 * var(--u));
+}
+.e0cef965e7 {
+  word-break: break-word;
+  font-family: 'Inter Variable', sans-serif;
+  font-weight: 600;
+  font-weight: 600;
+  line-height: calc(22 * var(--u));
+  font-style: normal;
+  position: relative;
+  flex-shrink: 0;
+  color: #101011;
+  font-size: calc(18 * var(--u));
+  text-align: left;
+  letter-spacing: calc(-0.36 * var(--u));
+  white-space: nowrap;
+}
+.ebab6f1ef3 {
+  transform: translateX(-50%);
+  position: absolute;
+  bottom: calc(20.5 * var(--u));
+  align-content: stretch;
+  cursor: pointer;
+  display: flex;
+  gap: calc(14 * var(--u));
+  height: calc(60 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: 50%;
+  width: calc(260 * var(--u));
+}
+.e74f61d018 {
+  position: absolute;
+  display: block;
+  cursor: pointer;
+  left: calc(917 * var(--u));
+  width: calc(26.32 * var(--u));
+  height: calc(26.32 * var(--u));
+  top: calc(48.84 * var(--u));
+}
+.e06658ad98 {
+  position: absolute;
+  left: 0;
+  width: calc(26.32 * var(--u));
+  height: calc(26.32 * var(--u));
+  top: 0;
+}
+.e9d86d3876 {
+  position: absolute;
+  background-color: #101011;
+  height: calc(294 * var(--u));
+  left: 0;
+  overflow: clip;
+  top: 0;
+  width: calc(1440 * var(--u));
+}
+.e36366bbc3 {
+  position: absolute;
+  display: block;
+  bottom: calc(20.5 * var(--u));
+  cursor: pointer;
+  right: calc(72 * var(--u));
+  width: calc(54 * var(--u));
+  height: calc(54 * var(--u));
+}
+.e204491086 {
+  align-content: stretch;
+  cursor: pointer;
+  display: flex;
+  gap: calc(7 * var(--u));
+  height: calc(44 * var(--u));
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  width: calc(216 * var(--u));
+}
+.e3b75991c2 {
+  word-break: break-word;
+  font-family: 'Inter Variable', sans-serif;
+  font-weight: 400;
+  font-weight: 400;
+  line-height: 0;
+  font-style: normal;
+  position: relative;
+  flex-shrink: 0;
+  color: #acaeb4;
+  font-size: calc(13 * var(--u));
+  text-align: left;
+  white-space: nowrap;
+}
+.eb0c7e0144 {
+  position: relative;
+  flex-shrink: 0;
+  width: calc(16 * var(--u));
+  height: calc(16 * var(--u));
+}
+.ef13fd17cc {
+  word-break: break-word;
+  font-family: 'Inter Variable', sans-serif;
+  font-weight: 600;
+  font-weight: 600;
+  line-height: 0;
+  font-style: normal;
+  position: relative;
+  flex-shrink: 0;
+  color: #f7f7f3;
+  font-size: calc(13 * var(--u));
+  text-align: left;
+  white-space: nowrap;
+}
+.e79364f4e2 {
+  background-color: #101011;
+  height: calc(429 * var(--u));
+  overflow: clip;
+  position: relative;
+  width: calc(390 * var(--u));
+}
+.eb1637ed5c {
+  position: absolute;
+  background-color: #454548;
+  height: var(--u);
+  left: 0;
+  top: 0;
+  width: calc(390 * var(--u));
+}
+.eed7ca8c58 {
+  position: absolute;
+  align-content: stretch;
+  display: flex;
+  height: calc(52 * var(--u));
+  align-items: center;
+  left: calc(22 * var(--u));
+  overflow: clip;
+  top: calc(26 * var(--u));
+  width: calc(178 * var(--u));
+}
+.e6c0504f25 {
+  word-break: break-word;
+  font-family: 'Bebas Neue', sans-serif;
+  font-weight: 400;
+  line-height: calc(43 * var(--u));
+  font-style: normal;
+  position: relative;
+  flex-shrink: 0;
+  font-size: calc(36 * var(--u));
+  color: white;
+  letter-spacing: calc(-0.72 * var(--u));
+  white-space: nowrap;
+}
+.e212dccd05 {
+  word-break: break-word;
+  position: absolute;
+  display: block;
+  cursor: pointer;
+  font-family: 'Inter Variable', sans-serif;
+  font-weight: 700;
+  font-weight: 700;
+  line-height: 0;
+  left: calc(22 * var(--u));
+  font-style: normal;
+  font-size: calc(18 * var(--u));
+  text-align: left;
+  color: white;
+  top: calc(100 * var(--u));
+  letter-spacing: calc(-0.36 * var(--u));
+  white-space: nowrap;
+}
+.e7ebf03bbd {
+  line-height: calc(22 * var(--u));
+}
+.e85c8e51e1 {
+  word-break: break-word;
+  position: absolute;
+  display: block;
+  cursor: pointer;
+  font-family: 'Inter Variable', sans-serif;
+  font-weight: 400;
+  font-weight: 400;
+  line-height: 0;
+  left: calc(22 * var(--u));
+  font-style: normal;
+  font-size: calc(15 * var(--u));
+  text-align: left;
+  color: white;
+  top: calc(131 * var(--u));
+  letter-spacing: calc(-0.15 * var(--u));
+  white-space: nowrap;
+}
+.e39c2b7646 {
+  line-height: calc(20 * var(--u));
+  margin-bottom: 0;
+  white-space: pre;
+}
+.e6370197f3 {
+  line-height: calc(20 * var(--u));
+  white-space: pre;
+}
+.e4b0b8fa94 {
+  word-break: break-word;
+  position: absolute;
+  display: block;
+  cursor: pointer;
+  font-family: 'Inter Variable', sans-serif;
+  font-weight: 600;
+  font-weight: 600;
+  line-height: 0;
+  left: calc(47.57 * var(--u));
+  font-style: normal;
+  font-size: calc(17 * var(--u));
+  text-align: left;
+  color: white;
+  top: calc(201 * var(--u));
+  letter-spacing: calc(-0.34 * var(--u));
+  white-space: nowrap;
+}
+.e26683ab97 {
+  position: absolute;
+  align-content: stretch;
+  cursor: pointer;
+  display: flex;
+  height: calc(51 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: calc(16 * var(--u));
+  overflow: clip;
+  top: calc(246 * var(--u));
+  width: calc(115 * var(--u));
+}
+.effaa92b3f {
+  word-break: break-word;
+  font-family: 'Inter Variable', sans-serif;
+  font-weight: 500;
+  font-weight: 500;
+  line-height: calc(17 * var(--u));
+  font-style: normal;
+  position: relative;
+  flex-shrink: 0;
+  font-size: calc(14 * var(--u));
+  text-align: left;
+  color: white;
+  letter-spacing: calc(-0.28 * var(--u));
+  white-space: nowrap;
+}
+.e19962c8f7 {
+  position: absolute;
+  align-content: stretch;
+  cursor: pointer;
+  display: flex;
+  height: calc(51 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: calc(135 * var(--u));
+  overflow: clip;
+  top: calc(246 * var(--u));
+  width: calc(115 * var(--u));
+}
+.ead8dcb669 {
+  position: absolute;
+  align-content: stretch;
+  cursor: pointer;
+  display: flex;
+  height: calc(51 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: calc(254 * var(--u));
+  overflow: clip;
+  top: calc(246 * var(--u));
+  width: calc(115 * var(--u));
+}
+.e823cd57e9 {
+  position: absolute;
+  background-color: #454548;
+  height: var(--u);
+  left: calc(22 * var(--u));
+  top: calc(352 * var(--u));
+  width: calc(346 * var(--u));
+}
+.e740494b4d {
+  position: absolute;
+  align-content: stretch;
+  cursor: pointer;
+  display: flex;
+  height: calc(50 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: calc(228 * var(--u));
+  overflow: clip;
+  top: calc(365 * var(--u));
+  width: calc(86 * var(--u));
+}
+.eb720c2de9 {
+  word-break: break-word;
+  font-family: 'Inter Variable', sans-serif;
+  font-weight: 500;
+  font-weight: 500;
+  line-height: calc(18 * var(--u));
+  font-style: normal;
+  position: relative;
+  flex-shrink: 0;
+  font-size: calc(15 * var(--u));
+  text-align: left;
+  color: white;
+  letter-spacing: calc(-0.3 * var(--u));
+  white-space: nowrap;
+}
+.ebff5c2cc3 {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'IBM Plex Mono', sans-serif;
+  font-weight: 500;
+  line-height: calc(16 * var(--u));
+  left: calc(22 * var(--u));
+  font-style: normal;
+  font-size: calc(13 * var(--u));
+  color: white;
+  top: calc(363 * var(--u));
+  white-space: pre;
+}
+.e972b434e5 {
+  position: absolute;
+  background-color: white;
+  align-content: stretch;
+  cursor: pointer;
+  display: flex;
+  height: calc(47 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: calc(219 * var(--u));
+  overflow: clip;
+  top: calc(28 * var(--u));
+  width: calc(147 * var(--u));
+}
+.e4c6151123 {
+  position: absolute;
+  bottom: calc(5 * var(--u));
+  align-content: stretch;
+  cursor: pointer;
+  display: flex;
+  gap: calc(7 * var(--u));
+  height: calc(44 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: calc(11 * var(--u));
+  width: calc(216 * var(--u));
+}
+.eb20b8496f {
+  position: absolute;
+  display: block;
+  cursor: pointer;
+  left: calc(22 * var(--u));
+  width: calc(18.8 * var(--u));
+  height: calc(18.8 * var(--u));
+  top: calc(201.6 * var(--u));
+}
+.e87cfe1833 {
+  position: absolute;
+  left: 0;
+  width: calc(18.8 * var(--u));
+  height: calc(18.8 * var(--u));
+  top: 0;
+}
+.e1543c52dc {
+  position: absolute;
+  background-color: #101011;
+  height: calc(429 * var(--u));
+  left: 0;
+  overflow: clip;
+  top: 0;
+  width: calc(390 * var(--u));
+}
+.e84e54fc34 {
+  position: absolute;
+  display: block;
+  bottom: calc(12 * var(--u));
+  cursor: pointer;
+  right: calc(16 * var(--u));
+  width: calc(54 * var(--u));
+  height: calc(54 * var(--u));
+}
+.e62ed17775 {
+  background-color: #c80012;
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+.ea522d2b69 {
+  position: absolute;
+  display: block;
+  cursor: pointer;
+  height: calc(84 * var(--u));
+  left: calc(42 * var(--u));
+  top: 0;
+  width: calc(186 * var(--u));
+}
+.e66d290157 {
+  position: absolute;
+  background-color: #c80012;
+  height: calc(625.655 * var(--u));
+  left: 0;
+  overflow: clip;
+  top: calc(137.17 * var(--u));
+  width: calc(1440 * var(--u));
+}
+.e4b4c8eff5 {
+  position: absolute;
+  height: calc(125.131 * var(--u));
+  left: calc(17.38 * var(--u));
+  overflow: clip;
+  top: 0;
+  width: calc(839.172 * var(--u));
+}
+.e5aff74f1b {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'Bebas Neue', sans-serif;
+  font-weight: 400;
+  line-height: calc(101.793 * var(--u));
+  left: calc(13.66 * var(--u));
+  font-style: normal;
+  font-size: calc(95.586 * var(--u));
+  color: white;
+  top: calc(15.25 * var(--u));
+  letter-spacing: calc(-1.9117 * var(--u));
+  white-space: nowrap;
+}
+.ee6a874d24 {
+  position: absolute;
+  left: calc(787.03 * var(--u));
+  width: calc(39.724 * var(--u));
+  height: calc(39.724 * var(--u));
+  top: calc(42.7 * var(--u));
+}
+.e71c9b9d4e {
+  position: absolute;
+  background-color: #ff6b6b;
+  height: calc(1.241 * var(--u));
+  left: 0;
+  top: calc(123.89 * var(--u));
+  width: calc(839.172 * var(--u));
+}
+.e2caf167b0 {
+  position: absolute;
+  height: calc(125.131 * var(--u));
+  left: calc(17.38 * var(--u));
+  overflow: clip;
+  top: calc(125.13 * var(--u));
+  width: calc(839.172 * var(--u));
+}
+.e2cdade65d {
+  position: absolute;
+  height: calc(125.131 * var(--u));
+  left: calc(17.38 * var(--u));
+  overflow: clip;
+  top: calc(250.26 * var(--u));
+  width: calc(839.172 * var(--u));
+}
+.eebe26f3bd {
+  position: absolute;
+  height: calc(125.131 * var(--u));
+  left: calc(17.38 * var(--u));
+  overflow: clip;
+  top: calc(375.39 * var(--u));
+  width: calc(839.172 * var(--u));
+}
+.e9017a29b7 {
+  position: absolute;
+  background-color: #0e0e0e;
+  height: calc(125.131 * var(--u));
+  left: calc(17.38 * var(--u));
+  overflow: clip;
+  top: calc(500.52 * var(--u));
+  width: calc(839.172 * var(--u));
+}
+.ed15b0f32d {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'Bebas Neue', sans-serif;
+  font-weight: 400;
+  line-height: calc(80.69 * var(--u));
+  left: calc(13.66 * var(--u));
+  font-style: normal;
+  font-size: calc(75.724 * var(--u));
+  color: white;
+  top: calc(25.08 * var(--u));
+  letter-spacing: calc(-1.5145 * var(--u));
+  white-space: nowrap;
+}
+.e5541fc05b {
+  position: absolute;
+  height: calc(252 * var(--u));
+  left: calc(893.79 * var(--u));
+  top: 0;
+  width: calc(526.345 * var(--u));
+}
+.e2f6eff259 {
+  position: absolute;
+  background-color: #a0000e;
+  align-content: stretch;
+  display: flex;
+  height: calc(77.586 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: calc(893.79 * var(--u));
+  overflow: clip;
+  top: calc(278.07 * var(--u));
+  width: calc(258.207 * var(--u));
+}
+.eb5a5e8e51 {
+  word-break: break-word;
+  font-family: 'Inter Variable', sans-serif;
+  font-weight: 700;
+  font-weight: 700;
+  line-height: calc(26.069 * var(--u));
+  font-style: normal;
+  position: relative;
+  flex-shrink: 0;
+  font-size: calc(22.345 * var(--u));
+  color: white;
+  letter-spacing: calc(-0.4469 * var(--u));
+  white-space: nowrap;
+}
+.e22a76dec4 {
+  position: absolute;
+  background-color: #a0000e;
+  align-content: stretch;
+  display: flex;
+  height: calc(77.586 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: calc(1161.93 * var(--u));
+  overflow: clip;
+  top: calc(278.07 * var(--u));
+  width: calc(258.207 * var(--u));
+}
+.ef20dbd37e {
+  position: absolute;
+  background-color: #a0000e;
+  align-content: stretch;
+  display: flex;
+  height: calc(77.586 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: calc(893.79 * var(--u));
+  overflow: clip;
+  top: calc(365.59 * var(--u));
+  width: calc(258.207 * var(--u));
+}
+.e40e7d4c7f {
+  position: absolute;
+  background-color: #a0000e;
+  align-content: stretch;
+  display: flex;
+  height: calc(77.586 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: calc(1161.93 * var(--u));
+  overflow: clip;
+  top: calc(365.59 * var(--u));
+  width: calc(258.207 * var(--u));
+}
+.e8b53175a2 {
+  position: absolute;
+  background-color: #a0000e;
+  align-content: stretch;
+  display: flex;
+  height: calc(77.586 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: calc(893.79 * var(--u));
+  overflow: clip;
+  top: calc(453.1 * var(--u));
+  width: calc(258.207 * var(--u));
+}
+.e628936595 {
+  position: absolute;
+  background-color: #a0000e;
+  align-content: stretch;
+  display: flex;
+  height: calc(77.586 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: calc(1161.93 * var(--u));
+  overflow: clip;
+  top: calc(453.1 * var(--u));
+  width: calc(258.207 * var(--u));
+}
+.e5a424acec {
+  position: absolute;
+  background-color: #0e0e0e;
+  align-content: stretch;
+  display: flex;
+  height: calc(77.586 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: calc(893.79 * var(--u));
+  overflow: clip;
+  top: calc(540.62 * var(--u));
+  width: calc(258.207 * var(--u));
+}
+.ea44d0e533 {
+  position: absolute;
+  background-color: #ff6767;
+  height: calc(3.724 * var(--u));
+  left: calc(100.55 * var(--u));
+  top: calc(55.86 * var(--u));
+  width: calc(57.103 * var(--u));
+}
+.e57272f8c7 {
+  position: absolute;
+  display: block;
+  cursor: pointer;
+  height: calc(125.131 * var(--u));
+  left: calc(17.38 * var(--u));
+  top: calc(137.17 * var(--u));
+  width: calc(839.172 * var(--u));
+}
+.e085713d87 {
+  position: absolute;
+  display: block;
+  cursor: pointer;
+  height: calc(125.131 * var(--u));
+  left: calc(17.38 * var(--u));
+  top: calc(262.3 * var(--u));
+  width: calc(839.172 * var(--u));
+}
+.e749500eca {
+  position: absolute;
+  display: block;
+  cursor: pointer;
+  height: calc(125.131 * var(--u));
+  left: calc(17.38 * var(--u));
+  top: calc(387.43 * var(--u));
+  width: calc(839.172 * var(--u));
+}
+.ecf4c806fa {
+  position: absolute;
+  display: block;
+  cursor: pointer;
+  height: calc(125.131 * var(--u));
+  left: calc(17.38 * var(--u));
+  top: calc(512.57 * var(--u));
+  width: calc(839.172 * var(--u));
+}
+.e2fee567b9 {
+  position: absolute;
+  display: block;
+  cursor: pointer;
+  height: calc(125.131 * var(--u));
+  left: calc(17.38 * var(--u));
+  top: calc(637.7 * var(--u));
+  width: calc(839.172 * var(--u));
+}
+.eea8725765 {
+  position: absolute;
+  display: block;
+  cursor: pointer;
+  height: calc(77.586 * var(--u));
+  left: calc(893.79 * var(--u));
+  top: calc(415.24 * var(--u));
+  width: calc(258.207 * var(--u));
+}
+.e7fb9df821 {
+  position: absolute;
+  display: block;
+  cursor: pointer;
+  height: calc(77.586 * var(--u));
+  left: calc(1161.93 * var(--u));
+  top: calc(415.24 * var(--u));
+  width: calc(258.207 * var(--u));
+}
+.eaa73a1842 {
+  position: absolute;
+  display: block;
+  cursor: pointer;
+  height: calc(77.586 * var(--u));
+  left: calc(893.79 * var(--u));
+  top: calc(502.76 * var(--u));
+  width: calc(258.207 * var(--u));
+}
+.ecfcefb5cf {
+  position: absolute;
+  display: block;
+  cursor: pointer;
+  height: calc(77.586 * var(--u));
+  left: calc(1161.93 * var(--u));
+  top: calc(502.76 * var(--u));
+  width: calc(258.207 * var(--u));
+}
+.e9e30dfdca {
+  position: absolute;
+  display: block;
+  cursor: pointer;
+  height: calc(77.586 * var(--u));
+  left: calc(893.79 * var(--u));
+  top: calc(590.28 * var(--u));
+  width: calc(258.207 * var(--u));
+}
+.ec3a40e032 {
+  position: absolute;
+  display: block;
+  cursor: pointer;
+  height: calc(77.586 * var(--u));
+  left: calc(1161.93 * var(--u));
+  top: calc(590.28 * var(--u));
+  width: calc(258.207 * var(--u));
+}
+.e934306aff {
+  position: absolute;
+  display: block;
+  cursor: pointer;
+  height: calc(77.586 * var(--u));
+  left: calc(893.79 * var(--u));
+  top: calc(677.79 * var(--u));
+  width: calc(258.207 * var(--u));
+}
+.ef1c1d840a {
+  background-color: #c80012;
+  height: calc(616 * var(--u));
+  overflow: clip;
+  position: relative;
+  width: calc(390 * var(--u));
+}
+.eb6474e4c8 {
+  position: absolute;
+  height: calc(69.2 * var(--u));
+  left: calc(14 * var(--u));
+  overflow: clip;
+  top: 0;
+  width: calc(360 * var(--u));
+}
+.ed4a002888 {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'Bebas Neue', sans-serif;
+  font-weight: 400;
+  line-height: calc(54 * var(--u));
+  left: calc(11 * var(--u));
+  font-style: normal;
+  font-size: calc(50 * var(--u));
+  color: white;
+  top: calc(9.85 * var(--u));
+  letter-spacing: calc(-1 * var(--u));
+  white-space: nowrap;
+}
+.e4aa34da08 {
+  position: absolute;
+  left: calc(318 * var(--u));
+  width: calc(32 * var(--u));
+  height: calc(32 * var(--u));
+  top: calc(18.6 * var(--u));
+}
+.ed9529af3b {
+  position: absolute;
+  background-color: #ff6b6b;
+  height: var(--u);
+  left: 0;
+  top: calc(68.2 * var(--u));
+  width: calc(360 * var(--u));
+}
+.eb0d61e308 {
+  position: absolute;
+  height: calc(69.2 * var(--u));
+  left: calc(14 * var(--u));
+  overflow: clip;
+  top: calc(69.2 * var(--u));
+  width: calc(360 * var(--u));
+}
+.e2e1bcf423 {
+  position: absolute;
+  height: calc(69.2 * var(--u));
+  left: calc(14 * var(--u));
+  overflow: clip;
+  top: calc(138.4 * var(--u));
+  width: calc(360 * var(--u));
+}
+.e0bab48621 {
+  position: absolute;
+  height: calc(69.2 * var(--u));
+  left: calc(14 * var(--u));
+  overflow: clip;
+  top: calc(207.6 * var(--u));
+  width: calc(360 * var(--u));
+}
+.e9ef8564ae {
+  position: absolute;
+  background-color: #0e0e0e;
+  height: calc(69.2 * var(--u));
+  left: calc(14 * var(--u));
+  overflow: clip;
+  top: calc(276.8 * var(--u));
+  width: calc(360 * var(--u));
+}
+.ea576b8a0e {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'Bebas Neue', sans-serif;
+  font-weight: 400;
+  line-height: calc(41 * var(--u));
+  left: calc(11 * var(--u));
+  font-style: normal;
+  font-size: calc(38 * var(--u));
+  color: white;
+  top: calc(15.79 * var(--u));
+  letter-spacing: calc(-0.76 * var(--u));
+  white-space: nowrap;
+}
+.e25b7d4b0c {
+  position: absolute;
+  background-color: #a0000e;
+  align-content: stretch;
+  display: flex;
+  height: calc(53 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: calc(14 * var(--u));
+  overflow: clip;
+  top: calc(371 * var(--u));
+  width: calc(176 * var(--u));
+}
+.ea045e3123 {
+  word-break: break-word;
+  font-family: 'Inter Variable', sans-serif;
+  font-weight: 700;
+  font-weight: 700;
+  line-height: calc(18 * var(--u));
+  font-style: normal;
+  position: relative;
+  flex-shrink: 0;
+  font-size: calc(15 * var(--u));
+  color: white;
+  letter-spacing: calc(-0.3 * var(--u));
+  white-space: nowrap;
+}
+.e7911d791c {
+  position: absolute;
+  background-color: #a0000e;
+  align-content: stretch;
+  display: flex;
+  height: calc(53 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: calc(198 * var(--u));
+  overflow: clip;
+  top: calc(371 * var(--u));
+  width: calc(176 * var(--u));
+}
+.e72aef9acb {
+  position: absolute;
+  background-color: #a0000e;
+  align-content: stretch;
+  display: flex;
+  height: calc(53 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: calc(14 * var(--u));
+  overflow: clip;
+  top: calc(432 * var(--u));
+  width: calc(176 * var(--u));
+}
+.eee5d5db43 {
+  position: absolute;
+  background-color: #a0000e;
+  align-content: stretch;
+  display: flex;
+  height: calc(53 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: calc(198 * var(--u));
+  overflow: clip;
+  top: calc(432 * var(--u));
+  width: calc(176 * var(--u));
+}
+.eefedb452c {
+  position: absolute;
+  background-color: #a0000e;
+  align-content: stretch;
+  display: flex;
+  height: calc(53 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: calc(14 * var(--u));
+  overflow: clip;
+  top: calc(493 * var(--u));
+  width: calc(176 * var(--u));
+}
+.e88e5b2eb7 {
+  position: absolute;
+  background-color: #a0000e;
+  align-content: stretch;
+  display: flex;
+  height: calc(53 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: calc(198 * var(--u));
+  overflow: clip;
+  top: calc(493 * var(--u));
+  width: calc(176 * var(--u));
+}
+.e5f9531437 {
+  position: absolute;
+  background-color: #0e0e0e;
+  align-content: stretch;
+  display: flex;
+  height: calc(53 * var(--u));
+  align-items: center;
+  justify-content: center;
+  left: calc(14 * var(--u));
+  overflow: clip;
+  top: calc(554 * var(--u));
+  width: calc(176 * var(--u));
+}
+.ed8bc46781 {
+  position: absolute;
+  background-color: #ff6767;
+  height: calc(3 * var(--u));
+  left: calc(69 * var(--u));
+  top: calc(39 * var(--u));
+  width: calc(39 * var(--u));
+}
+.e7233977da {
+  position: absolute;
+  display: block;
+  cursor: pointer;
+  height: calc(62 * var(--u));
+  left: calc(14 * var(--u));
+  top: 0;
+  width: calc(139 * var(--u));
+}
+.e4a1ae67a8 {
+  position: absolute;
+  background-color: #0e0e0e;
+  cursor: pointer;
+  height: calc(43.12 * var(--u));
+  left: calc(214.3 * var(--u));
+  overflow: clip;
+  top: calc(9.44 * var(--u));
+  width: calc(111.72 * var(--u));
+}
+.eb986e7640 {
+  position: absolute;
+  display: block;
+  height: calc(43.12 * var(--u));
+  left: 0;
+  overflow: clip;
+  top: 0;
+  width: calc(52.92 * var(--u));
+}
+.ef6e8c76a5 {
+  position: absolute;
+  background-color: #272729;
+  height: calc(37.24 * var(--u));
+  left: 0;
+  top: calc(2.94 * var(--u));
+  width: calc(49 * var(--u));
+}
+.e3a343e1c7 {
+  position: absolute;
+  left: calc(3.92 * var(--u));
+  width: calc(16.66 * var(--u));
+  height: calc(16.66 * var(--u));
+  top: calc(12.74 * var(--u));
+}
+.e63aff5d1c {
+  word-break: break-word;
+  position: absolute;
+  font-family: 'Bebas Neue', sans-serif;
+  font-weight: 400;
+  line-height: calc(19.6 * var(--u));
+  left: calc(25.48 * var(--u));
+  font-style: normal;
+  font-size: calc(16.66 * var(--u));
+  text-align: left;
+  color: white;
+  top: calc(11.76 * var(--u));
+  letter-spacing: calc(-0.3332 * var(--u));
+  white-space: nowrap;
+}
+.ec6c31720c {
+  position: absolute;
+  display: block;
+  height: calc(43.12 * var(--u));
+  left: calc(52.92 * var(--u));
+  top: 0;
+  width: calc(58.8 * var(--u));
+}
+.e77ddbe0be {
+  position: absolute;
+  background-color: #c80012;
+  height: calc(616 * var(--u));
+  left: 0;
+  overflow: clip;
+  top: calc(114 * var(--u));
+  width: calc(390 * var(--u));
+}
+.e1c1bc47c1 {
+  position: absolute;
+  display: block;
+  cursor: pointer;
+  height: calc(69.2 * var(--u));
+  left: calc(14 * var(--u));
+  top: calc(114 * var(--u));
+  width: calc(360 * var(--u));
+}
+.ef3cfef4aa {
+  position: absolute;
+  display: block;
+  cursor: pointer;
+  height: calc(69.2 * var(--u));
+  left: calc(14 * var(--u));
+  top: calc(183.2 * var(--u));
+  width: calc(360 * var(--u));
+}
+.e108a0580b {
+  position: absolute;
+  display: block;
+  cursor: pointer;
+  height: calc(69.2 * var(--u));
+  left: calc(14 * var(--u));
+  top: calc(252.4 * var(--u));
+  width: calc(360 * var(--u));
+}
+.e1844ecf88 {
+  position: absolute;
+  display: block;
+  cursor: pointer;
+  height: calc(69.2 * var(--u));
+  left: calc(14 * var(--u));
+  top: calc(321.6 * var(--u));
+  width: calc(360 * var(--u));
+}
+.e28b5a3f8e {
+  position: absolute;
+  display: block;
+  cursor: pointer;
+  height: calc(69.2 * var(--u));
+  left: calc(14 * var(--u));
+  top: calc(390.8 * var(--u));
+  width: calc(360 * var(--u));
+}
+.efaa95aa09 {
+  position: absolute;
+  display: block;
+  cursor: pointer;
+  height: calc(53 * var(--u));
+  left: calc(14 * var(--u));
+  top: calc(485 * var(--u));
+  width: calc(176 * var(--u));
+}
+.e47ce28faf {
+  position: absolute;
+  display: block;
+  cursor: pointer;
+  height: calc(53 * var(--u));
+  left: calc(198 * var(--u));
+  top: calc(485 * var(--u));
+  width: calc(176 * var(--u));
+}
+.ead706a68e {
+  position: absolute;
+  display: block;
+  cursor: pointer;
+  height: calc(53 * var(--u));
+  left: calc(14 * var(--u));
+  top: calc(546 * var(--u));
+  width: calc(176 * var(--u));
+}
+.e66a76bde9 {
+  position: absolute;
+  display: block;
+  cursor: pointer;
+  height: calc(53 * var(--u));
+  left: calc(198 * var(--u));
+  top: calc(546 * var(--u));
+  width: calc(176 * var(--u));
+}
+.e64a73eea4 {
+  position: absolute;
+  display: block;
+  cursor: pointer;
+  height: calc(53 * var(--u));
+  left: calc(14 * var(--u));
+  top: calc(607 * var(--u));
+  width: calc(176 * var(--u));
+}
+.e33dd6dc4c {
+  position: absolute;
+  display: block;
+  cursor: pointer;
+  height: calc(53 * var(--u));
+  left: calc(198 * var(--u));
+  top: calc(607 * var(--u));
+  width: calc(176 * var(--u));
+}
+.e81bd1171d {
+  position: absolute;
+  display: block;
+  cursor: pointer;
+  height: calc(53 * var(--u));
+  left: calc(14 * var(--u));
+  top: calc(668 * var(--u));
+  width: calc(176 * var(--u));
+}

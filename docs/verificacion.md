@@ -1,0 +1,28 @@
+# Revisión visual · Maximalista v1
+
+Revisión local del 10 de diciembre de 2026 con Chromium, escala de imagen 1×. Las comparaciones muestran la exportación de Figma a la izquierda y la aplicación a la derecha. La portada se compone de elementos HTML, texto y fotografías por separado. Las comparaciones se guardan como documentación y no participan en el render de la web.
+
+| Vista                  | Tamaño del frame | Claro                                               | Oscuro                                             |
+| ---------------------- | ---------------- | --------------------------------------------------- | -------------------------------------------------- |
+| Portada de escritorio  | 1440 × 5492      | [Comparar](comparaciones/home-desktop-light.jpg)    | [Comparar](comparaciones/home-desktop-dark.jpg)    |
+| Portada móvil          | 390 × 6314       | [Comparar](comparaciones/home-mobile-light.jpg)     | [Comparar](comparaciones/home-mobile-dark.jpg)     |
+| Catálogo de escritorio | 1440 × 1048      | [Comparar](comparaciones/catalog-desktop-light.jpg) | [Comparar](comparaciones/catalog-desktop-dark.jpg) |
+| Catálogo móvil         | 390 × 1214       | [Comparar](comparaciones/catalog-mobile-light.jpg)  | [Comparar](comparaciones/catalog-mobile-dark.jpg)  |
+
+Las ocho capturas de portada y catálogo coinciden en dimensiones con sus frames. En la portada también coinciden los límites verticales de las doce secciones. Para las capturas de referencia se respetó el texto de cada frame. El escritorio oscuro de Figma usa inglés y el móvil oscuro usa portugués. La aplicación abre en español y mantiene el español al alternar el tema por primera vez.
+
+En el [directorio de capturas](previews) hay 20 vistas del navegador. Incluye el carrito, la entrega y el pago en ambos tamaños y temas, con una zapatilla talla 39 y dos poleras talla M. Las últimas tres pantallas presentan datos y controles funcionales. Los formularios permiten escribir, validar y corregir datos.
+
+## Diferencias y alcance
+
+Las coincidencias de tamaño no garantizan igualdad de píxeles. Los glifos diagonales, el suavizado tipográfico y algunos controles nativos presentan diferencias. En los formularios y el checkout se adaptaron controles y textos para permitir el uso con teclado y dejar explícito que se trata de una simulación. La comparación visual directa cubre portada y catálogo. Los estados secundarios del prototipo se comprobaron por flujo y no tienen una certificación visual individual.
+
+## Reproducir la revisión
+
+1. Abre la aplicación en el puerto 3100 y ejecuta `npm run capture`. Las capturas de checkout solo precargan productos de muestra en un perfil temporal de Chromium.
+2. Para regenerar los pares de imágenes, prepara las exportaciones de referencia de esta propuesta. Usa `web0.png` y `web1.png` para portada clara, `night0.png` y `night1.png` para portada oscura, `cat0.png` y `cat1.png` para catálogo claro y `darkcat0.png` y `darkcat1.png` para catálogo oscuro. El sufijo 0 corresponde a escritorio.
+3. Con Python 3 y Pillow instalados, ejecuta `python3 scripts/compare-figma.py /ruta/a/las/referencias`. El script comprueba el tamaño real antes de generar las vistas reducidas. Una referencia exportada a otra escala se normaliza a las dimensiones del frame.
+
+## Pruebas funcionales
+
+Se comprobaron la compilación de producción, TypeScript, ESLint, las reglas de dependencia del monorepo, cinco pruebas del dominio y doce pruebas de navegador. Las pruebas de navegador cubren los dos tamaños, navegación y foco, cambio de apariencia, selección de marcas, consultas mayoristas y de proveedores, filtrado, persistencia del carrito y cierre de una compra de demostración.

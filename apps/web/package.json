@@ -1,0 +1,19 @@
+{
+  "name": "@conce/web",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "@conce/commerce": "*",
+    "@fontsource-variable/inter": "^5.3.1",
+    "@fontsource/bebas-neue": "^5.3.1",
+    "@fontsource/ibm-plex-mono": "^5.3.2",
+    "next": "16.5.1",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  }
+}
