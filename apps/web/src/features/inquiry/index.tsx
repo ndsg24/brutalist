@@ -1,9 +1,11 @@
 'use client';
 import { useState } from 'react';
 import { Dialog } from '@/shared/ui/dialog';
+import { InquiryField } from './inquiry-field';
+import './inquiry.css';
 import { fields, flow, demo, type FieldKey, type FormKind } from './forms';
 const phone = '56999295569';
-type Screen = 'form' | 'review' | 'success' | 'failure' | 'help' | 'more' | 'privacy';
+type Screen = 'whatsapp' | 'form' | 'review' | 'success' | 'failure' | 'help' | 'more' | 'privacy';
 export function Inquiry({ intent, onClose }: { intent: string; onClose: () => void }) {
   const [kind, setKind] = useState<FormKind>(
     intent.includes('stock') ? 'supplier' : /mayor|Paso/.test(intent) ? 'wholesale' : 'quick',
@@ -13,12 +15,15 @@ export function Inquiry({ intent, onClose }: { intent: string; onClose: () => vo
       ? 'privacy'
       : /Ayuda|Consulta \/ [0-9]/.test(intent)
         ? 'help'
-        : 'form',
+        : /whats|Acción \/ Negro/i.test(intent)
+          ? 'whatsapp'
+          : 'form',
   );
   const [values, setValues] = useState<Partial<Record<FieldKey, string>>>({});
   const model = flow[kind],
     all = fields[kind];
   const titles: Record<Screen, string> = {
+    whatsapp: 'Tu mensaje',
     form: model.title,
     review: model.review,
     success: 'Solicitud recibida',
@@ -40,7 +45,7 @@ export function Inquiry({ intent, onClose }: { intent: string; onClose: () => vo
     .join('\n');
   return (
     <Dialog label={titles[screen]} onClose={onClose}>
-      <div className="inquiry-sheet">
+      <div className="inquiry-sheet" data-kind={kind} data-screen={screen}>
         <aside className="inquiry-rail" aria-hidden="true">
           <div className="rail-photo" style={{ backgroundImage: 'url(' + model.image + ')' }} />
           <strong>CONCE.OUTLET</strong>
@@ -53,7 +58,14 @@ export function Inquiry({ intent, onClose }: { intent: string; onClose: () => vo
         </aside>
         <div className="inquiry-content">
           <div className="inquiry-bar">
-            CO　/　{screen === 'review' ? 'REVISIÓN' : screen === 'help' ? 'AYUDA' : model.category}
+            CO　/　
+            {screen === 'review'
+              ? 'REVISIÓN'
+              : screen === 'help'
+                ? 'AYUDA'
+                : screen === 'whatsapp'
+                  ? 'WHATSAPP'
+                  : model.category}
             <button aria-label="Cerrar ventana" onClick={onClose}>
               Cerrar  ×
             </button>
@@ -63,13 +75,16 @@ export function Inquiry({ intent, onClose }: { intent: string; onClose: () => vo
             {screen === 'form' ? (
               <>
                 {intent.startsWith('Consultar /') && <p>{intent}</p>}
-                <p>
-                  {kind === 'quick'
-                    ? 'Te contactaremos por WhatsApp.'
-                    : 'Los campos con * son obligatorios.'}{' '}
-                  {kind === 'supplier'
-                    ? 'Tú eliges la exposición de la marca.'
-                    : 'Desde 6 unidades por modelo.'}
+                <p className="inquiry-intro">
+                  {kind === 'quick' ? (
+                    <>
+                      Escribe tus datos de contacto.
+                      <br />
+                      Te contactaremos por WhatsApp.
+                    </>
+                  ) : (
+                    'Los campos con * son obligatorios.'
+                  )}
                 </p>
                 <form
                   onSubmit={(e) => {
@@ -78,44 +93,63 @@ export function Inquiry({ intent, onClose }: { intent: string; onClose: () => vo
                   }}
                 >
                   {all.map((f) => (
-                    <label key={f.key}>
-                      {f.label}
-                      {f.required ? ' *' : ''}
-                      {f.options ? (
-                        <select
-                          value={values[f.key] || ''}
-                          onChange={(e) => setValues({ ...values, [f.key]: e.target.value })}
-                        >
-                          <option value="">{f.placeholder}</option>
-                          {f.options.map((o) => (
-                            <option key={o}>{o}</option>
-                          ))}
-                        </select>
-                      ) : (
-                        <input
-                          type={f.key === 'phone' ? 'tel' : 'text'}
-                          pattern={f.key === 'phone' ? '\\+?[0-9][0-9\\s]{7,17}' : undefined}
-                          value={values[f.key] || ''}
-                          onChange={(e) => setValues({ ...values, [f.key]: e.target.value })}
-                          required={f.required}
-                          placeholder={f.placeholder}
-                        />
-                      )}
-                    </label>
+                    <InquiryField
+                      key={f.key}
+                      field={f}
+                      value={values[f.key] || ''}
+                      onChange={(v) => setValues((previous) => ({ ...previous, [f.key]: v }))}
+                    />
                   ))}
+                  {kind === 'quick' && (
+                    <p className="inquiry-minimum">Desde 6 unidades por modelo.</p>
+                  )}
                   <button className="primary">{model.submit}</button>
                 </form>
-                <div className="inquiry-links">
-                  <button onClick={() => setScreen('privacy')}>Ver privacidad</button>
-                  <button onClick={() => setValues({ ...demo })}>Usar ejemplo</button>
-                </div>
                 {kind === 'quick' && (
                   <div className="inquiry-more">
-                    <button onClick={() => jump('wholesale')}>Completar pedido mayorista →</button>
-                    <button onClick={() => jump('supplier')}>Quiero ofrecer un lote →</button>
+                    <button className="inquiry-alt" onClick={() => jump('wholesale')}>
+                      Completar pedido mayorista
+                    </button>
+                    <button className="inquiry-link" onClick={() => jump('supplier')}>
+                      Quiero ofrecer un lote
+                    </button>
                   </div>
                 )}
+                <footer className="inquiry-foot">
+                  {kind === 'quick' && (
+                    <p>
+                      Al continuar aceptas el uso de tus datos
+                      <br />
+                      para responder esta consulta.
+                    </p>
+                  )}
+                  <div className="inquiry-links">
+                    <button onClick={() => setScreen('privacy')}>Ver privacidad</button>
+                    <button onClick={() => setValues({ ...demo })}>Usar ejemplo</button>
+                  </div>
+                </footer>
               </>
+            ) : screen === 'whatsapp' ? (
+              <div className="whatsapp-preview">
+                <p>Vista previa. Prepara tu consulta antes de salir.</p>
+                <div>
+                  <small>PARA　 /　 CONCE OUTLET</small>
+                  <p>
+                    Hola, me gustaría conocer el stock disponible, las tallas y los precios por
+                    mayor.
+                  </p>
+                </div>
+                <p>En esta demostración nadie recibirá la consulta.</p>
+                <button className="primary" onClick={() => setScreen('success')}>
+                  Simular envío por WhatsApp
+                </button>
+                <button className="inquiry-alt" onClick={() => jump('wholesale')}>
+                  Agregar datos del pedido
+                </button>
+                <button className="inquiry-link" onClick={() => jump('quick')}>
+                  Prefiero que me contacten
+                </button>
+              </div>
             ) : screen === 'review' ? (
               <>
                 <p>Simulación de envío. No se guardarán tus datos ni se contactará a la tienda.</p>

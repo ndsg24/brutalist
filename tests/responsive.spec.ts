@@ -12,9 +12,13 @@ const screens = [
   [1280, 720],
   [1366, 768],
   [1440, 900],
+  [1680, 720],
   [1920, 1080],
+  [2560, 1440],
   [2560, 1080],
   [3440, 1440],
+  [3840, 1600],
+  [5120, 1440],
 ] as const;
 for (const [width, height] of screens) {
   test(`portada y catálogo se adaptan a ${width} × ${height}`, async ({ page }) => {
@@ -28,15 +32,15 @@ for (const [width, height] of screens) {
       menuBox = (await menu.boundingBox())!;
     const bottom = await campaign.evaluate((el) => el.getBoundingClientRect().bottom);
     expect
-      .soft(bottom, 'la primera campaña cabe en la ventana, incluso en ultrawide')
-      .toBeLessThanOrEqual(height + 1);
+      .soft(Math.abs(bottom - height), 'la portada termina exactamente al pie de la ventana')
+      .toBeLessThanOrEqual(1);
     expect
       .soft(ctaBox.y + ctaBox.height, 'acción principal en el primer pantallazo')
       .toBeLessThanOrEqual(height);
     expect.soft(menuBox.height, 'control de navegación utilizable').toBeGreaterThanOrEqual(40);
     expect
       .soft(
-        await cta.locator('p').evaluate((el) => parseFloat(getComputedStyle(el).fontSize)),
+        await cta.locator('span').evaluate((el) => parseFloat(getComputedStyle(el).fontSize)),
         'texto legible de la acción',
       )
       .toBeGreaterThanOrEqual(14);
@@ -45,16 +49,36 @@ for (const [width, height] of screens) {
         await page.locator('#lineas .art:visible').evaluate((el) => el.clientWidth),
         'composición editorial acotada',
       )
-      .toBeLessThanOrEqual(1600);
+      .toBeLessThanOrEqual(1440);
     expect
       .soft(await page.evaluate(() => document.documentElement.scrollWidth))
       .toBeLessThanOrEqual(width);
-    if (width > 1600) {
+    const frame = (await campaign.boundingBox())!;
+    if (width >= 1600 && width / height >= 2) {
+      expect
+        .soft(frame.width, 'la composición utiliza el ancho panorámico')
+        .toBeGreaterThanOrEqual(Math.min(width * 0.8, 2600));
+      expect.soft(frame.width, 'límite del contenido panorámico').toBeLessThanOrEqual(2688);
+      const headline = campaign.locator('.campaign-heading');
+      const text = await headline.boundingBox();
       const photo = await campaign.locator('.campaign-photo').boundingBox();
       expect
-        .soft(photo!.x + photo!.width, 'la fotografía llega hasta el borde de ultrawide')
-        .toBeCloseTo(width, 0);
-    }
+        .soft(text!.x + text!.width, 'título y fotografía en columnas diferentes')
+        .toBeLessThanOrEqual(photo!.x);
+      if (width >= 2440) {
+        const brand = await page.locator('#marcas .editorial-frame').boundingBox();
+        const collections = await page.locator('#lineas .editorial-frame').boundingBox();
+        expect
+          .soft(brand!.y + brand!.height / 2, 'dos secciones comparten una fila')
+          .toBeGreaterThan(collections!.y);
+        expect.soft(brand!.x + brand!.width).toBeLessThanOrEqual(collections!.x + 1);
+      }
+    } else
+      expect.soft(frame.width, 'ancho de la referencia de escritorio').toBe(Math.min(1440, width));
+    expect.soft(frame.x, 'columnas centradas').toBeCloseTo((width - frame.width) / 2, 0);
+    const stamp = (await campaign.locator('.campaign-stamp').boundingBox())!;
+    expect.soft(stamp.x).toBeGreaterThanOrEqual(frame.x);
+    expect.soft(stamp.x + stamp.width).toBeLessThanOrEqual(frame.x + frame.width + 1);
     await menu.click();
     await expect(page.getByRole('dialog')).toBeVisible();
     await page.keyboard.press('Escape');
@@ -64,6 +88,13 @@ for (const [width, height] of screens) {
       .soft(await page.evaluate(() => document.documentElement.scrollWidth))
       .toBeLessThanOrEqual(width);
     const cards = page.locator('article.product');
+    if (width >= 1600 && width / height >= 2) {
+      const shelf = await page.locator('.product-grid').boundingBox();
+      const filters = await page.locator('.filters').boundingBox();
+      expect
+        .soft(filters!.x + filters!.width, 'los filtros se colocan al lado del surtido')
+        .toBeLessThanOrEqual(shelf!.x);
+    }
     const cardWidth = (await cards.first().boundingBox())!.width;
     if (width >= 600)
       expect.soft(cardWidth, 'tarjetas cómodas en anchos intermedios').toBeGreaterThanOrEqual(200);
@@ -105,3 +136,19 @@ for (const [width, height] of [
     }
   });
 }
+
+test('los controles siguen activos en 32:9 y tema oscuro', async ({ page }) => {
+  await page.setViewportSize({ width: 5120, height: 1440 });
+  await page.addInitScript(() => localStorage.setItem('conce.preferences', 'dark:es'));
+  await page.goto('/');
+  await expect(page.locator('[data-theme]')).toHaveAttribute('data-theme', 'dark');
+  await page.getByRole('button', { name: '05–08' }).click();
+  await expect(page.getByRole('button', { name: 'Consultar por Converse' })).toBeVisible();
+  await page.locator('#como-comprar a[href="/catalogo"]:visible').click();
+  await expect(page).toHaveURL(/catalogo$/);
+  await expect(page.locator('[data-theme]')).toHaveAttribute('data-theme', 'dark');
+  const size = page.getByRole('combobox', { name: 'Talla', exact: true });
+  await size.click();
+  await page.getByRole('option', { name: '39', exact: true }).click();
+  await expect(page.locator('article.product')).toHaveCount(1);
+});

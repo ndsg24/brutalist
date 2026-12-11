@@ -1,6 +1,7 @@
 /* The photo takes the remaining space. Text and actions retain their own reading sizes. */
 #campana .art {
-  height: min(clamp(430px, 56.6667cqw, 900px), max(315px, calc(100svh - var(--masthead-height))));
+  height: calc(100vh - var(--masthead-height));
+  height: calc(100dvh - var(--masthead-height));
   container-type: size;
 }
 .campaign {
@@ -77,6 +78,10 @@
   min-height: 0;
 }
 .campaign-photo img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
   object-fit: cover;
   object-position: center;
 }
@@ -105,9 +110,6 @@
   color: var(--co-accent);
 }
 @media (max-width: 559px) {
-  #campana .art {
-    height: min(clamp(602px, 200.513cqw, 860px), max(480px, calc(100svh - var(--masthead-height))));
-  }
   .campaign {
     grid-template-columns: 1fr;
     grid-template-rows: auto minmax(0, 1fr);
@@ -163,24 +165,21 @@
   }
 }
 
-@media (min-width: 1601px) {
-  #campana .editorial-frame {
-    width: 100%;
-  }
-  #campana .art {
-    height: min(1180px, calc(100svh - var(--masthead-height)));
-  }
-  .campaign-copy {
-    padding-inline-start: max(5cqw, calc((100cqw - 1760px) / 2 + 72px));
-  }
-  .campaign-photo {
-    background: linear-gradient(#ce041e, #cf001a 54%, #ce0823);
-  }
-  .campaign-photo img {
-    object-fit: contain;
-  }
-  .campaign-stamp {
-    right: clamp(32px, 7cqw, 300px);
-    bottom: 12%;
+/* In a tall desktop panel keep the entire shoe visible. Fade only the photo edges
+   into the matching studio background, leaving the artwork at its natural ratio. */
+@media (min-width: 560px) {
+  @container (max-aspect-ratio: 7/5) {
+    .campaign-photo {
+      background: #cf061e;
+      display: grid;
+      align-content: center;
+    }
+    .campaign-photo img {
+      position: relative;
+      height: auto;
+      aspect-ratio: 1;
+      object-fit: cover;
+      mask-image: linear-gradient(transparent, black 9%, black 90%, transparent);
+    }
   }
 }

@@ -25,7 +25,7 @@ Las coincidencias de tamaño no garantizan igualdad de píxeles. Los glifos diag
 
 ## Pruebas funcionales
 
-Se comprobaron la compilación de producción, TypeScript, ESLint, las reglas de dependencia del monorepo, cinco pruebas del dominio y 31 pruebas de navegador. Las pruebas de navegador cubren 15 resoluciones, navegación y foco, cambio de apariencia, selección de marcas, consultas mayoristas y de proveedores, filtrado, persistencia del carrito y cierre de una compra de demostración.
+Se comprobaron la compilación de producción, TypeScript, ESLint, las reglas de dependencia del monorepo, cinco pruebas del dominio y 44 pruebas de navegador. Las pruebas de navegador cubren 19 resoluciones, navegación y foco, cambio de apariencia, selección de marcas, consultas mayoristas y de proveedores, filtrado, persistencia del carrito y cierre de una compra de demostración.
 
 ## Resoluciones y controles de Git
 
@@ -38,4 +38,23 @@ Se comprobaron la compilación de producción, TypeScript, ESLint, las reglas de
 
 La regresión cubre el encuadre de la primera campaña, la legibilidad y el tamaño de su acción, la apertura del menú, las tarjetas del catálogo y el desplazamiento horizontal. Se recorren también carrito, entrega y pago en cuatro tamaños. Se repitió una selección de las pruebas contra el servidor de producción local. Las mediciones son de Chromium con ventanas redimensionadas. No se probaron dispositivos físicos.
 
-Para regenerar estas seis capturas con el sitio en ejecución, usa `node scripts/capture-responsive.mjs`. La comprobación de Husky se hizo en un repositorio temporal. Un commit de prueba guardó un archivo ya formateado y otro se rechazó al introducir una sentencia `debugger`.
+Para regenerar las capturas de resolución con el sitio en ejecución, usa `node scripts/capture-responsive.mjs`. La comprobación de Husky se hizo en un repositorio temporal. Un commit de prueba guardó un archivo ya formateado y otro se rechazó al introducir una sentencia `debugger`.
+
+## Composición panorámica
+
+La adaptación panorámica parte de los frames de 1440 y 390 px de Figma. La cabecera y la campaña suman una altura de ventana. La retícula cambia según el ancho **y** la proporción de la ventana, por lo que un monitor 2560 × 1440 conserva el diseño de escritorio y uno de 2560 × 1080 entra en la composición panorámica. En 3440 × 1440 los elementos principales ocupan como máximo 2688 px. En 5120 × 1440 los extremos incorporan las versiones de 1200 × 1800 px de las fotografías de la colección. Se conserva la proporción de los originales. La fotografía principal disponible mide 1200 × 800 px.
+
+- [Antes y después en 3440 × 1440](responsive/antes-y-despues-3440.jpg)
+- [Portada en 5120 × 1440](responsive/portada-5120x1440.jpg)
+- [Marcas y colecciones en 3440 × 1440](responsive/editorial-3440x1440.jpg)
+- [Catálogo con filtros al costado](responsive/catalogo-3440x1440.jpg)
+
+## Controles y material fotográfico
+
+La cabecera y la campaña tienen una sola estructura HTML para todos los tamaños. El botón de apariencia dibuja su superficie con CSS y el icono con SVG. Los formularios usan etiquetas y campos editables, además de un panel inferior en móvil. Los filtros de marca y talla ofrecen opciones con foco, selección y cancelación por teclado. Las opciones de entrega y pago conservan su comportamiento de radio.
+
+Las imágenes rasterizadas que carga el sitio son fotografías de campaña, prendas, productos, comunidad y retrato. Los SVG conservan logotipos, iconos y detalles gráficos. Las comparaciones y capturas del navegador permanecen en `docs` y no se importan desde la aplicación. Una prueba bloquea la descarga de fotografías y sigue abriendo el menú y escribiendo en el formulario. El envío de consultas y el pago continúan en modo de demostración.
+
+[Consulta en escritorio](controles/consulta-desktop-light.png) · [Consulta en móvil](controles/consulta-mobile-light.png) · [Filtro de marca abierto](controles/marcas-desktop-light.jpg) · [Controles en ambos temas](controles)
+
+Para reproducir las vistas de controles con el sitio en ejecución, usa `node scripts/capture-controls.mjs`.

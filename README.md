@@ -69,8 +69,10 @@ Es una implementación del frontend para evaluación local. El catálogo y las t
 | `npm run format:check`                     | Informa qué archivos requieren formato sin escribir cambios.                                                     |
 | `npm run lint:fix`                         | Corrige los problemas que ESLint puede resolver automáticamente.                                                 |
 | `npm run check`                            | Verifica formato, ESLint, tipos de la web, herramientas, pruebas, límites de arquitectura y pruebas del dominio. |
-| `npm run test:e2e -- --project=responsive` | Prueba tamaños desde 320 × 568 hasta 3440 × 1440 en Chromium.                                                    |
+| `npm run test:e2e -- --project=responsive` | Prueba tamaños desde 320 × 568 hasta 5120 × 1440 en Chromium.                                                    |
 
 Antes de un commit, lint-staged aplica ESLint y Prettier a los archivos preparados para Git. Si queda un error, se detiene el commit y se conserva el trabajo. Antes de un push se ejecuta `npm run check`. La compilación y las pruebas de navegador siguen disponibles por separado.
 
-La campaña acomoda el texto y la fotografía según el ancho y la altura visibles. En ultrawide, la fotografía ocupa el lateral completo y las secciones de lectura conservan un ancho máximo de 1600 px. En tabletas, las secciones relacionadas comparten fila. En teléfonos estrechos, el catálogo pasa a una columna. Las [capturas de resolución](docs/responsive) muestran el resultado en el navegador.
+La cabecera y la campaña ocupan juntas la primera pantalla. El contenido de escritorio se centra hasta 1440 px. A partir de 1600 px y de una relación de aspecto de 2:1, la campaña aprovecha el 88 % del ancho, hasta un máximo de 2688 px. El catálogo deja los filtros al costado. A partir de 2440 px en ese formato, las secciones editoriales relacionadas comparten fila. En pantallas de al menos 3560 px y relación 3:1, las dos fotografías laterales provienen de la colección. Los formularios conservan su medida de lectura y los teléfonos estrechos muestran el catálogo en una columna.
+
+La [revisión visual](docs/verificacion.md) incluye las comparaciones con Figma, las [capturas de los controles](docs/controles) y el [antes y después en ultrawide](docs/responsive/antes-y-despues-3440.jpg).

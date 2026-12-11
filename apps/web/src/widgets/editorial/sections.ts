@@ -1,8 +1,3 @@
-import { Campaign, EnglishCampaign, PortugueseCampaign } from './campaign';
-import DesktopHeader from './art/DesktopHeader';
-import MobileHeader from './art/MobileHeader';
-import DesktopDarkHeader from './art/DesktopDarkHeader';
-import MobileDarkHeader from './art/MobileDarkHeader';
 import DesktopCatalogRibbon from './art/DesktopCatalogRibbon';
 import MobileCatalogRibbon from './art/MobileCatalogRibbon';
 import DesktopDarkCatalogRibbon from './art/DesktopDarkCatalogRibbon';
@@ -44,20 +39,6 @@ import MobileFooter from './art/MobileFooter';
 import DesktopDarkFooter from './art/DesktopDarkFooter';
 import MobileDarkFooter from './art/MobileDarkFooter';
 export const sections = [
-  {
-    id: 'inicio',
-    label: 'Cabecera · Maximalista',
-    desktopHeight: 84,
-    mobileHeight: 62,
-    variants: [DesktopHeader, MobileHeader, DesktopDarkHeader, MobileDarkHeader],
-  },
-  {
-    id: 'campana',
-    label: 'Campaña / Compra por volumen',
-    desktopHeight: 816,
-    mobileHeight: 782,
-    variants: [Campaign, Campaign, EnglishCampaign, PortugueseCampaign],
-  },
   {
     id: 'novedades',
     label: 'Franja de campaña',

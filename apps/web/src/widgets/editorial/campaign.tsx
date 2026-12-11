@@ -31,9 +31,9 @@ const copy = {
     stamp: 'ATACADO',
   },
 };
-export function Campaign({ referenceLanguage = 'es' }: { referenceLanguage?: keyof typeof copy }) {
+export function Campaign() {
   const { language } = usePreferences();
-  const t = copy[language ?? referenceLanguage];
+  const t = copy[language ?? 'es'];
   return (
     <div className="campaign" data-name="Campaña / Compra por volumen">
       <div className="campaign-copy">
@@ -54,15 +54,16 @@ export function Campaign({ referenceLanguage = 'es' }: { referenceLanguage?: key
             height={18}
             loading="eager"
           />
-          <p>{t.action}　↗</p>
+          <span>{t.action}　↗</span>
         </button>
       </div>
       <div className="campaign-photo" data-name="Fotografía / Campaña">
         <Image
           src="/design/foto-de-referencia-2d7454b9f7729d31.png"
           alt=""
-          fill
-          sizes="(max-width: 559px) 100vw, (min-width: 1600px) 920px, 58vw"
+          width={1200}
+          height={800}
+          sizes="(min-width: 1600px) and (min-aspect-ratio: 2/1) min(50vw, 1542px), (max-width: 559px) 100vw, (min-width: 1440px) 826px, 58vw"
           unoptimized
           fetchPriority="high"
           loading="eager"
@@ -79,10 +80,4 @@ export function Campaign({ referenceLanguage = 'es' }: { referenceLanguage?: key
       </div>
     </div>
   );
-}
-export function EnglishCampaign() {
-  return <Campaign referenceLanguage="en" />;
-}
-export function PortugueseCampaign() {
-  return <Campaign referenceLanguage="pt" />;
 }

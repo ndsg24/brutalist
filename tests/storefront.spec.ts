@@ -40,7 +40,8 @@ test('el menú navega, el tema se conserva y el diálogo devuelve el foco', asyn
 });
 test('filtra, conserva el carrito al recargar y completa el pago de prueba', async ({ page }) => {
   await page.goto('/catalogo');
-  await page.getByLabel('Marca', { exact: true }).selectOption('Nike');
+  await page.getByRole('combobox', { name: 'Marca', exact: true }).click();
+  await page.getByRole('option', { name: 'Nike', exact: true }).click();
   await expect(page.locator('article')).toHaveCount(1);
   await page.getByRole('button', { name: 'Talla 39 para Zapatillas' }).click();
   await page.getByRole('button', { name: 'Sumar una unidad de Zapatillas' }).click();
@@ -96,10 +97,75 @@ test('sin resultados permite limpiar filtros y el carrito vacío vuelve al catá
 }) => {
   await page.goto('/catalogo');
   await page.getByRole('button', { name: 'Calzado' }).click();
-  await page.getByLabel('Marca', { exact: true }).selectOption('GAP');
+  await page.getByRole('combobox', { name: 'Marca', exact: true }).click();
+  await page.getByRole('option', { name: 'GAP', exact: true }).click();
   await expect(page.getByText('No encontramos productos', { exact: false })).toBeVisible();
   await page.getByRole('button', { name: 'Limpiar filtros' }).click();
   await expect(page.locator('article')).toHaveCount(4);
   await page.getByRole('link', { name: 'Ver carrito' }).click();
   await expect(page.getByRole('heading', { name: 'Tu carrito está vacío' })).toBeVisible();
+});
+
+test('los campos de consulta reproducen la entrada de Figma y admiten escritura', async ({
+  page,
+}, info) => {
+  await page.goto('/');
+  await page.locator('.campaign-action:visible').click();
+  await page.getByRole('button', { name: 'Prefiero que me contacten' }).click();
+  const name = page.getByRole('textbox', { name: /Nombre/ });
+  await expect(name).toHaveCSS('border-left-color', 'rgb(192, 0, 0)');
+  expect((await name.boundingBox())!.height).toBeCloseTo(
+    info.project.name === 'mobile' ? 39 : 46,
+    0,
+  );
+  await name.fill('María Soto');
+  await page.getByRole('textbox', { name: /WhatsApp/ }).fill('+56912345678');
+  await page.getByRole('button', { name: 'Solicitar contacto' }).click();
+  await expect(page.getByRole('dialog')).toContainText('María Soto');
+});
+
+test('selector de marca por teclado conserva el valor al cancelar', async ({ page }) => {
+  await page.goto('/catalogo');
+  const brand = page.getByRole('combobox', { name: 'Marca', exact: true });
+  await brand.focus();
+  await page.keyboard.press('Enter');
+  await expect(brand).toHaveAttribute('aria-expanded', 'true');
+  await page.keyboard.press('ArrowDown');
+  await page.keyboard.press('Enter');
+  await expect(brand).toContainText('Nike');
+  await expect(page.locator('article')).toHaveCount(1);
+  await brand.press('Enter');
+  await brand.press('End');
+  await brand.press('Escape');
+  await expect(brand).toBeFocused();
+  await expect(brand).toContainText('Nike');
+});
+
+test('el control de apariencia expone su estado sin usar una imagen del botón', async ({
+  page,
+}, info) => {
+  await page.goto('/');
+  const open = page.getByRole('button', { name: 'Abrir menú' });
+  if (info.project.name === 'mobile') await open.click();
+  const theme = page.getByRole('button', { name: 'Apariencia', exact: true });
+  await expect(theme).toHaveAttribute('aria-pressed', 'false');
+  await expect(theme.locator('img')).toHaveCount(0);
+  await theme.click();
+  if (info.project.name === 'mobile') await open.click();
+  await expect(theme).toHaveAttribute('aria-pressed', 'true');
+});
+
+test('la portada, el menú y el formulario se pueden usar sin descargar fotografías', async ({
+  page,
+}) => {
+  await page.route(/\.png(?:\?|$)/, (route) => route.abort());
+  await page.goto('/');
+  await expect(page.getByRole('heading', { name: /VISTE TU/ })).toBeVisible();
+  await page.getByRole('button', { name: 'Abrir menú' }).click();
+  await expect(page.getByRole('dialog')).toBeVisible();
+  await page.keyboard.press('Escape');
+  await page.locator('.campaign-stamp').click();
+  const field = page.getByRole('textbox', { name: /Nombre de contacto/ });
+  await field.fill('Daniela');
+  await expect(field).toHaveValue('Daniela');
 });

@@ -1,0 +1,104 @@
+.masthead {
+  height: var(--masthead-height);
+  background: #0e0e0e;
+  color: white;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  padding-inline: 2.9167%;
+  font-family: 'Bebas Neue', sans-serif;
+}
+.masthead-brand {
+  position: relative;
+  width: fit-content;
+  font-size: clamp(29px, 2.667cqw, 38.4px);
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  height: 100%;
+  gap: 0.08em;
+}
+.masthead-brand span {
+  color: #ff3535;
+}
+.masthead-brand::after {
+  content: '';
+  position: absolute;
+  bottom: 17.8%;
+  left: 50%;
+  translate: -50% 0;
+  width: 1.2em;
+  height: 3px;
+  background: #ff3535;
+}
+.masthead-links,
+.masthead-actions {
+  display: flex;
+  align-items: center;
+}
+.masthead-links a {
+  padding: 0.6em clamp(22px, 3.1cqw, 44.5px);
+  font-size: clamp(16px, 1.488cqw, 21.42px);
+}
+.masthead-actions {
+  justify-self: end;
+  gap: clamp(4px, 0.58cqw, 8.36px);
+}
+.masthead-language,
+.masthead-menu,
+.appearance-button {
+  display: inline-grid;
+  place-items: center;
+}
+.masthead-language {
+  grid-auto-flow: column;
+  gap: 4px;
+  background: #272729;
+  font-size: clamp(16px, 1.41cqw, 20.3px);
+  min-height: 44px;
+  padding-inline: 6px;
+}
+.masthead-language img {
+  width: 1em;
+  height: 1em;
+}
+.masthead-menu {
+  width: clamp(44px, 3.637cqw, 52.36px);
+  aspect-ratio: 1;
+  background: #c80012;
+}
+.masthead-menu img {
+  height: auto;
+  width: 55%;
+}
+.appearance-button {
+  width: clamp(48px, 4.96cqw, 71.4px);
+  height: clamp(44px, 3.637cqw, 52.36px);
+}
+.appearance-disc {
+  display: grid;
+  place-items: center;
+  height: 95.45%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: white;
+  color: #0e0e0e;
+}
+.appearance-disc svg {
+  width: 52%;
+  height: 52%;
+}
+@media (max-width: 1099px) {
+  .masthead {
+    display: flex;
+    justify-content: space-between;
+    padding-inline: 14px;
+  }
+  .masthead-brand {
+    font-size: 28.7px;
+  }
+  .masthead-links,
+  .masthead-actions > :not(.masthead-menu) {
+    display: none;
+  }
+}

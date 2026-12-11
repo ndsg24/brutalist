@@ -1,25 +1,27 @@
 /* Frame units belong to the editorial composition, independently of the monitor. */
 .editorial {
-  --masthead-height: clamp(64px, 5.83333vw, 93.333px);
+  --masthead-height: clamp(64px, 5.83333vw, 84px);
 }
 .editorial-frame,
 .menu-board {
-  width: min(100%, 1600px);
+  width: min(100%, var(--site-max-width));
   margin-inline: auto;
   container-type: inline-size;
 }
 .editorial-section {
   min-width: 0;
 }
-#inicio,
 #novedades,
 #tienda,
 #preguntas,
 #contacto {
   background: #101011;
 }
+#inicio {
+  background: #0e0e0e;
+}
 #campana {
-  background: #c00000;
+  background: linear-gradient(to right, #c00000 50%, #cf061e 50%);
 }
 #marcas {
   background: #101011;
@@ -32,40 +34,6 @@
 @media (max-width: 1099px) {
   .editorial {
     --masthead-height: 62px;
-  }
-  #inicio .desktop-art {
-    display: none;
-  }
-  #inicio .mobile-art {
-    display: block;
-    --u: 1px;
-    height: var(--masthead-height);
-  }
-  #inicio [data-name='Barra / Maximalista'] {
-    width: 100%;
-  }
-  #inicio [data-name='Abrir menú'] {
-    left: auto;
-    right: 14px;
-    min-width: 44px;
-    min-height: 44px;
-    top: 9px;
-  }
-}
-@media (min-width: 1100px) and (max-width: 1199px) {
-  #inicio .desktop-art {
-    height: var(--masthead-height);
-  }
-  #inicio [data-name='Barra / Maximalista'] {
-    height: 100%;
-  }
-}
-@media (min-width: 560px) {
-  #campana .desktop-art {
-    display: block;
-  }
-  #campana .mobile-art {
-    display: none;
   }
 }
 

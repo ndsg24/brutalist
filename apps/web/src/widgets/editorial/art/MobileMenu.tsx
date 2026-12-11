@@ -1,7 +1,7 @@
+import { AppearanceButton } from '../masthead';
 const imgIconoArrowUpRight = '/design/icono-arrow-up-right-06d4375d89897856.svg';
 const imgIconoX = '/design/icono-x-1955e242af1683b6.svg';
 const imgIconoGlobe = '/design/icono-globe-a9e8039feaccef6c.svg';
-const imgApariencia = '/design/apariencia-95ac98ceba21904c.svg';
 
 function ExplorarMaximalistaVertical({ className }: { className?: string }) {
   return (
@@ -146,16 +146,7 @@ export default function MobileMenu() {
               ES
             </p>
           </button>
-          <button
-            className="ec6c31720c"
-            data-figma="I113:32825;111:30930"
-            data-name="Apariencia"
-            aria-label="Apariencia"
-            type="button"
-            data-action="Apariencia"
-          >
-            <img alt="" className="e0b91ac6d0" src={imgApariencia} />
-          </button>
+          <AppearanceButton className="ec6c31720c" />
         </div>
       </div>
       <ExplorarMaximalistaVertical className="e77ddbe0be" />

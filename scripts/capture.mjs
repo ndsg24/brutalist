@@ -15,17 +15,23 @@ try {
       const page = await b.newPage({ viewport: { width, height }, deviceScaleFactor: 1 });
       const errors = [];
       page.on('pageerror', (e) => errors.push(e.message));
-      await page.addInitScript((t) => {
-        localStorage.setItem('conce.preferences', t + ':');
-        if (!['/carrito', '/entrega', '/pago'].includes(location.pathname)) return;
-        localStorage.setItem(
-          'conce.cart.v1',
-          JSON.stringify([
-            { sku: 'NK-ZAP-01', size: '39', quantity: 1 },
-            { sku: 'GAP-POL-02', size: 'M', quantity: 2 },
-          ]),
-        );
-      }, theme);
+      await page.addInitScript(
+        ({ theme, device }) => {
+          localStorage.setItem(
+            'conce.preferences',
+            theme + ':' + (theme === 'dark' ? (device === 'desktop' ? 'en' : 'pt') : 'es'),
+          );
+          if (!['/carrito', '/entrega', '/pago'].includes(location.pathname)) return;
+          localStorage.setItem(
+            'conce.cart.v1',
+            JSON.stringify([
+              { sku: 'NK-ZAP-01', size: '39', quantity: 1 },
+              { sku: 'GAP-POL-02', size: 'M', quantity: 2 },
+            ]),
+          );
+        },
+        { theme, device },
+      );
       for (const [path, label] of [
         ['/', 'home'],
         ['/catalogo', 'catalog'],

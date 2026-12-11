@@ -10,6 +10,7 @@ const sizes = [
   [1440, 900],
   [2560, 1080],
   [3440, 1440],
+  [5120, 1440],
 ];
 await mkdir(output, { recursive: true });
 const browser = await chromium.launch({
@@ -28,6 +29,16 @@ try {
       );
     });
     await page.screenshot({ path: `${output}/portada-${width}x${height}.jpg`, quality: 86 });
+    if (width === 3440) {
+      const brand = page.locator('#marcas');
+      await brand.scrollIntoViewIfNeeded();
+      const { y } = await brand.boundingBox();
+      await page.evaluate((by) => window.scrollBy(0, by), y);
+      await page.screenshot({ path: output + '/editorial-3440x1440.jpg', quality: 86 });
+      await page.goto(url + '/catalogo');
+      await page.evaluate(() => document.fonts.ready);
+      await page.screenshot({ path: output + '/catalogo-3440x1440.jpg', quality: 86 });
+    }
     await page.close();
   }
 } finally {

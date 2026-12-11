@@ -1,6 +1,8 @@
 'use client';
 import { useState, type CSSProperties, type MouseEvent } from 'react';
 import { BrandGroup } from './brand-tag';
+import { Masthead } from './masthead';
+import { Campaign } from './campaign';
 import { sections } from './sections';
 import { CompactMenu } from './compact-menu';
 import DesktopMenu from './art/DesktopMenu';
@@ -10,6 +12,7 @@ import { Inquiry } from '@/features/inquiry';
 import { Dialog } from '@/shared/ui/dialog';
 import './editorial.css';
 import './layout.css';
+import './panoramic.css';
 export function Editorial() {
   const { dark, toggle, choose, language } = usePreferences();
   const [menu, setMenu] = useState(false),
@@ -63,8 +66,30 @@ export function Editorial() {
       <BrandGroup.Provider value={brands}>
         <main className="editorial" onClick={handle} aria-label="Conce Outlet">
           <h1 className="sr-only">Conce Outlet · Ropa y calzado en Concepción</h1>
+          <section id="inicio" className="editorial-section" aria-label="Cabecera">
+            <div className="editorial-frame">
+              <Masthead />
+            </div>
+          </section>
+          <section id="campana" className="editorial-section" aria-label="Compra por volumen">
+            <div className="campaign-margin margin-left" aria-hidden="true">
+              <span>CO　/　01</span>
+              <i />
+              <span>CONCEPCIÓN　—　CHILE</span>
+            </div>
+            <div className="campaign-margin margin-right" aria-hidden="true">
+              <span>CONCE.OUTLET</span>
+              <i />
+              <span>01　/　01</span>
+            </div>
+            <div className="editorial-frame">
+              <div className="art">
+                <Campaign />
+              </div>
+            </div>
+          </section>
           {sections.map((s) => {
-            const darkArt = dark && (language !== 'es' || s.id === 'inicio');
+            const darkArt = dark && language !== 'es';
             const D = s.variants[darkArt ? 2 : 0],
               M = s.variants[darkArt ? 3 : 1];
             return (
@@ -76,7 +101,7 @@ export function Editorial() {
                 className="editorial-section"
                 style={{ '--dh': s.desktopHeight, '--mh': s.mobileHeight } as CSSProperties}
               >
-                {s.id !== 'inicio' && <h2 className="sr-only">{s.label}</h2>}
+                <h2 className="sr-only">{s.label}</h2>
                 <div className="editorial-frame">
                   <div className="art desktop-art">
                     <D />

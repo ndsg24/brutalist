@@ -2,6 +2,7 @@
 import { useState } from 'react';
 import Link from 'next/link';
 import { filterProducts, type Product } from '@conce/commerce';
+import { FilterSelect } from '@/shared/ui/filter-select';
 import { clp } from '@/entities/catalog';
 import { useSelection } from '@/features/checkout';
 import { Quantity, StoreBar, swatches } from './common';
@@ -96,24 +97,25 @@ export function Catalog({
         <p>Productos y precios de ejemplo en CLP.</p>
       </section>
       <div className="catalog-body">
-        <div className="filters">
+        <div className="filters" role="group" aria-label="Filtros del catálogo">
+          <h2 className="filters-title">Filtrar catálogo</h2>
           {['', 'Vestuario', 'Calzado'].map((k) => (
             <button key={k} aria-pressed={category === k} onClick={() => setCategory(k)}>
               {k || 'Todo'}
             </button>
           ))}
-          <select aria-label="Marca" value={brand} onChange={(e) => setBrand(e.target.value)}>
-            <option value="">Marca</option>
-            {items.map((p) => (
-              <option key={p.sku}>{p.brand}</option>
-            ))}
-          </select>
-          <select aria-label="Talla" value={size} onChange={(e) => setSize(e.target.value)}>
-            <option value="">Talla</option>
-            {[...new Set(items.flatMap((p) => p.sizes))].map((s) => (
-              <option key={s}>{s}</option>
-            ))}
-          </select>
+          <FilterSelect
+            label="Marca"
+            value={brand}
+            onChange={setBrand}
+            options={items.map((p) => p.brand)}
+          />
+          <FilterSelect
+            label="Talla"
+            value={size}
+            onChange={setSize}
+            options={items.flatMap((p) => p.sizes)}
+          />
           <span>Elige productos para tu carrito.</span>
         </div>
         <section aria-label="Productos" className="product-grid">

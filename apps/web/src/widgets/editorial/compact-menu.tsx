@@ -1,3 +1,4 @@
+import { AppearanceButton } from './masthead';
 import { usePreferences } from '@/features/preferences';
 const destinations = [
   ['Catálogo', '/catalogo'],
@@ -12,7 +13,7 @@ const destinations = [
   ['Inicio', '#inicio'],
 ] as const;
 export function CompactMenu() {
-  const { language, dark } = usePreferences();
+  const { language } = usePreferences();
   return (
     <div className="compact-menu">
       <header>
@@ -23,14 +24,7 @@ export function CompactMenu() {
           <button data-action="Idioma" type="button" aria-label="Idioma">
             {(language ?? 'es').toUpperCase()}
           </button>
-          <button
-            data-action="Apariencia"
-            type="button"
-            aria-label="Apariencia"
-            aria-pressed={dark}
-          >
-            ◐
-          </button>
+          <AppearanceButton />
           <button data-action="Cerrar menú" type="button" aria-label="Cerrar menú">
             ×
           </button>
