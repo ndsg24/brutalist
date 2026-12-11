@@ -1,0 +1,23 @@
+{
+  "title": "Botones para Conce Outlet",
+  "home": "Volver a la portada",
+  "background": "Probar sobre fondo",
+  "paper": "Blanco",
+  "ink": "Negro",
+  "red": "Rojo",
+  "tag": {
+    "name": "Etiqueta troquelada",
+    "action": "Ver catálogo",
+    "detail": "Para la acción principal. El ojal y las esquinas cortadas retoman las etiquetas del perchero."
+  },
+  "print": {
+    "name": "Doble tinta",
+    "action": "Consultar stock",
+    "detail": "Para consultas y formularios. Al presionar, la cara del botón encaja con la tinta del fondo."
+  },
+  "sign": {
+    "name": "Señal de retiro",
+    "action": "Visitar tienda",
+    "detail": "Para ubicación y recorridos. La flecha avanza en la dirección del enlace."
+  }
+}

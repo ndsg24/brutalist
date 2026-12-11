@@ -1,0 +1,25 @@
+{
+  "routes": {
+    "catalog": "/catalogo",
+    "cart": "/carrito",
+    "delivery": "/entrega",
+    "payment": "/pago"
+  },
+  "anchors": {
+    "home": "inicio",
+    "campaign": "campana",
+    "news": "novedades",
+    "brands": "marcas",
+    "collections": "lineas",
+    "purchase-guide": "como-comprar",
+    "community": "comunidad",
+    "story": "historia",
+    "store": "tienda",
+    "questions": "preguntas",
+    "suppliers": "proveedores",
+    "contact": "contacto"
+  },
+  "categoryParameter": "categoria",
+  "clothingCatalog": "/catalogo?categoria=Vestuario",
+  "footwearCatalog": "/catalogo?categoria=Calzado"
+}

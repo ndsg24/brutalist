@@ -1,0 +1,573 @@
+.inquiry-rail strong {
+  position: relative;
+  line-height: 0.85;
+  padding: 27px 26px 26px;
+}
+
+.inquiry-rail strong::before {
+  content: '';
+  position: absolute;
+  background: white;
+  top: 7px;
+  width: 86px;
+  height: 7px;
+}
+
+.inquiry-rail p {
+  margin-top: 16px;
+  font-size: 17px;
+  max-width: 100%;
+}
+
+.inquiry-bar {
+  padding-inline: 38px;
+  font-size: 12px;
+}
+
+.inquiry-bar button {
+  background: #101011;
+  color: white;
+  border: 0;
+  border-radius: 2px;
+  min-width: 77px;
+  min-height: 35px;
+  font: 600 13px var(--brand-font);
+}
+
+.inquiry-fields {
+  padding: 11px 38px 24px;
+}
+
+.inquiry-fields h2 {
+  font-size: 44px;
+  line-height: 42px;
+}
+
+.inquiry-fields .inquiry-intro {
+  margin: 7px 0 18px;
+  line-height: 18px;
+}
+
+[data-kind='quick'] .inquiry-intro {
+  margin-bottom: 28px;
+  padding-left: 21px;
+  position: relative;
+}
+
+[data-kind='quick'] .inquiry-intro::before,
+.inquiry-phone-icon {
+  content: '';
+  display: inline-block;
+  width: 15px;
+  height: 15px;
+  background: var(--co-ink);
+  mask: center/contain no-repeat url('/design/whatsapp-330f1c06b5540c8f.svg');
+}
+
+[data-kind='quick'] .inquiry-intro::before {
+  position: absolute;
+  left: 0;
+  top: 1px;
+}
+
+.inquiry-fields form {
+  gap: 5px;
+}
+
+[data-kind='quick'] .inquiry-fields form {
+  gap: 16px;
+}
+
+.inquiry-fields .inquiry-field label {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin-bottom: 5px;
+  font: 600 13px/17px var(--brand-font);
+}
+
+.inquiry-entry {
+  position: relative;
+}
+
+.inquiry-field .inquiry-entry :is(input, select) {
+  appearance: none;
+  padding: 0 42px 0 13px;
+  background: var(--co-soft);
+  color: var(--co-ink);
+  border: 0;
+  border-left: 3px solid var(--co-accent);
+  border-radius: 0;
+  width: 100%;
+  height: 46px;
+  min-height: 0;
+  font: 500 15px/19px var(--brand-font);
+}
+
+.inquiry-field input::placeholder {
+  color: var(--co-ink);
+  opacity: 1;
+}
+
+.entry-chevron {
+  position: absolute;
+  right: 22px;
+  top: 50%;
+  translate: 0 -50%;
+  pointer-events: none;
+  color: var(--accent-text);
+  font: 400 22px/1 var(--brand-font);
+}
+
+.inquiry-fields .inquiry-minimum {
+  font-size: 14px;
+  color: var(--co-muted);
+  margin: 8px 0 4px;
+}
+
+.inquiry-fields .primary,
+.inquiry-alt {
+  min-height: 48px;
+  font: 600 15px/1.2 var(--brand-font);
+  border-radius: 1px;
+}
+
+.inquiry-fields .inquiry-more {
+  display: grid;
+  justify-content: stretch;
+  gap: 28px;
+  margin-top: 13px;
+}
+
+.inquiry-fields .inquiry-alt {
+  width: 100%;
+  font-size: 15px;
+  text-decoration: none;
+}
+
+.inquiry-fields .inquiry-link,
+.inquiry-fields .inquiry-links button {
+  color: var(--accent-text);
+  font-size: 14px;
+  font-weight: 600;
+  text-align: left;
+  text-decoration: none;
+}
+
+.inquiry-foot {
+  border-top: 1px solid var(--co-line);
+  margin-top: 30px;
+  padding-top: 18px;
+}
+
+.inquiry-foot p {
+  color: var(--co-muted);
+  font-size: 13px;
+}
+
+.inquiry-foot .inquiry-links {
+  margin-top: 15px;
+}
+
+.whatsapp-preview {
+  display: grid;
+  gap: 16px;
+  font-size: 14px;
+}
+
+.whatsapp-preview > p {
+  margin: 6px 0 16px;
+  color: var(--co-muted);
+}
+
+.whatsapp-preview > div {
+  padding: 12px 0 32px;
+  border-bottom: 1px solid var(--co-line);
+}
+
+.whatsapp-preview > div p {
+  margin-top: 20px;
+  max-width: 38ch;
+}
+
+.whatsapp-preview button:first-of-type {
+  margin-top: 35px;
+}
+
+.whatsapp-preview .inquiry-link {
+  margin-top: 26px;
+}
+
+@media (max-width: 650px) {
+  .inquiry-bar {
+    min-height: 56px;
+    padding-inline: 17px;
+    font-size: 10.5px;
+  }
+
+  .inquiry-bar button {
+    min-height: 30px;
+    min-width: 65px;
+    font-size: 11px;
+  }
+
+  .inquiry-fields {
+    padding: 10px 17px max(20px, env(safe-area-inset-bottom));
+  }
+
+  .inquiry-fields h2 {
+    font-size: 30px;
+    line-height: 34px;
+  }
+
+  .inquiry-fields .inquiry-intro {
+    font-size: 12px;
+    line-height: 15px;
+  }
+
+  [data-kind='quick'] .inquiry-intro {
+    margin-bottom: 26px;
+  }
+
+  .inquiry-fields .inquiry-field label {
+    font-size: 11.5px;
+    line-height: 15px;
+    margin-bottom: 4px;
+  }
+
+  .inquiry-field .inquiry-entry :is(input, select) {
+    height: 39.2px;
+    padding-left: 11px;
+    font-size: 13px;
+    border-left-width: 2.56px;
+  }
+
+  .inquiry-field .inquiry-entry :is(input, select):focus {
+    font-size: 16px;
+  }
+
+  .entry-chevron {
+    right: 18px;
+    font-size: 19px;
+  }
+
+  .inquiry-fields .primary,
+  .inquiry-fields .inquiry-alt {
+    min-height: 41px;
+    font-size: 13px;
+  }
+
+  [data-kind='quick'] .inquiry-fields form {
+    gap: 13px;
+  }
+
+  .inquiry-fields .inquiry-minimum,
+  .inquiry-fields .inquiry-link,
+  .inquiry-fields .inquiry-links button {
+    font-size: 12px;
+  }
+}
+
+.rail-photo {
+  display: block;
+  position: relative;
+}
+
+.rail-photo img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+@media (min-width: 1600px) and (min-aspect-ratio: 21/9) and (min-resolution: 1.01dppx) {
+  [data-kind='wholesale'] .rail-photo {
+    max-height: 400px;
+  }
+
+  [data-kind='supplier'] .rail-photo {
+    max-width: 360px;
+    align-self: center;
+  }
+}
+
+.dialog:modal:has(.inquiry-sheet) {
+  --modal-gutter: clamp(16px, 4vmin, 48px);
+  --modal-height: 600px;
+  position: fixed;
+  inset: calc(var(--form-top, 0px) + var(--form-height, 100dvh) / 2) 0 auto;
+  margin: 0 auto;
+  translate: 0 -50%;
+  width: min(920px, calc(100% - 2 * var(--modal-gutter)));
+  height: min(var(--modal-height), calc(var(--form-height, 100dvh) - 2 * var(--modal-gutter)));
+  max-height: none;
+  overflow: clip;
+}
+
+.dialog:has(.inquiry-sheet)::backdrop {
+  background: #09080999;
+}
+
+.dialog:has(.inquiry-sheet) > div {
+  height: 100%;
+}
+
+.inquiry-sheet {
+  height: 100%;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: 36% minmax(0, 1fr);
+  container-type: size;
+}
+
+.inquiry-sheet .inquiry-rail {
+  min-height: 0;
+}
+
+.inquiry-sheet .rail-photo {
+  width: 100%;
+  flex: 1;
+  min-height: 0;
+  aspect-ratio: auto;
+}
+
+.inquiry-sheet .inquiry-rail strong {
+  font-size: 52px;
+}
+
+.inquiry-sheet .inquiry-content {
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr);
+  min-width: 0;
+  min-height: 0;
+}
+
+.inquiry-sheet .inquiry-bar {
+  min-height: 48px;
+  padding: env(safe-area-inset-top, 0px) max(16px, 4%) 0;
+}
+
+.inquiry-sheet .inquiry-bar button {
+  min-height: 40px;
+}
+
+.inquiry-content > .form-pages {
+  margin-inline: auto;
+  width: min(100%, 760px);
+  padding: clamp(12px, 3vh, 36px) clamp(16px, 3vw, 38px) max(10px, env(safe-area-inset-bottom));
+}
+
+.inquiry-sheet .inquiry-fields {
+  display: block;
+  /* Keep the offset edge inside each clipped form page. */
+  padding: 0 var(--button-edge-limit) var(--button-edge-limit) 0;
+}
+
+.inquiry-sheet .inquiry-fields h2 {
+  break-after: avoid;
+}
+
+.inquiry-sheet .inquiry-fields form {
+  display: block;
+}
+
+.inquiry-field-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  break-inside: avoid;
+  padding-bottom: 12px;
+}
+
+.inquiry-field,
+.selection-options button,
+.inquiry-fields :is(.primary, .inquiry-alt, .inquiry-links, .inquiry-link),
+.form-review > div,
+.answer {
+  break-inside: avoid;
+}
+
+.inquiry-sheet .inquiry-more,
+.inquiry-sheet .selection-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 16px;
+  margin-top: 12px;
+  padding: 0;
+}
+
+.inquiry-more .inquiry-alt,
+.selection-actions :is(.primary, .inquiry-alt) {
+  flex: 1 1 150px;
+}
+
+.inquiry-sheet .inquiry-foot {
+  margin-top: 14px;
+  padding-top: 10px;
+}
+
+.inquiry-sheet .whatsapp-preview {
+  display: block;
+}
+
+.whatsapp-preview > :is(button, div, p) {
+  break-inside: avoid;
+}
+
+.inquiry-sheet .whatsapp-preview button {
+  margin: 6px 0;
+}
+
+.form-review {
+  margin-block: 10px;
+}
+
+.form-review > div {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  align-items: baseline;
+  gap: 12px;
+}
+
+.form-review dd {
+  margin: 0;
+}
+
+.inquiry-sheet .selection-tools {
+  margin-block: 4px 10px;
+}
+
+@media (max-width: 760px),
+  (max-height: 490px),
+  (max-width: 960px) and (max-height: 500px) and (orientation: landscape) {
+  .inquiry-sheet {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .inquiry-sheet .inquiry-rail {
+    display: none;
+  }
+}
+
+@media (max-width: 520px) {
+  .inquiry-field-row {
+    display: contents;
+  }
+
+  .inquiry-field {
+    padding-bottom: 9px;
+  }
+
+  .inquiry-sheet .form-review > div {
+    padding-block: 5px;
+  }
+
+  .inquiry-sheet .inquiry-intro {
+    margin-bottom: 12px;
+  }
+}
+
+@container (max-height: 490px) {
+  .inquiry-content > .form-pages {
+    padding-block: 5px max(4px, env(safe-area-inset-bottom));
+  }
+
+  .inquiry-sheet .inquiry-bar {
+    min-height: 42px;
+  }
+
+  .inquiry-sheet .inquiry-fields h2 {
+    font-size: 28px;
+    line-height: 1.1;
+  }
+
+  .inquiry-sheet .inquiry-fields > p {
+    margin-block: 4px 8px;
+  }
+}
+
+@media (min-width: 761px) and (min-height: 600px) {
+  .inquiry-content .form-pages:not(:has(.form-pager)) .inquiry-fields {
+    min-height: 100%;
+    align-content: safe center;
+  }
+}
+
+@media (max-width: 760px), (max-width: 960px) and (max-height: 500px) and (orientation: landscape) {
+  .dialog:modal:has(.inquiry-sheet) {
+    --sheet-entry-distance: 100%;
+    --modal-height: 620px;
+    /* Follow the visible bottom edge when the keyboard changes the viewport. */
+    inset: calc(var(--form-top, 0px) + var(--form-height, 100dvh)) 0 auto;
+    translate: 0 -100%;
+    width: 100%;
+    max-width: 100%;
+    height: min(
+      var(--modal-height),
+      calc(var(--form-height, 100dvh) - max(24px, env(safe-area-inset-top)))
+    );
+    border-radius: 8px 8px 0 0;
+  }
+
+  .inquiry-sheet .inquiry-bar {
+    padding: 0 max(16px, 4%, env(safe-area-inset-right)) 0 max(16px, 4%, env(safe-area-inset-left));
+  }
+
+  .inquiry-sheet .inquiry-bar button {
+    min-height: 44px;
+  }
+
+  .inquiry-content > .form-pages {
+    padding-inline: max(16px, env(safe-area-inset-left)) max(16px, env(safe-area-inset-right));
+  }
+
+  .dialog:modal:has(
+      .inquiry-sheet:is([data-kind='wholesale'], [data-kind='supplier'])[data-screen='form']
+    ) {
+    --modal-height: 720px;
+  }
+}
+
+.dialog:modal:has(
+    .inquiry-sheet:is([data-screen='privacy'], [data-screen='success'], [data-screen='failure'])
+  ) {
+  --modal-height: 460px;
+}
+
+.inquiry-field [aria-invalid='true'] {
+  outline: 2px solid var(--outlet-red);
+  outline-offset: -2px;
+}
+
+.inquiry-field .field-error {
+  display: block;
+  margin-block-start: 0.25rem;
+  font-size: 0.8125rem;
+  font-weight: 600;
+}
+
+@media (max-width: 520px) {
+  .dialog:modal:has(.inquiry-field [aria-invalid='true']) {
+    --modal-height: var(--form-height, 100dvh);
+  }
+
+  .inquiry-field:has(.field-error) {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    column-gap: 0.5rem;
+    align-items: baseline;
+  }
+
+  .inquiry-field .field-error {
+    grid-column: 2;
+    grid-row: 1;
+    justify-self: end;
+    margin: 0;
+  }
+
+  .inquiry-field .inquiry-entry {
+    grid-column: 1 / -1;
+  }
+}

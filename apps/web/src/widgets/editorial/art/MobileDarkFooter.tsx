@@ -1,15 +1,18 @@
-import { Copy } from '@/features/preferences';
-const imgWhatsapp = '/design/whatsapp-0b0c34a1ba03e265.svg';
-const imgDaniIsotipo = '/design/dani-isotipo-8d1513a4489e3294.svg';
+import { useTranslation } from 'react-i18next';
 
-function VolverArribaMaximalista({ className }: { className?: string }) {
+import { Copy } from '@/shared/ui/atoms/artwork-copy';
+
+const imgWhatsapp = '/design/whatsapp-0b0c34a1ba03e265.svg';
+const imgDaniBrandMark = '/design/dani-brand-mark-8d1513a4489e3294.svg';
+
+function MaximalistBackToTop({ className }: { className?: string }) {
   return (
     <div
       className={className || 'e9a4ed6e0b'}
       data-figma="2064:57914"
-      data-name="Volver arriba / Maximalista"
+      data-name="Back to top / Maximalist"
     >
-      <div className="e8c6f7df16" data-figma="2064:57915" data-name="Botón">
+      <div className="e8c6f7df16" data-figma="2064:57915" data-name="Button">
         <p className="ee90f8eabd" data-figma="2064:57916">
           ↑
         </p>
@@ -18,12 +21,12 @@ function VolverArribaMaximalista({ className }: { className?: string }) {
   );
 }
 
-function RedWhatsappWhite({ className }: { className?: string }) {
+function WhiteWhatsAppMark({ className }: { className?: string }) {
   return (
     <div
       className={className || 'edea9107c4'}
       data-figma="2052:53607"
-      data-name="Red / whatsapp / white"
+      data-name="Social / whatsapp / white"
     >
       <div className="ecd52cc90c" data-figma="2052:53608" data-name="whatsapp">
         <img alt="" className="e0b91ac6d0" src={imgWhatsapp} />
@@ -33,22 +36,19 @@ function RedWhatsappWhite({ className }: { className?: string }) {
 }
 
 export default function MobileDarkFooter() {
+  const { t: translate } = useTranslation('common');
+
   return (
-    <div className="e37164d85a" data-figma="39:5699" data-name="Tienda, redes y privacidad">
+    <div className="e37164d85a" data-figma="39:5699" data-name="Store, social links and privacy">
       <div
         className="e1543c52dc"
         data-figma="2017:41970"
-        data-name="Maximalista   ·   Contacto   /   Móvil"
+        data-name="Maximalist   ·   Contact   /   Mobile"
       >
-        <div className="eb1637ed5c" data-figma="I2017:41970;2017:41678" data-name="Filete" />
-        <div className="eed7ca8c58" data-figma="I2017:41970;2017:41679" data-name="Marca / Inicio">
+        <div className="eb1637ed5c" data-figma="I2017:41970;2017:41678" data-name="Rule" />
+        <div className="eed7ca8c58" data-figma="I2017:41970;2017:41679" data-name="Brand / Home">
           <p className="e6c0504f25" data-figma="I2017:41970;2017:41680">
-            <Copy
-              original={'CONCE.OUTLET'}
-              es={'Desarrollado por'}
-              en={'CONCE.OUTLET'}
-              pt={'CONCE.OUTLET'}
-            />
+            <Copy message="footerBrand" />
           </p>
         </div>
         <button
@@ -56,39 +56,24 @@ export default function MobileDarkFooter() {
           data-figma="I2017:41970;2017:41681"
           aria-label="Lincoyán 877, Concepción"
           type="button"
-          data-action="Lincoyán 877, Concepción"
+          data-action="directions"
         >
           <p className="e7ebf03bbd">
-            <Copy
-              original={'Lincoyán 877, Concepción'}
-              es={'Dani Silva'}
-              en={'Dani Silva'}
-              pt={'Lincoyán 877, Concepción'}
-            />
+            <Copy message="designerName" />
           </p>
         </button>
         <button
           className="e85c8e51e1"
           data-figma="I2017:41970;2017:41683"
-          aria-label="Seg–sex 10–18 h · Sáb 10–15 h Exceto feriados / Como chegar ↗"
+          aria-label={translate('storeDirections')}
           type="button"
-          data-action="Seg–sex 10–18 h · Sáb 10–15 h Exceto feriados / Como chegar ↗"
+          data-action="directions"
         >
           <p className="e39c2b7646">
-            <Copy
-              original={'Seg–sex 10–18 h  ·  Sáb 10–15 h'}
-              es={'CONCE.OUTLET'}
-              en={'Lincoyán 877, Concepción'}
-              pt={'Seg–sex 10–18 h  ·  Sáb 10–15 h'}
-            />
+            <Copy message="footerAddress" />
           </p>
           <p className="e6370197f3">
-            <Copy
-              original={'Exceto feriados   /   Como chegar ↗'}
-              es={'Lincoyán 877, Concepción'}
-              en={'Mon–Fri 10–18  ·  Sat 10–15'}
-              pt={'Exceto feriados   /   Como chegar ↗'}
-            />
+            <Copy message="footerHours" />
           </p>
         </button>
         <button
@@ -96,15 +81,10 @@ export default function MobileDarkFooter() {
           data-figma="I2017:41970;2017:41685"
           aria-label="WhatsApp +56 9 9929 5569 ↗"
           type="button"
-          data-action="WhatsApp +56 9 9929 5569 ↗"
+          data-action="whatsapp"
         >
           <p className="e6370197f3">
-            <Copy
-              original={'WhatsApp  +56 9 9929 5569  ↗'}
-              es={'Lun a vie 10 a 18 h  ·  Sáb 10 a 15 h'}
-              en={'Except holidays   /   Directions ↗'}
-              pt={'WhatsApp  +56 9 9929 5569  ↗'}
-            />
+            <Copy message="footerDirections" />
           </p>
         </button>
         <a
@@ -116,12 +96,7 @@ export default function MobileDarkFooter() {
           data-name="Instagram"
         >
           <p className="effaa92b3f" data-figma="I2017:41970;2017:41688">
-            <Copy
-              original={'Instagram ↗'}
-              es={'Excepto feriados    /    Cómo llegar ↗'}
-              en={'WhatsApp  +56 9 9929 5569  ↗'}
-              pt={'Instagram ↗'}
-            />
+            <Copy message="footerWhatsApp" />
           </p>
         </a>
         <a
@@ -133,12 +108,7 @@ export default function MobileDarkFooter() {
           data-name="TikTok"
         >
           <p className="effaa92b3f" data-figma="I2017:41970;2017:41691">
-            <Copy
-              original={'TikTok ↗'}
-              es={'WhatsApp  +56 9 9929 5569  ↗'}
-              en={'Instagram ↗'}
-              pt={'TikTok ↗'}
-            />
+            <Copy message="footerInstagram" />
           </p>
         </a>
         <a
@@ -150,45 +120,37 @@ export default function MobileDarkFooter() {
           data-name="Facebook"
         >
           <p className="effaa92b3f" data-figma="I2017:41970;2017:41694">
-            <Copy original={'Facebook ↗'} es={'Instagram ↗'} en={'TikTok ↗'} pt={'Facebook ↗'} />
+            <Copy message="footerTikTok" />
           </p>
         </a>
-        <div className="e823cd57e9" data-figma="I2017:41970;2017:41696" data-name="Filete" />
+        <div className="e823cd57e9" data-figma="I2017:41970;2017:41696" data-name="Rule" />
         <button
           className="e740494b4d"
           data-figma="I2017:41970;2017:41697"
-          data-name="Sitio/91 Privacidad"
-          aria-label="Privacidade"
+          data-name="Site/91 Privacy"
+          aria-label={translate('privacy')}
           type="button"
-          data-action="Sitio/91 Privacidad"
+          data-action="privacy"
         >
           <p className="eb720c2de9" data-figma="I2017:41970;2017:41698">
-            <Copy original={'Privacidade'} es={'TikTok ↗'} en={'Facebook ↗'} pt={'Privacidade'} />
+            <Copy message="footerFacebook" />
           </p>
         </button>
         <p className="ebff5c2cc3" data-figma="I2017:41970;2017:41700">
-          <Copy
-            original={'© CONCE OUTLET   /   CL'}
-            es={'Facebook ↗'}
-            en={'Privacy'}
-            pt={'© CONCE OUTLET   /   CL'}
-          />
+          <Copy message="footerPrivacy" />
         </p>
         <button
+          data-press="paper"
+          data-size="compact"
           className="e972b434e5"
           data-figma="I2017:41970;2017:41701"
-          data-name="Tienda / V2 / Colección / Consulta rápida"
-          aria-label="Dúvida rápida"
+          data-name="Store / V2 / Collection / Quick inquiry"
+          aria-label={translate('quickInquiry')}
           type="button"
-          data-action="Tienda / V2 / Colección / Consulta rápida"
+          data-action="quick"
         >
           <p className="e01c9e3758" data-figma="I2017:41970;2017:41702">
-            <Copy
-              original={'Dúvida rápida'}
-              es={'Privacidad'}
-              en={'© CONCE OUTLET   /   CL'}
-              pt={'Dúvida rápida'}
-            />
+            <Copy message="footerCopyright" />
           </p>
         </button>
         <a
@@ -197,39 +159,29 @@ export default function MobileDarkFooter() {
           data-figma="I2017:41970;2047:52659"
           target="_blank"
           rel="noopener noreferrer"
-          data-name="Crédito web · Dani Silva"
+          data-name="Web credit · Dani Silva"
         >
           <div className="e3b75991c2" data-figma="I2017:41970;2047:52659;2046:52681">
             <p className="e43d42ce9c">
-              <Copy
-                original={'Desenvolvido por'}
-                es={'© CONCE OUTLET   /   CL'}
-                en={'Quick question'}
-                pt={'Desenvolvido por'}
-              />
+              <Copy message="footerInquiry" />
             </p>
           </div>
           <div
             className="eb0c7e0144"
             data-figma="I2017:41970;2047:52659;2046:52682"
-            data-name="Dani / Isotipo"
+            data-name="Dani / Brand mark"
           >
-            <img alt="" className="e0b91ac6d0" src={imgDaniIsotipo} />
+            <img alt="" className="e0b91ac6d0" src={imgDaniBrandMark} />
           </div>
           <div className="ef13fd17cc" data-figma="I2017:41970;2047:52659;2046:52684">
             <p className="e43d42ce9c">
-              <Copy
-                original={'Dani Silva'}
-                es={'Consulta rápida'}
-                en={'Developed by'}
-                pt={'Dani Silva'}
-              />
+              <Copy message="footerCredit" />
             </p>
           </div>
         </a>
-        <RedWhatsappWhite className="eb20b8496f" />
+        <WhiteWhatsAppMark className="eb20b8496f" />
       </div>
-      <VolverArribaMaximalista className="e84e54fc34" />
+      <MaximalistBackToTop className="e84e54fc34" />
     </div>
   );
 }

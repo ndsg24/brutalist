@@ -1,15 +1,26 @@
-import { Copy } from '@/features/preferences';
-const imgRetratoArielRobles = '/design/retrato-ariel-robles-7642d36c5dd6bfd2-mobile.png';
+import { useTranslation } from 'react-i18next';
 
-function MaximalistaHistoriaMovil({ className }: { className?: string }) {
+import { Copy } from '@/shared/ui/atoms/artwork-copy';
+
+const imgArielRoblesPortrait = '/design/ariel-robles-portrait-7642d36c5dd6bfd2-mobile.webp';
+
+function MaximalistStoryMobile({ className }: { className?: string }) {
+  const { t: translate } = useTranslation('common');
+
   return (
     <div
       className={className || 'e3f18a4546'}
       data-figma="2016:36312"
-      data-name="Maximalista   ·   Historia   /   Móvil"
+      data-name="Maximalist   ·   Story   /   Mobile"
     >
-      <div className="e107cbd9b8" data-figma="2016:36313" data-name="Retrato / Ariel Robles">
-        <img alt="" className="ea179b8695" src={imgRetratoArielRobles} />
+      <div className="e107cbd9b8" data-figma="2016:36313" data-name="Portrait / Ariel Robles">
+        <img
+          loading="lazy"
+          decoding="async"
+          alt=""
+          className="ea179b8695"
+          src={imgArielRoblesPortrait}
+        />
       </div>
       <div className="e297980ac2" data-figma="2016:36314">
         <div className="e410156db7">
@@ -19,75 +30,30 @@ function MaximalistaHistoriaMovil({ className }: { className?: string }) {
         </div>
       </div>
       <p className="e3ebf166cb" data-figma="2016:36316">
-        <Copy
-          original={'NUESTRA HISTORIA    /    CONCEPCIÓN'}
-          es={'NUESTRA HISTORIA    /    CONCEPCIÓN'}
-          en={'OUR STORY   /   CONCEPCIÓN'}
-          pt={'NOSSA HISTÓRIA   /   CONCEPCIÓN'}
-        />
+        <Copy message="storyEyebrow" />
       </p>
       <p className="e5e8fc2586" data-figma="2016:36317">
-        <Copy
-          original={'DE CONCE PARA CHILE'}
-          es={'DE CONCE PARA CHILE'}
-          en={'FROM CONCE TO CHILE'}
-          pt={'DE CONCE PARA O CHILE'}
-        />
+        <Copy message="storyTitle" />
       </p>
       <p className="e129c80d86" data-figma="2016:36318">
-        <Copy
-          original={'Ariel Robles  ·  Fundador'}
-          es={'Ariel Robles  ·  Fundador'}
-          en={'Ariel Robles  ·  Founder'}
-          pt={'Ariel Robles  ·  Fundador'}
-        />
+        <Copy message="founder" />
       </p>
       <p className="e2bf73f0b3" data-figma="2016:36319">
-        <Copy
-          original={
-            'Ariel empezó vendiendo calcetines desde su casa en 2020. Quería que más personas pudieran comprar marcas conocidas a buen precio.'
-          }
-          es={
-            'Ariel empezó vendiendo calcetines desde su casa en 2020. Quería que más personas pudieran comprar marcas conocidas a buen precio.'
-          }
-          en={
-            'In 2020, Ariel sold socks from home. He wanted more people to be able to buy well-known brands at a fair price.'
-          }
-          pt={
-            'Em 2020, Ariel vendia meias em casa. Ele queria tornar as marcas conhecidas acessíveis a mais pessoas.'
-          }
-        />
+        <Copy message="founderHistory" />
       </p>
       <p className="e9ba6d527c" data-figma="2016:36320">
-        <Copy
-          original={
-            'En 2023 abrió Conce Outlet en Concepción. Hoy conecta a tiendas de todo Chile con marcas que buscan liquidar su inventario.'
-          }
-          es={
-            'En 2023 abrió Conce Outlet en Concepción. Hoy conecta a tiendas de todo Chile con marcas que buscan liquidar su inventario.'
-          }
-          en={
-            'He opened Conce Outlet in Concepción in 2023. Today he connects stores across Chile with brands clearing their inventory.'
-          }
-          pt={
-            'Em 2023, ele abriu a Conce Outlet em Concepción. Hoje, conecta lojas de todo o Chile a marcas que querem liquidar seus estoques.'
-          }
-        />
+        <Copy message="storeHistory" />
       </p>
       <a
+        data-press="primary"
         className="ef58f856ef"
         data-figma="2016:36321"
-        data-name="Sitio/72 Visitar la tienda"
-        aria-label="Visitar la tienda →"
-        href="#tienda"
+        data-name="Site/72 Visit the store"
+        aria-label={translate('visitStoreLink')}
+        href="#store"
       >
         <p className="ea58ec3c60" data-figma="2016:36322">
-          <Copy
-            original={'Visitar la tienda   →'}
-            es={'Visitar la tienda   →'}
-            en={'Visit our store →'}
-            pt={'Visite a loja →'}
-          />
+          <Copy message="visitStore" />
         </p>
       </a>
     </div>
@@ -96,8 +62,8 @@ function MaximalistaHistoriaMovil({ className }: { className?: string }) {
 
 export default function MobileStory() {
   return (
-    <div className="e732c69db5" data-figma="33:852" data-name="Historia / Ariel Robles">
-      <MaximalistaHistoriaMovil className="e2f17909ad" />
+    <div className="e732c69db5" data-figma="33:852" data-name="Story / Ariel Robles">
+      <MaximalistStoryMobile className="e2f17909ad" />
     </div>
   );
 }

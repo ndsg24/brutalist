@@ -1,64 +1,85 @@
-import Image from 'next/image';
-import { usePreferences } from '@/features/preferences';
+import Link from 'next/link';
+import { useTranslation } from 'react-i18next';
+import { useRef, useState } from 'react';
+
+import publicLinks from '@/shared/locales/public-links.json';
+import { Dialog } from '@/shared/ui/dialog';
+import { NavigationMenu } from './navigation-menu';
+import { HeaderControls, type HeaderPanel } from './header-controls';
+import { LanguageSelect } from './language-select';
 import './masthead.css';
 
 const navigation = [
-  { href: '/catalogo', es: 'Catálogo', en: 'Catalog', pt: 'Catálogo' },
-  { href: '#marcas', es: 'Marcas', en: 'Brands', pt: 'Marcas' },
-  { href: '#comunidad', es: 'Comunidad', en: 'Community', pt: 'Comunidade' },
+  { href: publicLinks.routes.catalog, label: 'catalog' },
+  { href: '#brands', label: 'brands' },
+  { href: '#community', label: 'community' },
 ] as const;
 
-export function AppearanceButton({ className = '' }: { className?: string }) {
-  const { dark } = usePreferences();
-  return (
-    <button
-      className={'appearance-button ' + className}
-      type="button"
-      data-action="Apariencia"
-      aria-label="Apariencia"
-      aria-pressed={dark}
-    >
-      <span className="appearance-disc" aria-hidden="true" />
-    </button>
-  );
-}
-
 export function Masthead() {
-  const { language } = usePreferences();
-  const lang = language ?? 'es';
+  const [panel, setPanel] = useState<HeaderPanel | null>(null);
+  const anchor = useRef<HTMLDivElement>(null);
+  const tools = useRef<HTMLDivElement>(null);
+  const { t } = useTranslation('navigation');
+  const choosing = panel === 'language' || panel === 'menu-language';
+
+  function back() {
+    if (panel === 'menu-language') {
+      setPanel('menu');
+      tools.current
+        ?.querySelector<HTMLButtonElement>('.language-trigger')
+        ?.focus({ preventScroll: true });
+    } else {
+      setPanel(null);
+    }
+  }
+
   return (
-    <header className="masthead">
-      <a className="masthead-brand" href="#inicio" aria-label="Conce Outlet, inicio">
-        CONCE<span>.</span>OUTLET
-      </a>
-      <nav className="masthead-links" aria-label="Navegación principal">
-        {navigation.map((item) => (
-          <a key={item.href} href={item.href}>
-            {item[lang]}
-          </a>
-        ))}
-      </nav>
-      <div className="masthead-actions">
-        <button
-          type="button"
-          className="masthead-language"
-          data-action="Idioma"
-          aria-label="Idioma"
-        >
-          <Image width={20} height={20} src="/design/icono-globe-9e1ed5349205fa95.svg" alt="" />
-          {lang.toUpperCase()}
-        </button>
-        <AppearanceButton />
-        <button
-          className="masthead-menu"
-          type="button"
-          data-action="Abrir menú"
-          aria-label="Abrir menú"
-          aria-haspopup="dialog"
-        >
-          <Image width={29} height={29} src="/design/icono-fast-16c9c5188a633140.svg" alt="" />
-        </button>
-      </div>
-    </header>
+    <>
+      <header className="masthead">
+        <a className="masthead-brand" href="#home" aria-label={`Conce Outlet, ${t('home')}`}>
+          CONCE<span>.</span>OUTLET
+        </a>
+        <nav className="masthead-links" aria-label={t('primaryNavigation')}>
+          {navigation.map((item) => (
+            <Link key={item.href} href={item.href}>
+              {t(item.label)}
+            </Link>
+          ))}
+        </nav>
+        <HeaderControls
+          controls={anchor}
+          panel={null}
+          onLanguage={() => setPanel('language')}
+          onMenu={() => setPanel('menu')}
+        />
+      </header>
+      {panel && (
+        <Dialog label={choosing ? t('language') : t('dialog')} onClose={back} anchor={anchor}>
+          <HeaderControls
+            controls={tools}
+            panel={panel}
+            onLanguage={() => (choosing ? back() : setPanel('menu-language'))}
+            onMenu={back}
+          />
+          <div
+            className="header-panel-body"
+            data-panel={choosing ? 'language' : 'menu'}
+            data-menu-open={panel === 'language' ? undefined : ''}
+          >
+            {choosing ? (
+              <LanguageSelect onSelect={back} />
+            ) : (
+              <NavigationMenu
+                onClick={(event) => {
+                  if ((event.target as Element).closest('a,button')) {
+                    setPanel(null);
+                  }
+                }}
+              />
+            )}
+          </div>
+        </Dialog>
+      )}
+    </>
   );
 }

@@ -1,0 +1,79 @@
+.collection-selection .rail-photo {
+  background-image: url('/design/inquiry-wholesale.png');
+}
+
+.collection-selection .inquiry-intro {
+  padding-left: 22px;
+  background: url('/design/campaign-selection-whatsapp.svg') left top / 16px 16px no-repeat;
+}
+
+.selection-tools,
+.selection-options button {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 600;
+}
+
+.selection-tools {
+  margin-block: 8px 24px;
+  color: var(--accent-text);
+}
+
+.selection-tools button {
+  min-height: 44px;
+}
+
+.collection-selection input[type='search'] {
+  padding: 10px;
+  margin-bottom: 10px;
+  border: 1px solid var(--co-line);
+  background: var(--co-base);
+  color: var(--co-ink);
+}
+
+.selection-actions {
+  display: grid;
+  gap: 8px;
+}
+
+.selection-options button {
+  width: 100%;
+  margin-bottom: 8px;
+  min-height: 52px;
+  padding: 8px 15px;
+  color: var(--co-ink);
+  background: var(--co-soft);
+}
+
+.selection-options button[aria-pressed='true'] {
+  box-shadow: inset 4px 0 var(--co-accent);
+}
+
+.selection-actions {
+  margin-top: auto;
+  padding-top: 24px;
+}
+
+.selection-actions a {
+  display: grid;
+  place-content: center;
+  min-height: 48px;
+}
+
+.selection-actions .inquiry-link {
+  justify-self: start;
+  min-height: 44px;
+}
+
+@media (min-width: 1600px) and (min-aspect-ratio: 21/9) {
+  .collection-selection .rail-photo {
+    background-image: url('/design/panoramic/inquiry-wholesale.webp');
+  }
+
+  @media (min-resolution: 1.01dppx) {
+    .collection-selection .rail-photo {
+      max-height: 400px;
+    }
+  }
+}

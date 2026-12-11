@@ -1,15 +1,18 @@
-import { Copy } from '@/features/preferences';
+import { useTranslation } from 'react-i18next';
+
+import { Copy } from '@/shared/ui/atoms/artwork-copy';
+
 const imgGroup = '/design/group-84a5c7e6c009e3e3.svg';
 const imgWhatsapp = '/design/whatsapp-0d91c4573d5a209a.svg';
 
-function VolverArribaMaximalista({ className }: { className?: string }) {
+function MaximalistBackToTop({ className }: { className?: string }) {
   return (
     <div
       className={className || 'e9a4ed6e0b'}
       data-figma="2064:57914"
-      data-name="Volver arriba / Maximalista"
+      data-name="Back to top / Maximalist"
     >
-      <div className="e8c6f7df16" data-figma="2064:57915" data-name="Botón">
+      <div className="e8c6f7df16" data-figma="2064:57915" data-name="Button">
         <p className="ee90f8eabd" data-figma="2064:57916">
           ↑
         </p>
@@ -18,7 +21,7 @@ function VolverArribaMaximalista({ className }: { className?: string }) {
   );
 }
 
-function DaniFirmaWebCarbonPrincipal({ className }: { className?: string }) {
+function PrimaryDaniSignature({ className }: { className?: string }) {
   return (
     <a
       className={className || 'eb62b913cc'}
@@ -26,19 +29,14 @@ function DaniFirmaWebCarbonPrincipal({ className }: { className?: string }) {
       data-figma="2046:52670"
       target="_blank"
       rel="noopener noreferrer"
-      data-name="Dani / Firma web / Carbón / Principal"
+      data-name="Dani / Web signature / Charcoal / Primary"
     >
       <div className="ef9c4d8192" data-figma="2046:52671">
         <p className="e43d42ce9c">
-          <Copy
-            original={'Desarrollado por'}
-            es={'Desarrollado por'}
-            en={'CONCE.OUTLET'}
-            pt={'CONCE.OUTLET'}
-          />
+          <Copy message="footerBrand" />
         </p>
       </div>
-      <div className="e2cf762618" data-figma="2046:52672" data-name="Dani / Logotipo">
+      <div className="e2cf762618" data-figma="2046:52672" data-name="Dani / Wordmark">
         <div className="eb3f126780" data-figma="2046:52673" data-name="Group">
           <img alt="" className="e0b91ac6d0" src={imgGroup} />
         </div>
@@ -47,22 +45,19 @@ function DaniFirmaWebCarbonPrincipal({ className }: { className?: string }) {
   );
 }
 
-function MaximalistaContactoEscritorio({ className }: { className?: string }) {
+function MaximalistContactDesktop({ className }: { className?: string }) {
+  const { t: translate } = useTranslation('common');
+
   return (
     <div
       className={className || 'e41a800be7'}
       data-figma="2017:41649"
-      data-name="Maximalista   ·   Contacto   /   Escritorio"
+      data-name="Maximalist   ·   Contact   /   Desktop"
     >
-      <div className="ec01c78ce3" data-figma="2017:41650" data-name="Filete" />
-      <div className="ec1c48be30" data-figma="2017:41651" data-name="Marca / Inicio">
+      <div className="ec01c78ce3" data-figma="2017:41650" data-name="Rule" />
+      <div className="ec1c48be30" data-figma="2017:41651" data-name="Brand / Home">
         <p className="eee597e783" data-figma="2017:41652">
-          <Copy
-            original={'CONCE.OUTLET'}
-            es={'CONCE.OUTLET'}
-            en={'Lincoyán 877, Concepción'}
-            pt={'Seg–sex 10–18 h  ·  Sáb 10–15 h'}
-          />
+          <Copy message="footerAddress" />
         </p>
       </div>
       <button
@@ -70,39 +65,24 @@ function MaximalistaContactoEscritorio({ className }: { className?: string }) {
         data-figma="2017:41653"
         aria-label="Lincoyán 877, Concepción"
         type="button"
-        data-action="Lincoyán 877, Concepción"
+        data-action="directions"
       >
         <p className="eb5c94db91">
-          <Copy
-            original={'Lincoyán 877, Concepción'}
-            es={'Lincoyán 877, Concepción'}
-            en={'Mon–Fri 10–18  ·  Sat 10–15'}
-            pt={'Exceto feriados   /   Como chegar ↗'}
-          />
+          <Copy message="footerHours" />
         </p>
       </button>
       <button
         className="ef53967189"
         data-figma="2017:41655"
-        aria-label="Lun a vie 10 a 18 h · Sáb 10 a 15 h Excepto feriados / Cómo llegar ↗"
+        aria-label={translate('storeDirections')}
         type="button"
-        data-action="Lun a vie 10 a 18 h · Sáb 10 a 15 h Excepto feriados / Cómo llegar ↗"
+        data-action="directions"
       >
         <p className="eb1fd38640">
-          <Copy
-            original={'Lun a vie 10 a 18 h  ·  Sáb 10 a 15 h'}
-            es={'Lun a vie 10 a 18 h  ·  Sáb 10 a 15 h'}
-            en={'Except holidays   /   Directions ↗'}
-            pt={'WhatsApp  +56 9 9929 5569  ↗'}
-          />
+          <Copy message="footerDirections" />
         </p>
         <p className="e47bb5c7e9">
-          <Copy
-            original={'Excepto feriados    /    Cómo llegar ↗'}
-            es={'Excepto feriados    /    Cómo llegar ↗'}
-            en={'WhatsApp  +56 9 9929 5569  ↗'}
-            pt={'Instagram ↗'}
-          />
+          <Copy message="footerWhatsApp" />
         </p>
       </button>
       <button
@@ -110,15 +90,10 @@ function MaximalistaContactoEscritorio({ className }: { className?: string }) {
         data-figma="2017:41657"
         aria-label="WhatsApp +56 9 9929 5569 ↗"
         type="button"
-        data-action="WhatsApp +56 9 9929 5569 ↗"
+        data-action="whatsapp"
       >
         <p className="e63354504e">
-          <Copy
-            original={'WhatsApp  +56 9 9929 5569  ↗'}
-            es={'WhatsApp  +56 9 9929 5569  ↗'}
-            en={'Instagram ↗'}
-            pt={'TikTok ↗'}
-          />
+          <Copy message="footerInstagram" />
         </p>
       </button>
       <a
@@ -130,7 +105,7 @@ function MaximalistaContactoEscritorio({ className }: { className?: string }) {
         data-name="Instagram"
       >
         <p className="e80cd84d5c" data-figma="2017:41660">
-          <Copy original={'Instagram ↗'} es={'Instagram ↗'} en={'TikTok ↗'} pt={'Facebook ↗'} />
+          <Copy message="footerTikTok" />
         </p>
       </a>
       <a
@@ -142,7 +117,7 @@ function MaximalistaContactoEscritorio({ className }: { className?: string }) {
         data-name="TikTok"
       >
         <p className="e80cd84d5c" data-figma="2017:41663">
-          <Copy original={'TikTok ↗'} es={'TikTok ↗'} en={'Facebook ↗'} pt={'Privacidade'} />
+          <Copy message="footerFacebook" />
         </p>
       </a>
       <a
@@ -154,65 +129,47 @@ function MaximalistaContactoEscritorio({ className }: { className?: string }) {
         data-name="Facebook"
       >
         <p className="e80cd84d5c" data-figma="2017:41666">
-          <Copy
-            original={'Facebook ↗'}
-            es={'Facebook ↗'}
-            en={'Privacy'}
-            pt={'© CONCE OUTLET   /   CL'}
-          />
+          <Copy message="footerPrivacy" />
         </p>
       </a>
-      <div className="e8bcaf3543" data-figma="2017:41668" data-name="Filete" />
+      <div className="e8bcaf3543" data-figma="2017:41668" data-name="Rule" />
       <button
         className="e50658d6d6"
         data-figma="2017:41669"
-        data-name="Sitio/91 Privacidad"
-        aria-label="Privacidad"
+        data-name="Site/91 Privacy"
+        aria-label={translate('privacy')}
         type="button"
-        data-action="Sitio/91 Privacidad"
+        data-action="privacy"
       >
         <p className="ecdb61ba41" data-figma="2017:41670">
-          <Copy
-            original={'Privacidad'}
-            es={'Privacidad'}
-            en={'© CONCE OUTLET   /   CL'}
-            pt={'Dúvida rápida'}
-          />
+          <Copy message="footerCopyright" />
         </p>
       </button>
       <p className="e527c32d1f" data-figma="2017:41672">
-        <Copy
-          original={'© CONCE OUTLET   /   CL'}
-          es={'© CONCE OUTLET   /   CL'}
-          en={'Quick question'}
-          pt={'Desenvolvido por'}
-        />
+        <Copy message="footerInquiry" />
       </p>
       <button
+        data-press="paper"
+        data-size="compact"
         className="e3b9422304"
         data-figma="2017:41674"
-        data-name="Tienda / V2 / Colección / Consulta rápida"
-        aria-label="Consulta rápida"
+        data-name="Store / V2 / Collection / Quick inquiry"
+        aria-label={translate('quickInquiry')}
         type="button"
-        data-action="Tienda / V2 / Colección / Consulta rápida"
+        data-action="quick"
       >
         <p className="e0cef965e7" data-figma="2017:41675">
-          <Copy
-            original={'Consulta rápida'}
-            es={'Consulta rápida'}
-            en={'Developed by'}
-            pt={'Dani Silva'}
-          />
+          <Copy message="footerCredit" />
         </p>
       </button>
-      <DaniFirmaWebCarbonPrincipal className="ebab6f1ef3" />
+      <PrimaryDaniSignature className="ebab6f1ef3" />
       <button
         className="e74f61d018"
         data-figma="2054:56582"
-        data-name="Glifo / whatsapp"
-        aria-label="Glifo / whatsapp"
+        data-name="Glyph / whatsapp"
+        aria-label={translate('whatsAppIcon')}
         type="button"
-        data-action="Glifo / whatsapp"
+        data-action="whatsapp"
       >
         <div className="e06658ad98" data-figma="I2054:56582;2052:53608" data-name="whatsapp">
           <img alt="" className="e0b91ac6d0" src={imgWhatsapp} />
@@ -224,9 +181,9 @@ function MaximalistaContactoEscritorio({ className }: { className?: string }) {
 
 export default function DesktopFooter() {
   return (
-    <div className="e37164d85a" data-figma="13:289" data-name="Tienda, redes y privacidad">
-      <MaximalistaContactoEscritorio className="e9d86d3876" />
-      <VolverArribaMaximalista className="e36366bbc3" />
+    <div className="e37164d85a" data-figma="13:289" data-name="Store, social links and privacy">
+      <MaximalistContactDesktop className="e9d86d3876" />
+      <MaximalistBackToTop className="e36366bbc3" />
     </div>
   );
 }

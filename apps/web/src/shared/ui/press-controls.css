@@ -1,0 +1,265 @@
+/* Keep enough room for the offset underprint, including in clipped form pages. */
+:root {
+  --button-edge-limit: 6px;
+}
+
+[data-press],
+.primary,
+.secondary,
+.inquiry-alt {
+  --paper: #fff;
+  --ink: #171719;
+  --edge: var(--action-edge, var(--outlet-red));
+  --depth: 4px;
+  --control-font: 1rem;
+}
+
+[data-press='paper'] {
+  --surface: var(--paper);
+  --letter: var(--ink);
+  --keyline: var(--ink);
+}
+
+[data-press='primary'],
+.primary {
+  --surface: var(--outlet-red);
+  --letter: white;
+  --keyline: var(--outlet-red);
+  --edge: var(--action-edge, #171719);
+}
+
+[data-press='secondary'],
+.secondary,
+.inquiry-alt {
+  --surface: #171719;
+  --letter: white;
+  --keyline: var(--secondary-keyline, #737373);
+  --edge: var(--secondary-edge, var(--outlet-red));
+}
+
+[data-press='paper'][data-size='large'] {
+  --edge: var(--action-edge, #171719);
+  --control-font: 1.0625rem;
+}
+
+[data-size='compact'] {
+  --control-font: 0.875rem;
+  --depth: 2px;
+}
+
+:is(.editorial, .store, .dialog)
+  :is(
+    [data-press='paper'],
+    [data-press='secondary'],
+    [data-press='primary'],
+    .primary,
+    .secondary,
+    .inquiry-alt
+  ) {
+  background: var(--surface);
+  color: var(--letter);
+  border: 2px solid var(--keyline);
+  border-radius: 0;
+  --edge-offset: min(var(--pressed-edge, var(--depth)), var(--button-edge-limit));
+  /* Move the face by exactly the ink revealed, so the underprint stays put. */
+  --face-shift: calc(var(--depth) - var(--edge-offset));
+  translate: var(--face-shift) var(--face-shift);
+  overflow: visible;
+  box-shadow: var(--edge-offset) var(--edge-offset) 0 var(--edge);
+  font: 730 var(--control-font)/1.15 var(--brand-font);
+  letter-spacing: -0.025em;
+  text-decoration: none;
+  text-align: center;
+}
+
+/* Keep the original hit area under the pointer as the printed face travels. */
+@media (prefers-reduced-motion: no-preference) {
+  :is(.editorial, .store, .dialog)
+    :is(a, button):is(
+      [data-press='paper'],
+      [data-press='secondary'],
+      [data-press='primary'],
+      .primary,
+      .secondary,
+      .inquiry-alt
+    ):not(:disabled):is(:focus-visible, [data-press-state])::after {
+    content: '';
+    position: absolute;
+    inset: -2px;
+    translate: calc(0px - var(--face-shift)) calc(0px - var(--face-shift));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :is(.editorial, .store, .dialog)
+    :is(
+      [data-press='paper'],
+      [data-press='secondary'],
+      [data-press='primary'],
+      .primary,
+      .secondary,
+      .inquiry-alt
+    ) {
+    translate: none;
+  }
+}
+
+.dialog .inquiry-fields .primary,
+.dialog .selection-actions .primary {
+  --surface: white;
+  --letter: #171719;
+  --keyline: #171719;
+  --edge: var(--outlet-red);
+}
+
+:is(#purchase-guide, #store, #questions, #suppliers, #contact, #story, #community, #brands)
+  [data-press]:not([data-press='text'])
+  > p {
+  color: inherit;
+  font: inherit;
+  text-align: center;
+  letter-spacing: inherit;
+  text-decoration: none;
+}
+
+:is(.editorial, .store, .dialog)
+  :is([data-press], .primary, .secondary, .inquiry-alt):focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: -5px;
+}
+
+:is(.editorial, .store, .dialog)
+  :is([data-press='secondary'], .secondary, .inquiry-alt):is(
+    :focus-visible,
+    [data-press-state='hover'],
+    [data-press-state='down']
+  ) {
+  border-color: var(--action-focus-line, var(--outlet-red));
+}
+
+#questions,
+#store,
+#brands,
+#contact {
+  --secondary-keyline: white;
+}
+
+:is(#questions, #store, #brands, #contact) [data-press='primary'] {
+  --edge: white;
+}
+
+/* A single solid keyline stays legible where the black button meets the red stock. */
+.editorial .campaign-actions [data-press='secondary'] {
+  border-width: 2px;
+  --keyline: #171719;
+  padding-inline-start: 12px;
+}
+
+:is(.editorial, .store, .dialog) :is([data-press], .primary, .secondary, .inquiry-alt):disabled {
+  background: #e5e5e5;
+  color: #525252;
+  border-color: #a3a3a3;
+  box-shadow: none;
+  translate: none;
+}
+
+@media (max-width: 699px) {
+  [data-press],
+  .primary,
+  .secondary,
+  .inquiry-alt {
+    --control-font: 0.875rem;
+  }
+
+  [data-size='compact'] {
+    --control-font: 0.8125rem;
+  }
+}
+
+[data-press='utility'] {
+  --depth: 0px;
+}
+
+[data-press='utility']:is([data-press-state='hover'], [data-press-state='down'], :focus-visible) {
+  box-shadow:
+    inset 0 -2px var(--edge),
+    var(--pressed-edge, 0px) var(--pressed-edge, 0px) var(--edge);
+}
+
+[data-press='text']:is([data-press-state='hover'], :focus-visible) {
+  text-decoration: underline;
+  text-decoration-color: var(--outlet-red);
+  text-underline-offset: 0.2em;
+}
+
+.store-actions {
+  display: contents;
+}
+
+/* Keep the original section grid; action faces use readable control sizes even on a 32:9 display. */
+@media (min-width: 700px) {
+  :is(#purchase-guide, #store, #questions, #suppliers, #contact, #story, #community, #brands)
+    [data-press]:not([data-press='text']) {
+    max-height: 48px;
+  }
+
+  :is(#store, #contact) [data-press][data-size='compact'] {
+    max-height: 40px;
+    max-width: 172px;
+  }
+
+  #suppliers [data-press][data-size='large'] {
+    max-height: 56px;
+    max-width: 248px;
+  }
+
+  #store .desktop-art .store-actions {
+    position: absolute;
+    left: calc(72 * var(--u));
+    top: calc(337.5 * var(--u));
+    display: flex;
+    gap: 12px;
+    width: min(calc(534 * var(--u)), 368px);
+    align-items: center;
+  }
+
+  #store .desktop-art .store-actions > [data-press] {
+    position: relative;
+    inset: auto;
+    flex: 1;
+    min-width: 0;
+    width: auto;
+    height: 48px;
+    padding: 0 8px;
+    gap: 6px;
+  }
+
+  #store .store-actions [data-name='whatsapp'] {
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+
+  #store .store-actions [data-name^='Glyph / whatsapp'],
+  #store .store-actions [data-press] > div:first-child {
+    width: 18px;
+    height: 18px;
+  }
+}
+
+@media (max-width: 699px) {
+  #store .store-actions > [data-press],
+  #questions [data-press='primary'] {
+    min-height: 44px;
+  }
+}
+
+:is([data-press='stamp'], [data-press='print']) {
+  --depth: 0px;
+  box-shadow: var(--pressed-edge, 0px) var(--pressed-edge, 0px) 0 var(--edge);
+}
+
+:is([data-press='stamp'], [data-press='print'])[data-press-state='down'] {
+  outline: 2px solid currentColor;
+  outline-offset: -3px;
+}

@@ -1,63 +1,40 @@
-import { useId } from 'react';
-import type { Field } from './forms';
+import { useFormContext } from 'react-hook-form';
+import { useTranslation } from 'react-i18next';
 
-const autocomplete = {
+import { FormField } from '@/shared/ui/molecules/form-field';
+import { type Field, type InquiryValues } from './forms';
+
+const autocomplete: Partial<Record<Field['key'], string>> = {
   name: 'name',
   phone: 'tel',
   city: 'address-level2',
   company: 'organization',
-} as const;
-export function InquiryField({
-  field,
-  value,
-  onChange,
-}: {
-  field: Field;
-  value: string;
-  onChange: (v: string) => void;
-}) {
-  const id = useId();
-  const { key, label, placeholder, options, required } = field;
+};
+
+export function InquiryField({ field }: { field: Field }) {
+  const { t } = useTranslation('common');
+  const {
+    register,
+    formState: { errors },
+  } = useFormContext<InquiryValues>();
+  const error = errors[field.key]?.message;
+
   return (
-    <div className="inquiry-field">
-      <label htmlFor={id}>
-        {label}
-        {required ? ' *' : ''}
-        {key === 'phone' && <span className="inquiry-phone-icon" aria-hidden="true" />}
-      </label>
-      <div className="inquiry-entry">
-        {options ? (
-          <select
-            id={id}
-            name={key}
-            value={value}
-            required={required}
-            onChange={(e) => onChange(e.target.value)}
-          >
-            <option value="">{placeholder}</option>
-            {options.map((o) => (
-              <option key={o}>{o}</option>
-            ))}
-          </select>
-        ) : (
-          <input
-            id={id}
-            name={key}
-            type={key === 'phone' ? 'tel' : 'text'}
-            autoComplete={
-              key in autocomplete ? autocomplete[key as keyof typeof autocomplete] : undefined
-            }
-            pattern={key === 'phone' ? '\\+?[0-9][0-9\\s]{7,17}' : undefined}
-            value={value}
-            onChange={(e) => onChange(e.target.value)}
-            required={required}
-            placeholder={placeholder}
-          />
-        )}
-        <span aria-hidden="true" className="entry-chevron">
-          ›
-        </span>
-      </div>
-    </div>
+    <FormField
+      label={t(field.label)}
+      placeholder={t(field.placeholder)}
+      required={field.required}
+      options={field.options?.map((value) => ({ value, label: t(value) }))}
+      input={{
+        type: field.key === 'phone' ? 'tel' : 'text',
+        autoComplete: autocomplete[field.key],
+      }}
+      control={register(field.key)}
+      error={
+        error === 'requiredField' || error === 'invalidPhone' || error === 'invalidOption'
+          ? t(error)
+          : undefined
+      }
+    />
   );
 }

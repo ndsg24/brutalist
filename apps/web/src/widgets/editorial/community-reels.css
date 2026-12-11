@@ -1,0 +1,66 @@
+.dialog:has(.community-player) {
+  width: min(96vw, 452px, max(326px, 54dvh));
+  max-height: none;
+  overflow: hidden;
+  background: white;
+}
+
+.community-player {
+  display: flex;
+  flex-direction: column;
+  height: min(94dvh, 860px);
+}
+
+.community-player header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 4px 12px;
+  background: #171719;
+  color: white;
+  border-bottom: 4px solid var(--outlet-red);
+}
+
+.community-player h2 {
+  font: 680 20px/1 var(--brand-font);
+  font-stretch: var(--display-width);
+  text-transform: uppercase;
+}
+
+.community-player header button {
+  min-height: 44px;
+  padding-inline: 8px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.community-player header button:focus-visible {
+  outline-color: white;
+}
+
+.community-player-body {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+}
+
+.community-player iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.community-player-status {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: 16px;
+  padding: 18px;
+  color: #171719;
+  background: white;
+  text-align: center;
+}

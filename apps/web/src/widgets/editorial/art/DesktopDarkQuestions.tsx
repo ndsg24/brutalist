@@ -1,12 +1,15 @@
-import { Copy } from '@/features/preferences';
+import { useTranslation } from 'react-i18next';
+
+import { Copy } from '@/shared/ui/atoms/artwork-copy';
+
 const imgWhatsapp = '/design/whatsapp-0b0c34a1ba03e265.svg';
 
-function RedWhatsappWhite({ className }: { className?: string }) {
+function WhiteWhatsAppMark({ className }: { className?: string }) {
   return (
     <div
       className={className || 'edea9107c4'}
       data-figma="2052:53607"
-      data-name="Red / whatsapp / white"
+      data-name="Social / whatsapp / white"
     >
       <div className="ecd52cc90c" data-figma="2052:53608" data-name="whatsapp">
         <img alt="" className="e0b91ac6d0" src={imgWhatsapp} />
@@ -16,119 +19,87 @@ function RedWhatsappWhite({ className }: { className?: string }) {
 }
 
 export default function DesktopDarkQuestions() {
+  const { t: translate } = useTranslation('common');
+
   return (
-    <div className="e17db8132b" data-figma="39:5567" data-name="Preguntas frecuentes">
+    <div className="e17db8132b" data-figma="39:5567" data-name="Frequently asked questions">
       <div
         className="e3fcbf8ce4"
         data-figma="2020:43277"
-        data-name="Maximalista   ·   Ayuda   /   Escritorio"
+        data-name="Maximalist   ·   Help   /   Desktop"
       >
         <p className="ead25636b6" data-figma="I2020:43277;2020:42978">
-          <Copy
-            original={'Before you buy'}
-            es={'Antes de comprar'}
-            en={'Before you buy'}
-            pt={'Antes de comprar'}
-          />
+          <Copy message="beforeBuying" />
         </p>
         <button
+          data-press="primary"
           className="eda73518b7"
           data-figma="I2020:43277;2020:42980"
-          data-name="Tienda / V2 / Colección / Ayuda"
-          aria-label="Help ↗"
+          data-name="Store / V2 / Collection / Help"
+          aria-label={translate('helpLink')}
           type="button"
-          data-action="Tienda / V2 / Colección / Ayuda"
+          data-action="help"
         >
           <p className="e004bdaa4d" data-figma="I2020:43277;2020:42981">
-            <Copy original={'Help  ↗'} es={'Ayuda  ↗'} en={'Help  ↗'} pt={'Ajuda  ↗'} />
+            <Copy message="help" />
           </p>
         </button>
         <button
           className="ebd094fa10"
           data-figma="I2020:43277;2020:42989"
-          data-name="Consulta / 0"
-          aria-label="Is there a minimum? ↗ Wholesale orders start at 6 units per style."
+          data-name="Question / 0"
+          aria-label={translate('minimumSummary')}
           type="button"
-          data-action="Consulta / 0"
+          data-action="help"
         >
-          <div className="e041673b36" data-figma="I2020:43277;2020:42990" data-name="Filete" />
+          <div className="e041673b36" data-figma="I2020:43277;2020:42990" data-name="Rule" />
           <p className="e2afb0c5bd" data-figma="I2020:43277;2020:42991">
-            <Copy
-              original={'Is there a minimum?'}
-              es={'¿Cuál es el mínimo?'}
-              en={'Is there a minimum?'}
-              pt={'Qual é o mínimo?'}
-            />
+            <Copy message="minimumQuestion" />
           </p>
           <p className="e120843903" data-figma="I2020:43277;2020:42992">
             ↗
           </p>
           <p className="ecaa135cd7" data-figma="I2020:43277;2020:42993">
-            <Copy
-              original={'Wholesale orders start at 6 units per style.'}
-              es={'Compra mayorista desde 6 unidades por modelo.'}
-              en={'Wholesale orders start at 6 units per style.'}
-              pt={'No atacado, a partir de 6 unidades por modelo.'}
-            />
+            <Copy message="minimumAnswer" />
           </p>
         </button>
         <button
           className="eaddbe48b4"
           data-figma="I2020:43277;2020:42995"
-          data-name="Consulta / 1"
-          aria-label="Which sizes are in stock? ↗ Ask about available sizes on WhatsApp."
+          data-name="Question / 1"
+          aria-label={translate('sizesSummary')}
           type="button"
-          data-action="Consulta / 1"
+          data-action="help"
         >
-          <div className="e041673b36" data-figma="I2020:43277;2020:42996" data-name="Filete" />
+          <div className="e041673b36" data-figma="I2020:43277;2020:42996" data-name="Rule" />
           <p className="e2afb0c5bd" data-figma="I2020:43277;2020:42997">
-            <Copy
-              original={'Which sizes are in stock?'}
-              es={'¿Qué tallas hay?'}
-              en={'Which sizes are in stock?'}
-              pt={'Quais tamanhos estão disponíveis?'}
-            />
+            <Copy message="sizesQuestion" />
           </p>
           <p className="e120843903" data-figma="I2020:43277;2020:42998">
             ↗
           </p>
           <p className="eef4fb8a23" data-figma="I2020:43277;2020:42999">
-            <Copy
-              original={'Ask about available sizes on WhatsApp.'}
-              es={'Consulta las tallas disponibles por WhatsApp.'}
-              en={'Ask about available sizes on WhatsApp.'}
-              pt={'Confira os tamanhos disponíveis pelo WhatsApp.'}
-            />
+            <Copy message="sizesAnswer" />
           </p>
-          <RedWhatsappWhite className="ebddf2ef07" />
+          <WhiteWhatsAppMark className="ebddf2ef07" />
         </button>
         <button
           className="e71d2fecc9"
           data-figma="I2020:43277;2020:43001"
-          data-name="Consulta / 2"
-          aria-label="How do I receive it? ↗ Pick up in Concepción or request delivery."
+          data-name="Question / 2"
+          aria-label={translate('deliverySummary')}
           type="button"
-          data-action="Consulta / 2"
+          data-action="help"
         >
-          <div className="e041673b36" data-figma="I2020:43277;2020:43002" data-name="Filete" />
+          <div className="e041673b36" data-figma="I2020:43277;2020:43002" data-name="Rule" />
           <p className="e2afb0c5bd" data-figma="I2020:43277;2020:43003">
-            <Copy
-              original={'How do I receive it?'}
-              es={'¿Cómo lo recibo?'}
-              en={'How do I receive it?'}
-              pt={'Como recebo o pedido?'}
-            />
+            <Copy message="deliveryQuestion" />
           </p>
           <p className="e120843903" data-figma="I2020:43277;2020:43004">
             ↗
           </p>
           <p className="ecaa135cd7" data-figma="I2020:43277;2020:43005">
-            <Copy
-              original={'Pick up in Concepción or request delivery.'}
-              es={'Retira en Concepción o pide despacho a tu comuna.'}
-              en={'Pick up in Concepción or request delivery.'}
-              pt={'Retire em Concepción ou peça o envio para sua cidade.'}
-            />
+            <Copy message="deliveryAnswer" />
           </p>
         </button>
       </div>

@@ -2,35 +2,47 @@
 .editorial {
   --masthead-height: clamp(64px, 5.83333vw, 84px);
 }
-.editorial-frame,
-.menu-board {
+
+.editorial-frame {
   width: min(100%, var(--site-max-width));
   margin-inline: auto;
   container-type: inline-size;
 }
+
 .editorial-section {
+  position: relative;
   min-width: 0;
 }
-#novedades,
-#tienda,
-#preguntas,
-#contacto {
+
+#news,
+#store,
+#questions,
+#contact {
   background: #101011;
 }
-#inicio {
+
+#home {
   background: #0e0e0e;
 }
-#campana {
-  background: linear-gradient(to right, #c00000 50%, #cf061e 50%);
+
+#campaign {
+  background: #f8f7f3;
 }
-#marcas {
+
+#brands {
   background: #101011;
 }
-#como-comprar,
-#comunidad,
-#proveedores {
-  background: #c80012;
+
+#purchase-guide,
+#community,
+#suppliers {
+  --action-edge: #171719;
+  --secondary-keyline: #171719;
+  --secondary-edge: white;
+  --action-focus-line: white;
+  background: var(--outlet-red);
 }
+
 @media (max-width: 1099px) {
   .editorial {
     --masthead-height: 62px;
@@ -43,31 +55,37 @@
   .editorial {
     --spread: 100%;
   }
-  :is(#marcas, #lineas, #comunidad, #historia, #tienda, #preguntas, #proveedores, #contacto)
+
+  :is(#brands, #collections, #community, #story, #store, #questions, #suppliers, #contact)
     .desktop-art {
     display: block;
   }
-  :is(#marcas, #lineas, #comunidad, #historia, #tienda, #preguntas, #proveedores, #contacto)
+
+  :is(#brands, #collections, #community, #story, #store, #questions, #suppliers, #contact)
     .mobile-art {
     display: none;
   }
 }
+
 @media (min-width: 560px) and (max-width: 699px) {
-  :is(#marcas, #lineas, #comunidad, #historia, #tienda, #preguntas, #proveedores, #contacto)
+  :is(#brands, #collections, #community, #story, #store, #questions, #suppliers, #contact)
     .editorial-frame {
     max-width: 520px;
   }
 }
+
 @media (min-width: 560px) and (max-width: 1099px) {
-  #como-comprar .desktop-art {
+  #purchase-guide .desktop-art {
     display: none;
   }
-  #como-comprar .mobile-art {
+
+  #purchase-guide .mobile-art {
     display: block;
     --u: 1px;
     height: auto;
   }
-  #como-comprar .mobile-art [data-name*='Cómo comprar'][data-name*='Móvil'] {
+
+  #purchase-guide .mobile-art [data-name*='Purchase guide'][data-name*='Mobile'] {
     position: relative;
     inset: auto;
     width: 100%;
@@ -77,18 +95,21 @@
     grid-template-columns: repeat(6, minmax(0, 1fr));
     gap: 18px 12px;
   }
-  #como-comprar .mobile-art [data-name*='Móvil'] > * {
+
+  #purchase-guide .mobile-art [data-name*='Mobile'] > * {
     position: static;
     width: auto;
     height: auto;
     white-space: normal;
   }
-  #como-comprar .mobile-art [data-name*='Móvil'] > p {
+
+  #purchase-guide .mobile-art [data-name*='Mobile'] > p {
     grid-column: 1/-1;
     font-size: clamp(32px, 5vw, 52px);
     line-height: 1;
   }
-  #como-comprar .mobile-art [data-name^='Paso'] {
+
+  #purchase-guide .mobile-art [data-name^='Step'] {
     grid-column: span 2;
     display: flex;
     align-items: baseline;
@@ -97,81 +118,36 @@
     border-top: 2px solid white;
     padding-block: 14px;
   }
-  #como-comprar [data-name^='Paso'] [data-name='Filete'] {
+
+  #purchase-guide [data-name^='Step'] [data-name='Rule'] {
     display: none;
   }
-  #como-comprar .mobile-art [data-name^='Paso'] p {
+
+  #purchase-guide .mobile-art [data-name^='Step'] p {
     position: static;
     white-space: normal;
     font-size: 14px;
     line-height: 1.35;
   }
-  #como-comprar .mobile-art [data-name^='Paso'] p:last-child {
+
+  #purchase-guide .mobile-art [data-name^='Step'] p:last-child {
     display: none;
   }
-  #como-comprar .mobile-art a {
+
+  #purchase-guide .mobile-art a {
     grid-column: span 3;
     min-height: 44px;
     display: grid;
     place-content: center;
   }
-  #como-comprar .mobile-art a p {
+
+  #purchase-guide .mobile-art a p {
     position: static;
   }
 }
-.compact-menu {
-  display: none;
-}
-@media (min-width: 500px) and (max-width: 1099px), (max-height: 500px) {
-  .menu-board .art {
-    display: none;
-  }
-  .compact-menu {
-    display: block;
-    max-width: 980px;
-    margin-inline: auto;
-    color: #fff;
-  }
-  .compact-menu header {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    background: #0e0e0e;
-    padding: 10px clamp(16px, 4vw, 48px);
-  }
-  .compact-wordmark {
-    font:
-      32px 'Bebas Neue',
-      sans-serif;
-  }
-  .compact-wordmark span {
-    color: #ff3535;
-  }
-  .compact-menu header button {
-    width: 44px;
-    height: 44px;
-    font-weight: 700;
-  }
-  .compact-menu header button:last-child {
-    background: #c80012;
-    font-size: 30px;
-  }
-  .compact-menu-links {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 0 26px;
-    padding: 16px clamp(16px, 4vw, 48px);
-  }
-  .compact-menu-links :is(a, button) {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    border-bottom: 1px solid #ffffff75;
-    text-align: left;
-    min-height: 48px;
-    padding: 10px 0;
-    font:
-      clamp(22px, 3.6vw, 38px)/1.1 'Bebas Neue',
-      sans-serif;
-  }
+
+.editorial-section > .public-anchor {
+  position: absolute;
+  inset: 0 auto auto 0;
+  pointer-events: none;
 }

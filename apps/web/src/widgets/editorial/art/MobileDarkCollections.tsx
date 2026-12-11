@@ -1,101 +1,102 @@
-import { Copy } from '@/features/preferences';
-const imgFotografiaStreetwear = '/design/fotografia-streetwear-c286179fe32cc456-mobile.png';
-const imgFotografiaPolerones = '/design/fotografia-polerones-8d2bba7a97444821-mobile.png';
-const imgFotografiaCalzado = '/design/fotografia-calzado-b18ec02af87da745-mobile.png';
+import { useTranslation } from 'react-i18next';
+import Link from 'next/link';
+
+import publicLinks from '@/shared/locales/public-links.json';
+import { Copy } from '@/shared/ui/atoms/artwork-copy';
+
+const imgStreetwearPhoto = '/design/streetwear-photo-c286179fe32cc456-mobile.webp';
+const imgHoodiePhoto = '/design/hoodie-photo-8d2bba7a97444821-mobile.webp';
+const imgFootwearPhoto = '/design/footwear-photo-b18ec02af87da745-mobile.webp';
 const imgWhatsapp = '/design/whatsapp-5d8a9b6925a0ea8f.svg';
 
 export default function MobileDarkCollections() {
+  const { t: translate } = useTranslation('common');
+
   return (
-    <div className="e17db8132b" data-figma="39:5644" data-name="Selección editorial">
+    <div className="e17db8132b" data-figma="39:5644" data-name="Editorial selection">
       <p className="e61c392fba" data-figma="39:5645">
-        <Copy
-          original={'ESCOLHA A LINHA'}
-          es={'ELIGE TU LÍNEA'}
-          en={'PICK A LINE'}
-          pt={'ESCOLHA A LINHA'}
-        />
+        <Copy message="chooseCollection" />
       </p>
       <p className="efb673602d" data-figma="39:5646">
-        <Copy
-          original={'FOTOS ILUSTRATIVAS  /  ESTOQUE VARIÁVEL'}
-          es={'FOTOS DE REFERENCIA  /  STOCK VARIABLE'}
-          en={'SAMPLE IMAGES  /  STOCK VARIES'}
-          pt={'FOTOS ILUSTRATIVAS  /  ESTOQUE VARIÁVEL'}
-        />
+        <Copy message="samplePhotos" />
       </p>
-      <a
+      <Link
         className="ee62ae6102"
         data-figma="39:5647"
-        data-name="Fotografía / Streetwear"
-        aria-label="Fotografía / Streetwear"
-        href="/catalogo?categoria=Vestuario"
+        data-name="Photo / Streetwear"
+        aria-label={translate('streetwearPhoto')}
+        href={publicLinks.clothingCatalog}
       >
-        <img alt="" className="ea179b8695" src={imgFotografiaStreetwear} />
-      </a>
-      <a
+        <img
+          loading="lazy"
+          decoding="async"
+          alt=""
+          className="ea179b8695"
+          src={imgStreetwearPhoto}
+        />
+      </Link>
+      <Link
         className="e3860fd3c5"
         data-figma="39:5648"
-        data-name="Fotografía / Polerones"
-        aria-label="Fotografía / Polerones"
-        href="/catalogo?categoria=Vestuario"
+        data-name="Photo / Hoodies"
+        aria-label={translate('hoodiePhoto')}
+        href={publicLinks.clothingCatalog}
       >
-        <img alt="" className="ea179b8695" src={imgFotografiaPolerones} />
-      </a>
-      <a
+        <img loading="lazy" decoding="async" alt="" className="ea179b8695" src={imgHoodiePhoto} />
+      </Link>
+      <Link
         className="ec0504ab2a"
         data-figma="39:5649"
-        data-name="Fotografía / Calzado"
-        aria-label="Fotografía / Calzado"
-        href="/catalogo?categoria=Calzado"
+        data-name="Photo / Footwear"
+        aria-label={translate('footwearPhoto')}
+        href={publicLinks.footwearCatalog}
       >
-        <img alt="" className="ea179b8695" src={imgFotografiaCalzado} />
-      </a>
-      <a
+        <img loading="lazy" decoding="async" alt="" className="ea179b8695" src={imgFootwearPhoto} />
+      </Link>
+      <Link
         className="e8d90e4982"
         data-figma="39:5650"
         aria-label="JEANS"
-        href="/catalogo?categoria=Vestuario"
+        href={publicLinks.clothingCatalog}
       >
-        <p className="e3c8c25a20">JEANS</p>
-      </a>
+        <p data-print-caption="" className="e3c8c25a20">
+          JEANS
+        </p>
+      </Link>
       <button
         className="e0898566c7"
         data-figma="39:5651"
-        aria-label="MOLETONS"
+        aria-label={translate('hoodiesHeading')}
         type="button"
-        data-action="MOLETONS"
+        data-action="quick"
       >
-        <p className="e446dfbac7">
-          <Copy original={'MOLETONS'} es={'POLERONES'} en={'HOODIES'} pt={'MOLETONS'} />
+        <p data-print-caption="" className="e446dfbac7">
+          <Copy message="hoodies" />
         </p>
       </button>
-      <a
+      <Link
         className="e0101a9b87"
         data-figma="39:5652"
-        aria-label="CALÇADOS"
-        href="/catalogo?categoria=Calzado"
+        aria-label={translate('footwearHeading')}
+        href={publicLinks.footwearCatalog}
       >
-        <p className="e446dfbac7">
-          <Copy original={'CALÇADOS'} es={'CALZADO'} en={'SHOES'} pt={'CALÇADOS'} />
+        <p data-print-caption="" className="e446dfbac7">
+          <Copy message="shoes" />
         </p>
-      </a>
+      </Link>
       <button
+        data-press="text"
         className="e1f379ef57"
         data-figma="39:5653"
-        aria-label="PEÇA FOTOS E TAMANHOS NO WHATSAPP ↗"
+        aria-label={translate('requestPhotos')}
         type="button"
-        data-action="PEÇA FOTOS E TAMANHOS NO WHATSAPP ↗"
+        data-action="whatsapp"
       >
         <p className="e627fa5da0">
-          <Copy
-            original={'PEÇA FOTOS E TAMANHOS NO WHATSAPP ↗'}
-            es={'PIDE FOTOS Y TALLAS POR WHATSAPP   ↗'}
-            en={'PIDE FOTOS Y TALLAS POR WHATSAPP   ↗'}
-            pt={'PEÇA FOTOS E TAMANHOS NO WHATSAPP ↗'}
-          />
+          <Copy message="compactPhotoRequest" />
         </p>
       </button>
-      <div className="e64d9b566c" data-figma="2056:58580" data-name="Glifo / whatsapp · 39:5653">
+      <div className="e64d9b566c" data-figma="2056:58580" data-name="Glyph / whatsapp · 39:5653">
         <div className="e763a8ef1b" data-figma="I2056:58580;2052:53611" data-name="whatsapp">
           <img alt="" className="e0b91ac6d0" src={imgWhatsapp} />
         </div>

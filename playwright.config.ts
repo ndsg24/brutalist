@@ -1,5 +1,7 @@
 import { defineConfig } from '@playwright/test';
+
 const baseURL = process.env.PREVIEW_URL || 'http://127.0.0.1:3100';
+
 export default defineConfig({
   testDir: './tests',
   fullyParallel: true,

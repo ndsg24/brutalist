@@ -1,4 +1,6 @@
 'use client';
+
+import { useTranslation } from 'react-i18next';
 import Image from 'next/image';
 import { useEffect, useId, useRef, useState, type KeyboardEvent } from 'react';
 
@@ -11,6 +13,8 @@ interface Props {
 
 /** Select-only combobox. Focus stays on the trigger while the list is open. */
 export function FilterSelect({ label, options, value, onChange }: Props) {
+  const { t: translate } = useTranslation('common');
+
   const id = useId();
   const root = useRef<HTMLDivElement>(null);
   const trigger = useRef<HTMLButtonElement>(null);
@@ -19,41 +23,63 @@ export function FilterSelect({ label, options, value, onChange }: Props) {
   const selected = Math.max(0, choices.indexOf(value));
   const open = active !== null;
   const search = useRef({ text: '', at: 0 });
-  const title = (v: string) => v || 'Todas';
+  const title = (v: string) => v || translate('allOptions');
+
   const choose = (index: number) => {
     onChange(choices[index]);
     setActive(null);
     trigger.current?.focus();
   };
+
   useEffect(() => {
-    if (!open) return;
+    if (!open) {
+      return;
+    }
+
     const outside = (e: PointerEvent) => {
-      if (!root.current?.contains(e.target as Node)) setActive(null);
+      if (!root.current?.contains(e.target as Node)) {
+        setActive(null);
+      }
     };
+
     document.addEventListener('pointerdown', outside);
+
     return () => document.removeEventListener('pointerdown', outside);
   }, [open]);
   useEffect(() => {
-    if (active !== null)
+    if (active !== null) {
       document.getElementById(id + '-' + active)?.scrollIntoView({ block: 'nearest' });
+    }
   }, [active, id]);
+
   const keydown = (event: KeyboardEvent<HTMLButtonElement>) => {
     const key = event.key;
+
     if (key === 'Tab') {
       setActive(null);
+
       return;
     }
+
     if (key === 'Escape' && open) {
       event.preventDefault();
       setActive(null);
+
       return;
     }
+
     if (['Enter', ' '].includes(key)) {
       event.preventDefault();
-      if (active === null) setActive(selected);
-      else choose(active);
+
+      if (active === null) {
+        setActive(selected);
+      } else {
+        choose(active);
+      }
+
       return;
     }
+
     if (['ArrowUp', 'ArrowDown', 'End', 'Home'].includes(key)) {
       event.preventDefault();
       setActive(
@@ -72,22 +98,31 @@ export function FilterSelect({ label, options, value, onChange }: Props) {
         (now - search.current.at < 650 ? search.current.text : '') + key.toLocaleLowerCase();
       search.current = { text: prefix, at: now };
       const next = choices.findIndex((v) => title(v).toLocaleLowerCase().startsWith(prefix));
+
       if (next >= 0) {
         event.preventDefault();
-        if (open) setActive(next);
-        else onChange(choices[next]);
+
+        if (open) {
+          setActive(next);
+        } else {
+          onChange(choices[next]);
+        }
       }
     }
   };
+
   return (
     <div
       ref={root}
       className="filter-select"
       onBlur={(e) => {
-        if (!e.currentTarget.contains(e.relatedTarget)) setActive(null);
+        if (!e.currentTarget.contains(e.relatedTarget)) {
+          setActive(null);
+        }
       }}
     >
       <button
+        data-press="utility"
         ref={trigger}
         type="button"
         className="filter-trigger"
@@ -103,7 +138,7 @@ export function FilterSelect({ label, options, value, onChange }: Props) {
         {label}
         <span className="filter-value">
           {value}
-          <Image width={16} height={16} src="/design/desplegar-2426aac5aab20c9e.svg" alt="" />
+          <Image width={16} height={16} src="/design/expand-2426aac5aab20c9e.svg" alt="" />
         </span>
       </button>
       <ul className="filter-options" id={id} role="listbox" aria-label={label} hidden={!open}>

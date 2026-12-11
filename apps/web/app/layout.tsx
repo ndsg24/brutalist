@@ -1,19 +1,60 @@
-import type { Metadata } from 'next';
-import '@fontsource/bebas-neue/latin-400.css';
-import '@fontsource/ibm-plex-mono/latin-500.css';
-import '@fontsource-variable/inter/wght.css';
+import type { ReactNode } from 'react';
+
 import { Preferences } from '@/features/preferences';
+import {
+  dictionaryPath,
+  documentLanguages,
+  languageCookie,
+  languages,
+  preferenceKey,
+  type Language,
+} from '@/shared/i18n/resources';
+import { requestLanguage } from '@/shared/i18n/request-language';
+import '@fontsource-variable/roboto-flex/wght.css';
 import './globals.css';
-export const metadata: Metadata = {
-  title: 'Conce Outlet · Ropa y calzado en Concepción',
-  description:
-    'Descubre marcas en rotación, compra por volumen y visita Conce Outlet en Lincoyán 877.',
-};
-export default function Layout({ children }: { children: React.ReactNode }) {
+import '@/shared/ui/press-controls.css';
+import { RouteFeedback } from './route-feedback';
+
+// Older visits stored the language only in local storage. Sync it before hydration
+// so the server and browser agree without downloading the default dictionary first.
+function prepareLanguage(language: Language) {
+  return `(() => { try {
+    const stored = localStorage.getItem(${JSON.stringify(preferenceKey)});
+    const saved = stored?.split(':')[1];
+    const explicit = new URL(location.href).searchParams.get('lang');
+    if (explicit === ${JSON.stringify(language)}) {
+      localStorage.setItem(${JSON.stringify(preferenceKey)}, (stored?.split(':')[0] || 'light') + ':' + explicit);
+    } else if (${JSON.stringify(languages)}.includes(saved) && saved !== ${JSON.stringify(language)}) {
+      const cookie = ${JSON.stringify(languageCookie + '=')} + saved;
+      document.cookie = cookie + '; Path=/; Max-Age=31536000; SameSite=Lax';
+      if (document.cookie.split('; ').includes(cookie)) { location.reload(); return; }
+    }
+  } catch {}
+    const preload = document.createElement('link');
+    preload.rel = 'preload';
+    preload.as = 'fetch';
+    preload.crossOrigin = 'anonymous';
+    preload.href = ${JSON.stringify(dictionaryPath(language))};
+    document.head.append(preload);
+  })()`;
+}
+
+export default async function Layout({ children }: { children: ReactNode }) {
+  const language = await requestLanguage();
+
   return (
-    <html lang="es-CL">
+    <html lang={documentLanguages[language]} data-scroll-behavior="smooth">
+      <head>
+        <noscript>
+          <style>{'.route-loader[open] { display: none !important; }'}</style>
+        </noscript>
+        <script dangerouslySetInnerHTML={{ __html: prepareLanguage(language) }} />
+      </head>
       <body>
-        <Preferences>{children}</Preferences>
+        <Preferences initialLanguage={language}>
+          <RouteFeedback />
+          {children}
+        </Preferences>
       </body>
     </html>
   );

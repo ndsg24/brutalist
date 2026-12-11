@@ -1,0 +1,40 @@
+.form-pages {
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto;
+  min-inline-size: 0;
+  min-block-size: 0;
+}
+
+.form-window {
+  min-height: 0;
+  overflow: clip;
+}
+
+.form-page-flow {
+  height: 100%;
+  column-count: 1;
+  column-fill: auto;
+  column-gap: 0;
+  overflow-wrap: anywhere;
+}
+
+.form-pager {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  border-top: 1px solid var(--co-line);
+  font: 500 13px/1.2 var(--brand-font);
+}
+
+.form-pager button {
+  min-height: 44px;
+  padding: 0 10px;
+  font: 650 14px/1.2 var(--brand-font);
+  color: var(--co-ink);
+}
+
+.form-pager button:last-child:enabled {
+  background: var(--co-accent);
+  color: var(--co-base);
+}

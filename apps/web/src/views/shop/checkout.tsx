@@ -1,82 +1,51 @@
 'use client';
+
+import { useTranslation } from 'react-i18next';
 import { useState } from 'react';
+import { useRouter } from 'next/navigation';
 import Link from 'next/link';
-import { Cart, priceOrder, type CartLine } from '@conce/commerce';
-import { clp } from '@/entities/catalog';
-import { useSelection, useDelivery } from '@/features/checkout';
-import { Quantity, StoreBar, swatches } from './common';
+import { Cart, priceOrder } from '@conce/commerce';
+
+import { OrderLine } from './ui/organisms/order-line';
+import { Button } from '@/shared/ui/atoms/button';
+import { useCurrency } from '@/shared/i18n/use-currency';
+import { useSelection, useCheckoutOptions } from '@/features/checkout';
+import publicLinks from '@/shared/locales/public-links.json';
+import { StoreBar } from './ui/organisms/store-bar';
+
 type Step = 1 | 2 | 3;
-const paths = ['/carrito', '/entrega', '/pago'];
-function Line({ line: l, editable }: { line: CartLine; editable: boolean }) {
-  const { mutate } = useSelection();
-  const p = l.product;
-  const [error, setError] = useState('');
-  const update = (size: string, n: number) => {
-    try {
-      mutate((c) => c.remove(l.sku, l.size).add(p, size, n));
-      setError('');
-    } catch (e) {
-      setError(e instanceof Error ? e.message : 'Cantidad inválida');
-    }
-  };
-  return (
-    <article className="order-line">
-      <img src={p.image} alt={p.name} />
-      <div className="line-details">
-        <small>{p.brand}</small>
-        <h3>{p.name}</h3>
-        <p>
-          <i style={{ background: swatches[p.color] }} /> {p.color} · {clp(p.price)} c/u
-        </p>
-        {editable ? (
-          <div className="size-list">
-            Talla {' '}
-            {p.sizes.map((s) => (
-              <button aria-pressed={s === l.size} key={s} onClick={() => update(s, l.quantity)}>
-                {s}
-              </button>
-            ))}
-          </div>
-        ) : (
-          <p>
-            Talla {l.size} × {l.quantity}
-          </p>
-        )}
-      </div>
-      <div className="line-price">
-        <strong>{clp(p.price * l.quantity)}</strong>
-        {editable && (
-          <>
-            <Quantity
-              label={p.name}
-              value={l.quantity}
-              max={p.stock}
-              onChange={(n) => update(l.size, n)}
-            />
-            <button className="text-action" onClick={() => mutate((c) => c.remove(l.sku, l.size))}>
-              Quitar
-            </button>
-          </>
-        )}
-      </div>
-      {error && <small role="alert">{error}</small>}
-    </article>
-  );
-}
+const paths = [publicLinks.routes.cart, publicLinks.routes.delivery, publicLinks.routes.payment];
+
 export function Checkout({ step }: { step: Step }) {
-  const { cart, mutate } = useSelection(),
-    [delivery, setDelivery] = useDelivery(),
-    [payment, setPayment] = useState('Tarjeta de crédito'),
-    [done, setDone] = useState(false),
-    [profile, setProfile] = useState(0);
-  const money = priceOrder(cart, delivery);
-  const name = delivery === 'pickup' ? 'Retiro en tienda' : 'Despacho a domicilio';
+  const { t: translate } = useTranslation('common');
+
+  const { cart, mutate } = useSelection();
+  const router = useRouter();
+  const { delivery, deliveryInput, paymentInput, submit } = useCheckoutOptions();
+  const [done, setDone] = useState(false);
+  const [profile, setProfile] = useState(0);
+  const clp = useCurrency();
+  const advance = submit(() => {
+    if (step < 3) {
+      router.push(paths[step]);
+
+      return;
+    }
+
+    setDone(true);
+    mutate(() => Cart.empty());
+  });
+
+  const totals = priceOrder(cart, delivery);
+  const deliveryLabel =
+    delivery === 'pickup' ? translate('storePickup') : translate('homeDelivery');
+
   return (
     <main className="store checkout">
       <StoreBar step={step} />
       <div className="checkout-body">
-        <nav aria-label="Pasos de compra" className="steps">
-          {['Carrito', 'Entrega', 'Pago'].map((label, i) => (
+        <nav aria-label={translate('checkoutSteps')} className="steps">
+          {[translate('cart'), translate('delivery'), translate('payment')].map((label, i) => (
             <Link
               key={label}
               href={i + 1 <= step ? paths[i] : paths[step - 1]}
@@ -89,64 +58,73 @@ export function Checkout({ step }: { step: Step }) {
         {done ? (
           <section className="empty">
             <small>03 / 03</small>
-            <h1>Simulación completada</h1>
-            <p>No se realizó ningún cobro ni se envió un pedido a la tienda.</p>
-            <Link className="primary" href="/catalogo">
-              Volver al catálogo
+            <h1>{translate('simulationCompleted')}</h1>
+            <p>{translate('demoCheckoutNotice')}</p>
+            <Link className="primary" href={publicLinks.routes.catalog}>
+              {translate('backToCatalog')}
             </Link>
           </section>
         ) : !cart.units ? (
           <>
-            <h1>Tu carrito</h1>
+            <h1>{translate('yourCart')}</h1>
             <section className="empty">
               <div className="empty-index">00</div>
-              <h2>Tu carrito está vacío</h2>
-              <p>Explora el catálogo y agrega tus productos.</p>
-              <Link className="primary" href="/catalogo">
-                Ver catálogo
+              <h2>{translate('emptyCart')}</h2>
+              <p>{translate('exploreCatalog')}</p>
+              <Link className="primary" href={publicLinks.routes.catalog}>
+                {translate('viewCatalog')}
               </Link>
             </section>
           </>
         ) : (
           <>
             <div className="checkout-title">
-              <h1>{['Tu carrito', 'Elige la entrega', 'Revisa y paga'][step - 1]}</h1>
+              <h1>
+                {
+                  [translate('yourCart'), translate('chooseDelivery'), translate('reviewAndPay')][
+                    step - 1
+                  ]
+                }
+              </h1>
               {step === 1 && (
-                <button className="text-action" onClick={() => mutate(() => Cart.empty())}>
-                  Vaciar carrito
-                </button>
+                <Button
+                  variant="text"
+                  className="text-action"
+                  onClick={() => mutate(() => Cart.empty())}
+                >
+                  {translate('emptyCartAction')}
+                </Button>
               )}
             </div>
-            <div className="checkout-grid">
+            <form className="checkout-grid" onSubmit={advance}>
               <div>
                 {step === 2 ? (
                   <>
-                    <h2>Contacto</h2>
+                    <h2>{translate('contact')}</h2>
                     <p className="sample-profile">
-                      <b>Datos de ejemplo</b>
+                      <b>{translate('sampleDetails')}</b>
                       <br />
                       {profile ? 'Camila Díaz' : 'Alex Soto'}
                       <br />
                       {profile ? 'camila@example.com' : 'alex@example.com'}
                       <br />
-                      <button className="text-action" onClick={() => setProfile((p) => 1 - p)}>
-                        Cambiar perfil de ejemplo
-                      </button>
+                      <Button
+                        variant="text"
+                        className="text-action"
+                        onClick={() => setProfile((p) => 1 - p)}
+                      >
+                        {translate('switchSampleProfile')}
+                      </Button>
                     </p>
-                    <h2>Forma de entrega</h2>
+                    <h2>{translate('deliveryMethod')}</h2>
                     {(['pickup', 'delivery'] as const).map((m, i) => (
                       <label className="option" key={m}>
-                        <input
-                          type="radio"
-                          name="delivery"
-                          checked={delivery === m}
-                          onChange={() => setDelivery(m)}
-                        />
+                        <input type="radio" {...deliveryInput} value={m} />
                         <span>
-                          <b>{i ? 'Despacho a domicilio' : 'Retiro en tienda'}</b>
+                          <b>{i ? translate('homeDelivery') : translate('storePickup')}</b>
                           <small>{i ? 'Concepción' : 'Lincoyán 877, Concepción'}</small>
                         </span>
-                        <strong>{i ? clp(3990) : 'Gratis'}</strong>
+                        <strong>{i ? clp(3990) : translate('free')}</strong>
                       </label>
                     ))}
                   </>
@@ -154,72 +132,72 @@ export function Checkout({ step }: { step: Step }) {
                   <>
                     {step === 3 && (
                       <>
-                        <h2>Medio de pago</h2>
-                        {['Tarjeta de crédito', 'Tarjeta de débito'].map((m) => (
+                        <h2>{translate('paymentMethod')}</h2>
+                        {(['creditCard', 'debitCard'] as const).map((m) => (
                           <label className="option" key={m}>
-                            <input
-                              type="radio"
-                              name="payment"
-                              checked={m === payment}
-                              onChange={() => setPayment(m)}
-                            />
-                            {m}
+                            <input type="radio" {...paymentInput} value={m} />
+                            {translate(m)}
                           </label>
                         ))}
-                        <h2>Tu pedido</h2>
+                        <h2>{translate('yourOrder')}</h2>
                       </>
                     )}
-                    {cart.lines.map((l) => (
-                      <Line key={l.sku + '-' + l.size} line={l} editable={step === 1} />
+                    {cart.lines.map((line) => (
+                      <OrderLine
+                        key={line.sku + '-' + line.size}
+                        line={line}
+                        editable={step === 1}
+                      />
                     ))}
                     {step === 1 && (
-                      <Link className="secondary" href="/catalogo">
-                        Seguir comprando
+                      <Link className="secondary" href={publicLinks.routes.catalog}>
+                        {translate('continueShopping')}
                       </Link>
                     )}
                   </>
                 )}
               </div>
               <aside className="summary">
-                <h2>Resumen</h2>
+                <h2>{translate('summary')}</h2>
                 <dl>
                   <div>
-                    <dt>Unidades</dt>
+                    <dt>{translate('units')}</dt>
                     <dd>{cart.units}</dd>
                   </div>
                   <div>
-                    <dt>Productos</dt>
-                    <dd>{clp(money.subtotal)}</dd>
+                    <dt>{translate('products')}</dt>
+                    <dd>{clp(totals.subtotal)}</dd>
                   </div>
                   <div>
-                    <dt>{name}</dt>
-                    <dd>{money.shipping ? clp(money.shipping) : 'Gratis'}</dd>
+                    <dt>{deliveryLabel}</dt>
+                    <dd>{totals.shipping ? clp(totals.shipping) : translate('free')}</dd>
                   </div>
                   <div className="total">
                     <dt>Total</dt>
                     <dd>
-                      <small>CLP</small> {clp(money.total)}
+                      <small>CLP</small> {clp(totals.total)}
                     </dd>
                   </div>
                 </dl>
                 {step < 3 ? (
-                  <Link href={paths[step]} className="primary">
-                    {step === 1 ? 'Continuar con la entrega' : 'Continuar al pago'}
-                  </Link>
-                ) : (
-                  <button
+                  <Link
+                    href={paths[step]}
                     className="primary"
-                    onClick={() => {
-                      setDone(true);
-                      mutate(() => Cart.empty());
+                    onNavigate={(event) => {
+                      event.preventDefault();
+                      void advance();
                     }}
                   >
-                    Confirmar simulación
-                  </button>
+                    {step === 1 ? translate('continueToDelivery') : translate('continueToPayment')}
+                  </Link>
+                ) : (
+                  <Button variant="primary" type="submit">
+                    {translate('confirmSimulation')}
+                  </Button>
                 )}
-                <p>Simulación de compra · Sin cobros</p>
+                <p>{translate('demoPurchase')}</p>
               </aside>
-            </div>
+            </form>
           </>
         )}
       </div>

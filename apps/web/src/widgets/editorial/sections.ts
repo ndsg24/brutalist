@@ -1,7 +1,9 @@
-import DesktopCatalogRibbon from './art/DesktopCatalogRibbon';
-import MobileCatalogRibbon from './art/MobileCatalogRibbon';
-import DesktopDarkCatalogRibbon from './art/DesktopDarkCatalogRibbon';
-import MobileDarkCatalogRibbon from './art/MobileDarkCatalogRibbon';
+import {
+  DesktopCatalogRibbon,
+  DesktopDarkCatalogRibbon,
+  MobileCatalogRibbon,
+  MobileDarkCatalogRibbon,
+} from './ui/molecules/catalog-ribbon';
 import DesktopBrandRack from './art/DesktopBrandRack';
 import MobileBrandRack from './art/MobileBrandRack';
 import DesktopDarkBrandRack from './art/DesktopDarkBrandRack';
@@ -38,90 +40,106 @@ import DesktopFooter from './art/DesktopFooter';
 import MobileFooter from './art/MobileFooter';
 import DesktopDarkFooter from './art/DesktopDarkFooter';
 import MobileDarkFooter from './art/MobileDarkFooter';
+
 export const sections = [
   {
-    id: 'novedades',
-    label: 'Franja de campaña',
+    id: 'news',
+    label: 'campaignRibbon',
     desktopHeight: 112,
     mobileHeight: 66,
-    variants: [
-      DesktopCatalogRibbon,
-      MobileCatalogRibbon,
-      DesktopDarkCatalogRibbon,
-      MobileDarkCatalogRibbon,
-    ],
+    artwork: {
+      light: { Desktop: DesktopCatalogRibbon, Mobile: MobileCatalogRibbon },
+      dark: { Desktop: DesktopDarkCatalogRibbon, Mobile: MobileDarkCatalogRibbon },
+    },
   },
   {
-    id: 'marcas',
-    label: 'Marcas / 16 en rotación',
+    id: 'brands',
+    label: 'rotatingBrands',
     desktopHeight: 694,
     mobileHeight: 888,
-    variants: [DesktopBrandRack, MobileBrandRack, DesktopDarkBrandRack, MobileDarkBrandRack],
+    artwork: {
+      light: { Desktop: DesktopBrandRack, Mobile: MobileBrandRack },
+      dark: { Desktop: DesktopDarkBrandRack, Mobile: MobileDarkBrandRack },
+    },
   },
   {
-    id: 'lineas',
-    label: 'Selección editorial',
+    id: 'collections',
+    label: 'editorialSelection',
     desktopHeight: 839,
     mobileHeight: 924,
-    variants: [
-      DesktopCollections,
-      MobileCollections,
-      DesktopDarkCollections,
-      MobileDarkCollections,
-    ],
+    artwork: {
+      light: { Desktop: DesktopCollections, Mobile: MobileCollections },
+      dark: { Desktop: DesktopDarkCollections, Mobile: MobileDarkCollections },
+    },
   },
   {
-    id: 'como-comprar',
-    label: 'Cómo comprar',
+    id: 'purchase-guide',
+    label: 'purchaseGuide',
     desktopHeight: 424,
     mobileHeight: 572,
-    variants: [
-      DesktopPurchaseGuide,
-      MobilePurchaseGuide,
-      DesktopDarkPurchaseGuide,
-      MobileDarkPurchaseGuide,
-    ],
+    artwork: {
+      light: { Desktop: DesktopPurchaseGuide, Mobile: MobilePurchaseGuide },
+      dark: { Desktop: DesktopDarkPurchaseGuide, Mobile: MobileDarkPurchaseGuide },
+    },
   },
   {
-    id: 'comunidad',
-    label: 'Comunidad / 300.000 personas',
+    id: 'community',
+    label: 'communitySection',
     desktopHeight: 590,
     mobileHeight: 708,
-    variants: [DesktopCommunity, MobileCommunity, DesktopDarkCommunity, MobileDarkCommunity],
+    artwork: {
+      light: { Desktop: DesktopCommunity, Mobile: MobileCommunity },
+      dark: { Desktop: DesktopDarkCommunity, Mobile: MobileDarkCommunity },
+    },
   },
   {
-    id: 'historia',
-    label: 'Historia / Ariel Robles',
+    id: 'story',
+    label: 'founderStory',
     desktopHeight: 620,
     mobileHeight: 769,
-    variants: [DesktopStory, MobileStory, DesktopDarkStory, MobileDarkStory],
+    artwork: {
+      light: { Desktop: DesktopStory, Mobile: MobileStory },
+      dark: { Desktop: DesktopDarkStory, Mobile: MobileDarkStory },
+    },
   },
   {
-    id: 'tienda',
-    label: 'Visita / Lincoyán 877',
+    id: 'store',
+    label: 'visitStoreSection',
     desktopHeight: 495,
     mobileHeight: 476,
-    variants: [DesktopStore, MobileStore, DesktopDarkStore, MobileDarkStore],
+    artwork: {
+      light: { Desktop: DesktopStore, Mobile: MobileStore },
+      dark: { Desktop: DesktopDarkStore, Mobile: MobileDarkStore },
+    },
   },
   {
-    id: 'preguntas',
-    label: 'Preguntas frecuentes',
+    id: 'questions',
+    label: 'frequentQuestions',
     desktopHeight: 287,
     mobileHeight: 399,
-    variants: [DesktopQuestions, MobileQuestions, DesktopDarkQuestions, MobileDarkQuestions],
+    artwork: {
+      light: { Desktop: DesktopQuestions, Mobile: MobileQuestions },
+      dark: { Desktop: DesktopDarkQuestions, Mobile: MobileDarkQuestions },
+    },
   },
   {
-    id: 'proveedores',
-    label: 'Liquidación de inventario',
+    id: 'suppliers',
+    label: 'inventoryClearance',
     desktopHeight: 237,
     mobileHeight: 239,
-    variants: [DesktopSuppliers, MobileSuppliers, DesktopDarkSuppliers, MobileDarkSuppliers],
+    artwork: {
+      light: { Desktop: DesktopSuppliers, Mobile: MobileSuppliers },
+      dark: { Desktop: DesktopDarkSuppliers, Mobile: MobileDarkSuppliers },
+    },
   },
   {
-    id: 'contacto',
-    label: 'Tienda, redes y privacidad',
+    id: 'contact',
+    label: 'footerSection',
     desktopHeight: 294,
     mobileHeight: 429,
-    variants: [DesktopFooter, MobileFooter, DesktopDarkFooter, MobileDarkFooter],
+    artwork: {
+      light: { Desktop: DesktopFooter, Mobile: MobileFooter },
+      dark: { Desktop: DesktopDarkFooter, Mobile: MobileDarkFooter },
+    },
   },
 ] as const;

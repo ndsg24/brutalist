@@ -1,11 +1,14 @@
+import publicLinks from '../apps/web/src/shared/locales/public-links.json' with { type: 'json' };
 import { chromium } from '@playwright/test';
 import { mkdir } from 'node:fs/promises';
+
 const dir = process.env.PREVIEW_DIR || 'docs/previews';
 const baseURL = process.env.PREVIEW_URL || 'http://127.0.0.1:3100';
 await mkdir(dir, { recursive: true });
 const b = await chromium.launch({
   executablePath: process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH,
 });
+
 try {
   for (const [device, width, height] of [
     ['desktop', 1440, 900],
@@ -16,12 +19,16 @@ try {
       const errors = [];
       page.on('pageerror', (e) => errors.push(e.message));
       await page.addInitScript(
-        ({ theme, device }) => {
+        ({ theme, device, checkoutPaths }) => {
           localStorage.setItem(
             'conce.preferences',
             theme + ':' + (theme === 'dark' ? (device === 'desktop' ? 'en' : 'pt') : 'es'),
           );
-          if (!['/carrito', '/entrega', '/pago'].includes(location.pathname)) return;
+
+          if (!checkoutPaths.includes(location.pathname)) {
+            return;
+          }
+
           localStorage.setItem(
             'conce.cart.v1',
             JSON.stringify([
@@ -30,14 +37,23 @@ try {
             ]),
           );
         },
-        { theme, device },
+        {
+          theme,
+          device,
+          checkoutPaths: [
+            publicLinks.routes.cart,
+            publicLinks.routes.delivery,
+            publicLinks.routes.payment,
+          ],
+        },
       );
+
       for (const [path, label] of [
         ['/', 'home'],
-        ['/catalogo', 'catalog'],
-        ['/carrito', 'cart'],
-        ['/entrega', 'delivery'],
-        ['/pago', 'payment'],
+        [publicLinks.routes.catalog, 'catalog'],
+        [publicLinks.routes.cart, 'cart'],
+        [publicLinks.routes.delivery, 'delivery'],
+        [publicLinks.routes.payment, 'payment'],
       ]) {
         await page.goto(baseURL + path);
         await page.locator('[data-theme="' + theme + '"]').waitFor();
@@ -46,7 +62,11 @@ try {
           const visibleImages = [...document.images].filter(
             (image) => image.getClientRects().length,
           );
-          for (const image of visibleImages) image.loading = 'eager';
+
+          for (const image of visibleImages) {
+            image.loading = 'eager';
+          }
+
           await Promise.all(visibleImages.map((image) => image.decode()));
         });
         await page.screenshot({
@@ -64,7 +84,11 @@ try {
         });
         console.log(label, device, theme, await page.locator('body').boundingBox(), errors);
       }
-      if (errors.length) throw new Error(errors.join('; '));
+
+      if (errors.length) {
+        throw new Error(errors.join('; '));
+      }
+
       await page.close();
     }
   }

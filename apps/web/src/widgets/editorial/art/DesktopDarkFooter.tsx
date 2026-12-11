@@ -1,15 +1,18 @@
-import { Copy } from '@/features/preferences';
+import { useTranslation } from 'react-i18next';
+
+import { Copy } from '@/shared/ui/atoms/artwork-copy';
+
 const imgWhatsapp = '/design/whatsapp-0b0c34a1ba03e265.svg';
 const imgGroup = '/design/group-85ed071f1cc2b097.svg';
 
-function VolverArribaMaximalista({ className }: { className?: string }) {
+function MaximalistBackToTop({ className }: { className?: string }) {
   return (
     <div
       className={className || 'e9a4ed6e0b'}
       data-figma="2064:57914"
-      data-name="Volver arriba / Maximalista"
+      data-name="Back to top / Maximalist"
     >
-      <div className="e8c6f7df16" data-figma="2064:57915" data-name="Botón">
+      <div className="e8c6f7df16" data-figma="2064:57915" data-name="Button">
         <p className="ee90f8eabd" data-figma="2064:57916">
           ↑
         </p>
@@ -18,12 +21,12 @@ function VolverArribaMaximalista({ className }: { className?: string }) {
   );
 }
 
-function RedWhatsappWhite({ className }: { className?: string }) {
+function WhiteWhatsAppMark({ className }: { className?: string }) {
   return (
     <div
       className={className || 'edea9107c4'}
       data-figma="2052:53607"
-      data-name="Red / whatsapp / white"
+      data-name="Social / whatsapp / white"
     >
       <div className="ecd52cc90c" data-figma="2052:53608" data-name="whatsapp">
         <img alt="" className="e0b91ac6d0" src={imgWhatsapp} />
@@ -33,22 +36,19 @@ function RedWhatsappWhite({ className }: { className?: string }) {
 }
 
 export default function DesktopDarkFooter() {
+  const { t: translate } = useTranslation('common');
+
   return (
-    <div className="e37164d85a" data-figma="39:5576" data-name="Tienda, redes y privacidad">
+    <div className="e37164d85a" data-figma="39:5576" data-name="Store, social links and privacy">
       <div
         className="e9d86d3876"
         data-figma="2017:41951"
-        data-name="Maximalista   ·   Contacto   /   Escritorio"
+        data-name="Maximalist   ·   Contact   /   Desktop"
       >
-        <div className="ec01c78ce3" data-figma="I2017:41951;2017:41650" data-name="Filete" />
-        <div className="ec1c48be30" data-figma="I2017:41951;2017:41651" data-name="Marca / Inicio">
+        <div className="ec01c78ce3" data-figma="I2017:41951;2017:41650" data-name="Rule" />
+        <div className="ec1c48be30" data-figma="I2017:41951;2017:41651" data-name="Brand / Home">
           <p className="eee597e783" data-figma="I2017:41951;2017:41652">
-            <Copy
-              original={'CONCE.OUTLET'}
-              es={'Desarrollado por'}
-              en={'CONCE.OUTLET'}
-              pt={'CONCE.OUTLET'}
-            />
+            <Copy message="footerBrand" />
           </p>
         </div>
         <button
@@ -56,39 +56,24 @@ export default function DesktopDarkFooter() {
           data-figma="I2017:41951;2017:41653"
           aria-label="Lincoyán 877, Concepción"
           type="button"
-          data-action="Lincoyán 877, Concepción"
+          data-action="directions"
         >
           <p className="eb5c94db91">
-            <Copy
-              original={'Lincoyán 877, Concepción'}
-              es={'CONCE.OUTLET'}
-              en={'Lincoyán 877, Concepción'}
-              pt={'Seg–sex 10–18 h  ·  Sáb 10–15 h'}
-            />
+            <Copy message="footerAddress" />
           </p>
         </button>
         <button
           className="ef53967189"
           data-figma="I2017:41951;2017:41655"
-          aria-label="Mon–Fri 10–18 · Sat 10–15 Except holidays / Directions ↗"
+          aria-label={translate('storeDirections')}
           type="button"
-          data-action="Mon–Fri 10–18 · Sat 10–15 Except holidays / Directions ↗"
+          data-action="directions"
         >
           <p className="eb1fd38640">
-            <Copy
-              original={'Mon–Fri 10–18  ·  Sat 10–15'}
-              es={'Lincoyán 877, Concepción'}
-              en={'Mon–Fri 10–18  ·  Sat 10–15'}
-              pt={'Exceto feriados   /   Como chegar ↗'}
-            />
+            <Copy message="footerHours" />
           </p>
           <p className="e47bb5c7e9">
-            <Copy
-              original={'Except holidays   /   Directions ↗'}
-              es={'Lun a vie 10 a 18 h  ·  Sáb 10 a 15 h'}
-              en={'Except holidays   /   Directions ↗'}
-              pt={'WhatsApp  +56 9 9929 5569  ↗'}
-            />
+            <Copy message="footerDirections" />
           </p>
         </button>
         <button
@@ -96,15 +81,10 @@ export default function DesktopDarkFooter() {
           data-figma="I2017:41951;2017:41657"
           aria-label="WhatsApp +56 9 9929 5569 ↗"
           type="button"
-          data-action="WhatsApp +56 9 9929 5569 ↗"
+          data-action="whatsapp"
         >
           <p className="e63354504e">
-            <Copy
-              original={'WhatsApp  +56 9 9929 5569  ↗'}
-              es={'Excepto feriados    /    Cómo llegar ↗'}
-              en={'WhatsApp  +56 9 9929 5569  ↗'}
-              pt={'Instagram ↗'}
-            />
+            <Copy message="footerWhatsApp" />
           </p>
         </button>
         <a
@@ -116,12 +96,7 @@ export default function DesktopDarkFooter() {
           data-name="Instagram"
         >
           <p className="e80cd84d5c" data-figma="I2017:41951;2017:41660">
-            <Copy
-              original={'Instagram ↗'}
-              es={'WhatsApp  +56 9 9929 5569  ↗'}
-              en={'Instagram ↗'}
-              pt={'TikTok ↗'}
-            />
+            <Copy message="footerInstagram" />
           </p>
         </a>
         <a
@@ -133,7 +108,7 @@ export default function DesktopDarkFooter() {
           data-name="TikTok"
         >
           <p className="e80cd84d5c" data-figma="I2017:41951;2017:41663">
-            <Copy original={'TikTok ↗'} es={'Instagram ↗'} en={'TikTok ↗'} pt={'Facebook ↗'} />
+            <Copy message="footerTikTok" />
           </p>
         </a>
         <a
@@ -145,50 +120,37 @@ export default function DesktopDarkFooter() {
           data-name="Facebook"
         >
           <p className="e80cd84d5c" data-figma="I2017:41951;2017:41666">
-            <Copy original={'Facebook ↗'} es={'TikTok ↗'} en={'Facebook ↗'} pt={'Privacidade'} />
+            <Copy message="footerFacebook" />
           </p>
         </a>
-        <div className="e8bcaf3543" data-figma="I2017:41951;2017:41668" data-name="Filete" />
+        <div className="e8bcaf3543" data-figma="I2017:41951;2017:41668" data-name="Rule" />
         <button
           className="e50658d6d6"
           data-figma="I2017:41951;2017:41669"
-          data-name="Sitio/91 Privacidad"
-          aria-label="Privacy"
+          data-name="Site/91 Privacy"
+          aria-label={translate('privacy')}
           type="button"
-          data-action="Sitio/91 Privacidad"
+          data-action="privacy"
         >
           <p className="ecdb61ba41" data-figma="I2017:41951;2017:41670">
-            <Copy
-              original={'Privacy'}
-              es={'Facebook ↗'}
-              en={'Privacy'}
-              pt={'© CONCE OUTLET   /   CL'}
-            />
+            <Copy message="footerPrivacy" />
           </p>
         </button>
         <p className="e527c32d1f" data-figma="I2017:41951;2017:41672">
-          <Copy
-            original={'© CONCE OUTLET   /   CL'}
-            es={'Privacidad'}
-            en={'© CONCE OUTLET   /   CL'}
-            pt={'Dúvida rápida'}
-          />
+          <Copy message="footerCopyright" />
         </p>
         <button
+          data-press="paper"
+          data-size="compact"
           className="e3b9422304"
           data-figma="I2017:41951;2017:41674"
-          data-name="Tienda / V2 / Colección / Consulta rápida"
-          aria-label="Quick question"
+          data-name="Store / V2 / Collection / Quick inquiry"
+          aria-label={translate('quickInquiry')}
           type="button"
-          data-action="Tienda / V2 / Colección / Consulta rápida"
+          data-action="quick"
         >
           <p className="e0cef965e7" data-figma="I2017:41951;2017:41675">
-            <Copy
-              original={'Quick question'}
-              es={'© CONCE OUTLET   /   CL'}
-              en={'Quick question'}
-              pt={'Desenvolvido por'}
-            />
+            <Copy message="footerInquiry" />
           </p>
         </button>
         <a
@@ -197,22 +159,17 @@ export default function DesktopDarkFooter() {
           data-figma="I2017:41951;2047:52650"
           target="_blank"
           rel="noopener noreferrer"
-          data-name="Crédito web · Dani Silva"
+          data-name="Web credit · Dani Silva"
         >
           <div className="ef9c4d8192" data-figma="I2017:41951;2047:52650;2046:52671">
             <p className="e43d42ce9c">
-              <Copy
-                original={'Developed by'}
-                es={'Consulta rápida'}
-                en={'Developed by'}
-                pt={'Dani Silva'}
-              />
+              <Copy message="footerCredit" />
             </p>
           </div>
           <div
             className="e2cf762618"
             data-figma="I2017:41951;2047:52650;2046:52672"
-            data-name="Dani / Logotipo"
+            data-name="Dani / Wordmark"
           >
             <div
               className="eb3f126780"
@@ -223,9 +180,9 @@ export default function DesktopDarkFooter() {
             </div>
           </div>
         </a>
-        <RedWhatsappWhite className="e74f61d018" />
+        <WhiteWhatsAppMark className="e74f61d018" />
       </div>
-      <VolverArribaMaximalista className="e36366bbc3" />
+      <MaximalistBackToTop className="e36366bbc3" />
     </div>
   );
 }

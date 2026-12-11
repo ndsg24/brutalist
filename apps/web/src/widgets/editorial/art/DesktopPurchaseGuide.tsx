@@ -1,112 +1,91 @@
-import { Copy } from '@/features/preferences';
-function MaximalistaComoComprarEscritorio({ className }: { className?: string }) {
+import { useTranslation } from 'react-i18next';
+import Link from 'next/link';
+
+import publicLinks from '@/shared/locales/public-links.json';
+import { Copy } from '@/shared/ui/atoms/artwork-copy';
+
+function MaximalistPurchaseGuideDesktop({ className }: { className?: string }) {
+  const { t: translate } = useTranslation('common');
+
   return (
     <div
       className={className || 'ef69f2491c'}
       data-figma="2016:37829"
-      data-name="Maximalista   ·   Cómo comprar   /   Escritorio"
+      data-name="Maximalist   ·   Purchase guide   /   Desktop"
     >
       <p className="e3ef0855e9" data-figma="2016:37839">
-        <Copy
-          original={'DEL LOCAL A TU NEGOCIO'}
-          es={'DEL LOCAL A TU NEGOCIO'}
-          en={'FROM US TO YOUR STORE'}
-          pt={'DAQUI PARA SUA LOJA'}
-        />
+        <Copy message="purchaseGuide" />
       </p>
       <button
         className="ea6f8bcafb"
         data-figma="2016:37840"
-        data-name="Paso 01"
-        aria-label="01 Elige modelos y tallas"
+        data-name="Step 01"
+        aria-label={translate('chooseStyles')}
         type="button"
-        data-action="Paso 01"
+        data-action="wholesale"
       >
-        <div className="edc20ee3fb" data-figma="2016:37841" data-name="Filete" />
+        <div className="edc20ee3fb" data-figma="2016:37841" data-name="Rule" />
         <p className="e836f1007b" data-figma="2016:37842">
           01
         </p>
         <p className="e19029d38d" data-figma="2016:37843">
-          <Copy
-            original={'Elige modelos y tallas'}
-            es={'Elige modelos y tallas'}
-            en={'Choose styles and sizes'}
-            pt={'Escolha modelos e tamanhos'}
-          />
+          <Copy message="chooseStyles" />
         </p>
       </button>
       <button
         className="e553065ed0"
         data-figma="2016:37845"
-        data-name="Paso 02"
-        aria-label="02 Confirma stock y precio"
+        data-name="Step 02"
+        aria-label={translate('stock')}
         type="button"
-        data-action="Paso 02"
+        data-action="wholesale"
       >
-        <div className="edc20ee3fb" data-figma="2016:37846" data-name="Filete" />
+        <div className="edc20ee3fb" data-figma="2016:37846" data-name="Rule" />
         <p className="e836f1007b" data-figma="2016:37847">
           02
         </p>
         <p className="e19029d38d" data-figma="2016:37848">
-          <Copy
-            original={'Confirma stock y precio'}
-            es={'Confirma stock y precio'}
-            en={'Check stock and price'}
-            pt={'Confirme estoque e preço'}
-          />
+          <Copy message="confirmStock" />
         </p>
       </button>
       <button
         className="efc4b29104"
         data-figma="2016:37850"
-        data-name="Paso 03"
-        aria-label="03 Retira o pide despacho"
+        data-name="Step 03"
+        aria-label={translate('pickup')}
         type="button"
-        data-action="Paso 03"
+        data-action="wholesale"
       >
-        <div className="edc20ee3fb" data-figma="2016:37851" data-name="Filete" />
+        <div className="edc20ee3fb" data-figma="2016:37851" data-name="Rule" />
         <p className="e836f1007b" data-figma="2016:37852">
           03
         </p>
         <p className="e19029d38d" data-figma="2016:37853">
-          <Copy
-            original={'Retira o pide despacho'}
-            es={'Retira o pide despacho'}
-            en={'Pick up or request delivery'}
-            pt={'Retire ou peça o envio'}
-          />
+          <Copy message="collectOrder" />
         </p>
       </button>
-      <a
+      <Link
+        data-press="paper"
         className="eb224d92c2"
         data-figma="2016:37855"
-        data-name="Tienda / V2 / Colección / Armar pedido"
-        aria-label="Armar pedido"
-        href="/catalogo"
+        data-name="Store / V2 / Collection / Start order"
+        aria-label={translate('startOrder')}
+        href={publicLinks.routes.catalog}
       >
         <p className="ed7684cf74" data-figma="2016:37856">
-          <Copy
-            original={'Armar pedido'}
-            es={'Armar pedido'}
-            en={'Start order'}
-            pt={'Fazer pedido'}
-          />
+          <Copy message="startOrder" />
         </p>
-      </a>
+      </Link>
       <a
+        data-press="secondary"
         className="ebd246fdbd"
         data-figma="2016:37858"
-        data-name="Tienda / V2 / Colección / Preguntas frecuentes"
-        aria-label="Preguntas frecuentes"
-        href="#preguntas"
+        data-name="Store / V2 / Collection / Frequently asked questions"
+        aria-label={translate('frequentQuestions')}
+        href="#questions"
       >
         <p className="e3bd937a26" data-figma="2016:37859">
-          <Copy
-            original={'Preguntas frecuentes'}
-            es={'Preguntas frecuentes'}
-            en={'Common questions'}
-            pt={'Perguntas frequentes'}
-          />
+          <Copy message="commonQuestions" />
         </p>
       </a>
     </div>
@@ -115,8 +94,8 @@ function MaximalistaComoComprarEscritorio({ className }: { className?: string })
 
 export default function DesktopPurchaseGuide() {
   return (
-    <div className="e54039b3aa" data-figma="13:250" data-name="Cómo comprar">
-      <MaximalistaComoComprarEscritorio className="e947fd5dd2" />
+    <div className="e54039b3aa" data-figma="13:250" data-name="Purchase guide">
+      <MaximalistPurchaseGuideDesktop className="e947fd5dd2" />
     </div>
   );
 }
