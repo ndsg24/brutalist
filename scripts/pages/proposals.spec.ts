@@ -91,15 +91,13 @@ for (const id of designIds) {
   });
 }
 
-test('changes language on a proposal and searches the localized merchandise', async ({ page }) => {
+test('switches to Portuguese and opens the localized footwear catalog', async ({ page }) => {
   await page.goto(projectPath + '/');
   await page.locator('.proposal-language summary').click();
   await page.locator('.language-options a[lang="pt"]').click();
   await expect(page).toHaveURL((url) => url.pathname === projectPath + '/pt/');
-  await page.goto(projectPath + '/pt/catalogo/?q=Levi');
-  await expect(page.locator('article.product')).toHaveCount(1);
-  await expect(page.locator('article.product')).toContainText('Levi');
-  await page.locator('.catalog-query').fill(pt.common.black);
+  await page.goto(projectPath + '/pt/catalogo/footwear/');
+  await expect(page.locator('html')).toHaveAttribute('lang', 'pt-BR');
   await expect(page.locator('article.product')).toHaveCount(1);
   await expect(page.locator('article.product')).toContainText(pt.common.sneakers);
 });

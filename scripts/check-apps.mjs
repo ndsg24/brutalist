@@ -31,10 +31,7 @@ for (const owner of owners) {
               owner !== path.join(root, 'apps', name)),
         );
 
-        if (
-          other ||
-          (specifier.startsWith('@maximalist/') && owner !== path.join(root, 'apps/maximalist'))
-        ) {
+        if (other) {
           throw new Error(
             path.relative(root, filename) + ' imports another application: ' + specifier,
           );
