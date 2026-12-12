@@ -10,13 +10,14 @@ import { OrderLine } from './ui/organisms/order-line';
 import { Button } from '@/shared/ui/atoms/button';
 import { useCurrency } from '@/shared/i18n/use-currency';
 import { useSelection, useCheckoutOptions } from '@/features/checkout';
-import publicLinks from '@/shared/locales/public-links.json';
+import { useStoreLinks } from '@/shared/designs/scope';
 import { StoreBar } from './ui/organisms/store-bar';
 
 type Step = 1 | 2 | 3;
-const paths = [publicLinks.routes.cart, publicLinks.routes.delivery, publicLinks.routes.payment];
 
 export function Checkout({ step }: { step: Step }) {
+  const storeLinks = useStoreLinks();
+  const paths = [storeLinks.cart, storeLinks.delivery, storeLinks.payment];
   const { t: translate } = useTranslation('common');
 
   const { cart, mutate } = useSelection();
@@ -60,7 +61,7 @@ export function Checkout({ step }: { step: Step }) {
             <small>03 / 03</small>
             <h1>{translate('simulationCompleted')}</h1>
             <p>{translate('demoCheckoutNotice')}</p>
-            <Link className="primary" href={publicLinks.routes.catalog}>
+            <Link className="primary" href={storeLinks.catalog}>
               {translate('backToCatalog')}
             </Link>
           </section>
@@ -71,7 +72,7 @@ export function Checkout({ step }: { step: Step }) {
               <div className="empty-index">00</div>
               <h2>{translate('emptyCart')}</h2>
               <p>{translate('exploreCatalog')}</p>
-              <Link className="primary" href={publicLinks.routes.catalog}>
+              <Link className="primary" href={storeLinks.catalog}>
                 {translate('viewCatalog')}
               </Link>
             </section>
@@ -150,7 +151,7 @@ export function Checkout({ step }: { step: Step }) {
                       />
                     ))}
                     {step === 1 && (
-                      <Link className="secondary" href={publicLinks.routes.catalog}>
+                      <Link className="secondary" href={storeLinks.catalog}>
                         {translate('continueShopping')}
                       </Link>
                     )}

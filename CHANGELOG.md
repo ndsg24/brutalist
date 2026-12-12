@@ -4,6 +4,8 @@
 
 ### Storefront
 
+- Added a proposal gallery and seven storefront directions from Figma. Each has a responsive landing, localized catalog and category URLs, shared cart and checkout, and inquiry dialogs. The original maximalist demo keeps its existing URL.
+
 - Browse the maximalist storefront in Spanish, English, and Portuguese. The language switcher opens the same page in the selected language on the GitHub Pages demo.
 - Explore 16 brands through hanging tags, browse clothing and footwear collections, and play community reels in a dialog.
 - Filter the sample catalog by category, brand, or size. Add items by SKU and size, keep the cart after a reload, and try pickup, delivery, and a simulated checkout in Chilean pesos.

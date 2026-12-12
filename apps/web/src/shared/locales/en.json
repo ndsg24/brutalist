@@ -240,7 +240,8 @@
     "yourDetails": "Your details",
     "yourMessage": "Your message",
     "yourName": "Your name",
-    "yourOrder": "Your order"
+    "yourOrder": "Your order",
+    "black": "Black"
   },
   "artwork": {
     "formPages": "Form pages",
@@ -366,5 +367,101 @@
   },
   "loading": {
     "status": "Loading"
+  },
+  "directions": {
+    "gallery": "Design proposals",
+    "maximalist": "Maximalist",
+    "appearance": "Switch appearance",
+    "viewCollection": "View collection",
+    "hours": "Store hours",
+    "list": "My list",
+    "quantity": "Units per style",
+    "brandHint": "Choose a brand to check availability.",
+    "assistant": "Prepare your inquiry",
+    "intent": "What do you need?",
+    "ready": "Ready to inquire?",
+    "selection": "Selection",
+    "supply": "Wholesale",
+    "wholesaleGoods": "Clothing and footwear",
+    "lookIndex": "Index",
+    "modernLead": "For you or your store.",
+    "stockHelp": "Include the brand, product and quantity.",
+    "warehouseGuide": "Dispatch note",
+    "openCart": "View cart",
+    "fashionCredit": "Credits",
+    "brands": "Brands",
+    "community": "Community",
+    "brutalist": {
+      "name": "Brutalist",
+      "first": "Buy",
+      "last": "in bulk.",
+      "catalog": "Catalog",
+      "brands": "The 16 brands",
+      "collections": "Select a line",
+      "story": "The origin.",
+      "suppliers": "Sell your lot."
+    },
+    "ecommerce": {
+      "name": "Ecommerce",
+      "first": "Build your",
+      "last": "selection.",
+      "catalog": "All products",
+      "brands": "Shop by brand",
+      "collections": "Explore the catalog",
+      "story": "Our story",
+      "suppliers": "Selling inventory?"
+    },
+    "minimalist": {
+      "name": "Minimalist",
+      "first": "Clothes and shoes",
+      "last": "at wholesale.",
+      "catalog": "The selection",
+      "brands": "The selection",
+      "collections": "For your store",
+      "story": "From home",
+      "suppliers": "For brands"
+    },
+    "modern": {
+      "name": "Modern",
+      "first": "Get",
+      "last": "moving.",
+      "catalog": "Build your selection",
+      "brands": "Brands in focus.",
+      "collections": "Choose your line",
+      "story": "It all began at home",
+      "suppliers": "Move your stock"
+    },
+    "lookbook": {
+      "name": "Lookbook",
+      "first": "Choose",
+      "last": "the look.",
+      "catalog": "Shop the look",
+      "brands": "Look credits",
+      "collections": "Shop by piece",
+      "story": "From home to store",
+      "suppliers": "Guest brands"
+    },
+    "wholesale": {
+      "name": "Wholesale",
+      "first": "Stock",
+      "last": "your store.",
+      "catalog": "Wholesale catalog",
+      "brands": "Wholesale brands",
+      "collections": "Select your products",
+      "story": "First dispatch",
+      "suppliers": "Offer your lot"
+    },
+    "in-store": {
+      "name": "In store",
+      "first": "See you",
+      "last": "in Conce.",
+      "catalog": "Pick up in store",
+      "brands": "Browse the brands",
+      "collections": "What are you looking for?",
+      "story": "How we started",
+      "suppliers": "Surplus inventory?"
+    },
+    "search": "Search products",
+    "indexDetails": ["Style + sizes + pairs", "Type + sizes + units", "Line + sizes + units"]
   }
 }

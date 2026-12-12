@@ -5,7 +5,7 @@ import { zodResolver } from '@hookform/resolvers/zod';
 import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
 
-import publicLinks from '@/shared/locales/public-links.json';
+import { useStoreLinks } from '@/shared/designs/scope';
 import { Button } from '@/shared/ui/atoms/button';
 import { InquiryDialog } from '@/shared/ui/templates/inquiry-dialog';
 import './collection-selection.css';
@@ -20,6 +20,7 @@ interface Props {
 }
 
 export function CollectionSelection({ footwear, onConsult, onClose }: Props) {
+  const storeLinks = useStoreLinks();
   const { t: translate } = useTranslation('common');
 
   const { t } = useTranslation('selection');
@@ -117,7 +118,7 @@ export function CollectionSelection({ footwear, onConsult, onClose }: Props) {
         <Button variant="primary" disabled={!selected.length} type="submit">
           {t('consult')}
         </Button>
-        <Link className="inquiry-alt" href={publicLinks.routes.catalog}>
+        <Link className="inquiry-alt" href={storeLinks.catalog}>
           {t('all')}
         </Link>
         <Button variant="text" className="inquiry-link" onClick={() => changeSelection([])}>

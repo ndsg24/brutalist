@@ -1,0 +1,41 @@
+.design-gallery {
+  padding: clamp(20px, 5vw, 80px);
+  max-width: 1800px;
+  margin: auto;
+  background: var(--co-base);
+  color: var(--co-ink);
+  min-height: 100svh;
+}
+.design-gallery header > a {
+  font-weight: 850;
+  letter-spacing: -0.04em;
+}
+.design-gallery h1 {
+  font-size: clamp(2.2rem, 5vw, 4.8rem);
+  letter-spacing: -0.055em;
+  margin: 24px 0 40px;
+}
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+  gap: 36px 24px;
+}
+.gallery-grid img {
+  width: 100%;
+  aspect-ratio: 1.6;
+  object-fit: cover;
+  height: auto;
+}
+.gallery-grid h2 {
+  display: flex;
+  justify-content: space-between;
+  margin: 12px 0 5px;
+  font-size: 1.4rem;
+  letter-spacing: -0.035em;
+}
+.gallery-grid a:hover h2 {
+  text-decoration: underline;
+}
+.gallery-grid p {
+  font-size: 0.96rem;
+}

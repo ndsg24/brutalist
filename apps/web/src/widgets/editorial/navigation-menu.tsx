@@ -3,6 +3,7 @@ import Link from 'next/link';
 import type { MouseEventHandler } from 'react';
 import { useTranslation } from 'react-i18next';
 
+import { designIndexPath } from '@/shared/designs/registry';
 import links from '@/shared/locales/public-links.json';
 import './navigation-menu.css';
 
@@ -16,6 +17,7 @@ const destinations = [
 
 export function NavigationMenu({ onClick }: { onClick: MouseEventHandler<HTMLElement> }) {
   const { t, i18n } = useTranslation('navigation');
+  const { t: directions } = useTranslation('directions');
   const lang = i18n.language;
 
   return (
@@ -44,6 +46,7 @@ export function NavigationMenu({ onClick }: { onClick: MouseEventHandler<HTMLEle
           ))}
         </div>
         <div className="navigation-service">
+          <Link href={designIndexPath}>{directions('gallery')}</Link>
           {destinations.map(([key, href]) => (
             <Link href={href} key={key}>
               {t(key)}

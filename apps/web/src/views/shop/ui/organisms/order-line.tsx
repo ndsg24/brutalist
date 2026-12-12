@@ -2,18 +2,21 @@ import { useTranslation } from 'react-i18next';
 import { useState } from 'react';
 import { CartError, type CartErrorCode, type CartLine } from '@conce/commerce';
 
+import { useDesign } from '@/shared/designs/scope';
+import { Photo } from '@/shared/ui/atoms/design-photo';
+import { productPhoto } from '@/entities/catalog/design-merchandising';
 import { Button } from '@/shared/ui/atoms/button';
 import { useProductText } from '@/entities/catalog/use-product-text';
 import { useSelection } from '@/features/checkout';
 import { Quantity } from '@/shared/ui/molecules/quantity-stepper';
-import { swatches } from '@/entities/catalog';
 
 export function OrderLine({ line, editable }: { line: CartLine; editable: boolean }) {
+  const design = useDesign();
   const { t: translate } = useTranslation('common');
 
   const { mutate } = useSelection();
   const { product } = line;
-  const { productName, colorName, clp } = useProductText(product);
+  const { productName, colorName, colorSwatch, clp } = useProductText(product);
   const [error, setError] = useState<CartErrorCode | 'invalidQuantity' | null>(null);
 
   const updateLine = (size: string, quantity: number) => {
@@ -27,12 +30,16 @@ export function OrderLine({ line, editable }: { line: CartLine; editable: boolea
 
   return (
     <article className="order-line">
-      <img src={product.image} alt={productName} />
+      {design ? (
+        <Photo name={productPhoto(product.sku, design)} sizes="110px" alt={productName} />
+      ) : (
+        <img src={product.image} alt={productName} />
+      )}
       <div className="line-details">
         <small>{product.brand}</small>
         <h3>{productName}</h3>
         <p>
-          <i style={{ background: swatches[product.color] }} /> {colorName} · {clp(product.price)}
+          <i style={{ background: colorSwatch }} /> {colorName} · {clp(product.price)}
           {' ' + translate('perUnit')}
         </p>
         {editable ? (

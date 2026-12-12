@@ -4,7 +4,7 @@ const origin = 'http://127.0.0.1:4173';
 
 export default defineConfig({
   testDir: '.',
-  testMatch: 'site.spec.ts',
+  testMatch: ['site.spec.ts', 'proposals.spec.ts'],
   workers: 2,
   fullyParallel: true,
   use: {

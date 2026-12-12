@@ -1,0 +1,143 @@
+/* Section surfaces from the light and dark desktop compositions. */
+[data-design='brutalist'] .section-terms,
+[data-design='modern'] .section-community {
+  --day-surface: #090909;
+  --day-ink: #fff;
+  --night-surface: #090909;
+  --night-ink: #fff;
+}
+[data-design='brutalist'] .section-collections,
+[data-design='brutalist'] .section-brands,
+[data-design='brutalist'] .proposal-footer,
+[data-design='ecommerce'] .section-collections,
+[data-design='ecommerce'] .section-questions,
+[data-design='ecommerce'] .proposal-footer,
+[data-design='minimalist'] .section-brands,
+[data-design='minimalist'] .section-collections,
+[data-design='minimalist'] .section-guide,
+[data-design='minimalist'] .section-community,
+[data-design='minimalist'] .section-story,
+[data-design='minimalist'] .section-store,
+[data-design='minimalist'] .section-suppliers,
+[data-design='minimalist'] .proposal-footer,
+[data-design='lookbook'] .section-collections,
+[data-design='lookbook'] .section-guide,
+[data-design='lookbook'] .section-story,
+[data-design='in-store'] .section-story,
+[data-design='in-store'] .section-terms,
+[data-design='in-store'] .section-suppliers {
+  --day-surface: #ffffff;
+  --day-ink: #101011;
+  --night-surface: #111113;
+  --night-ink: #fff;
+}
+[data-design='brutalist'] .section-guide,
+[data-design='brutalist'] .section-story,
+[data-design='lookbook'] .section-brands,
+[data-design='lookbook'] .section-community,
+[data-design='lookbook'] .section-store,
+[data-design='lookbook'] .section-suppliers,
+[data-design='lookbook'] .proposal-footer,
+[data-design='wholesale'] .section-store,
+[data-design='wholesale'] .proposal-footer,
+[data-design='in-store'] .section-brands {
+  --day-surface: #101011;
+  --day-ink: #fff;
+  --night-surface: #101011;
+  --night-ink: #fff;
+}
+[data-design='brutalist'] .section-community {
+  --day-surface: #0e0e0e;
+  --day-ink: #fff;
+  --night-surface: #fafafa;
+  --night-ink: #101011;
+}
+[data-design='brutalist'] .section-store,
+[data-design='brutalist'] .section-suppliers,
+[data-design='ecommerce'] .section-list,
+[data-design='lookbook'] .section-terms,
+[data-design='wholesale'] .section-community,
+[data-design='wholesale'] .section-suppliers,
+[data-design='in-store'] .proposal-footer {
+  --day-surface: var(--outlet-red);
+  --day-ink: #fff;
+  --night-surface: var(--outlet-red);
+  --night-ink: #fff;
+}
+[data-design='ecommerce'] .section-brands,
+[data-design='ecommerce'] .section-guide,
+[data-design='ecommerce'] .section-store,
+[data-design='ecommerce'] .section-community,
+[data-design='ecommerce'] .section-story,
+[data-design='ecommerce'] .section-suppliers,
+[data-design='modern'] .section-assistant,
+[data-design='modern'] .section-brands,
+[data-design='modern'] .section-store,
+[data-design='wholesale'] .section-collections,
+[data-design='wholesale'] .section-guide,
+[data-design='wholesale'] .section-story,
+[data-design='in-store'] .section-collections,
+[data-design='in-store'] .section-community,
+[data-design='in-store'] .section-store,
+[data-design='in-store'] .section-guide {
+  --day-surface: #f5f5f5;
+  --day-ink: #101011;
+  --night-surface: #222225;
+  --night-ink: #fff;
+}
+[data-design='modern'] .section-questions {
+  --day-surface: #111113;
+  --day-ink: #fff;
+  --night-surface: #111113;
+  --night-ink: #fff;
+}
+[data-design='modern'] .section-story {
+  --day-surface: #0b0b0e;
+  --day-ink: #fff;
+  --night-surface: #0b0b0e;
+  --night-ink: #fff;
+}
+[data-design='modern'] .section-suppliers {
+  --day-surface: #151518;
+  --day-ink: #fff;
+  --night-surface: #151518;
+  --night-ink: #fff;
+}
+[data-design='modern'] .proposal-footer {
+  --day-surface: #060608;
+  --day-ink: #fff;
+  --night-surface: #060608;
+  --night-ink: #fff;
+}
+[data-design='wholesale'] .section-terms {
+  --day-surface: #121214;
+  --day-ink: #fff;
+  --night-surface: #121214;
+  --night-ink: #fff;
+}
+[data-design='wholesale'] .section-brands {
+  --day-surface: #ffffff;
+  --day-ink: #101011;
+  --night-surface: #ffffff;
+  --night-ink: #101011;
+}
+.direction .proposal-section,
+.direction .proposal-footer {
+  background-color: var(--day-surface, var(--paper));
+  color: var(--day-ink, var(--ink));
+}
+[data-theme='dark'] .direction :is(.proposal-section, .proposal-footer) {
+  background-color: var(--night-surface, var(--paper));
+  color: var(--night-ink, var(--ink));
+}
+.direction .proposal-section {
+  --primary: var(--day-ink);
+  --on-primary: var(--day-surface);
+}
+[data-theme='dark'] .direction .proposal-section {
+  --primary: var(--night-ink);
+  --on-primary: var(--night-surface);
+}
+[data-design='wholesale'] .section-community h2 {
+  color: #101011;
+}

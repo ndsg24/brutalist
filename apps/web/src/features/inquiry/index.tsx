@@ -5,6 +5,8 @@ import { zodResolver } from '@hookform/resolvers/zod';
 import { useTranslation } from 'react-i18next';
 import { useState } from 'react';
 
+import { useDesign } from '@/shared/designs/scope';
+import { coverPhotos, Photo } from '@/shared/ui/atoms/design-photo';
 import { InquiryDialog } from '@/shared/ui/templates/inquiry-dialog';
 import { Button } from '@/shared/ui/atoms/button';
 import { InquiryForm } from './ui/organisms/inquiry-form';
@@ -25,6 +27,7 @@ type Screen = 'whatsapp' | 'form' | 'review' | 'success' | 'failure' | 'help' | 
 
 export function Inquiry({ intent, onClose }: { intent: string; onClose: () => void }) {
   const { t } = useTranslation('common');
+  const design = useDesign();
   const [kind, setKind] = useState<FormKind>(
     intent === 'supplier' || intent === 'wholesale' ? intent : 'quick',
   );
@@ -185,17 +188,23 @@ export function Inquiry({ intent, onClose }: { intent: string; onClose: () => vo
         onClose={onClose}
         rail={
           <>
-            <picture className="rail-photo">
-              <source
-                media="(min-width: 1600px) and (min-aspect-ratio: 21/9)"
-                srcSet={
-                  kind === 'quick'
-                    ? '/design/panoramic/campaign-800.webp 1x, /design/panoramic/campaign-1600.webp 2x'
-                    : '/design/panoramic/inquiry-' + kind + '.webp'
-                }
-              />
-              <img alt="" src={formDefinition.image} decoding="async" />
-            </picture>
+            {design ? (
+              <div className="rail-photo">
+                <Photo name={coverPhotos[design]} sizes="(max-width: 700px) 1px, 380px" />
+              </div>
+            ) : (
+              <picture className="rail-photo">
+                <source
+                  media="(min-width: 1600px) and (min-aspect-ratio: 21/9)"
+                  srcSet={
+                    kind === 'quick'
+                      ? '/design/panoramic/campaign-800.webp 1x, /design/panoramic/campaign-1600.webp 2x'
+                      : '/design/panoramic/inquiry-' + kind + '.webp'
+                  }
+                />
+                <img alt="" src={formDefinition.image} decoding="async" />
+              </picture>
+            )}
             <strong>CONCE.OUTLET</strong>
             <p>{kind === 'supplier' ? t('supplierVisibilityHint') : t('minimumAndDelivery')}</p>
             <small>{t('cityCountry')}</small>

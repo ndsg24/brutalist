@@ -1,0 +1,86 @@
+import { test, expect } from '@playwright/test';
+import { designIds, designPath, storefrontLinks } from '../../apps/web/src/shared/designs/registry';
+import es from '../../apps/web/src/shared/locales/es.json';
+import en from '../../apps/web/src/shared/locales/en.json';
+import pt from '../../apps/web/src/shared/locales/pt.json';
+
+const locales = [
+  { prefix: '/conceoutlet', lang: 'es-CL', copy: es },
+  { prefix: '/conceoutlet/en', lang: 'en', copy: en },
+  { prefix: '/conceoutlet/pt', lang: 'pt-BR', copy: pt },
+];
+test.describe('proposal routes without JavaScript', () => {
+  test.use({ javaScriptEnabled: false });
+
+  for (const locale of locales) {
+    for (const design of designIds) {
+      test(locale.lang + ' renders ' + design + ' and its own catalog', async ({ page }) => {
+        const urls = storefrontLinks(design);
+        const response = await page.goto(locale.prefix + urls.home + '/');
+        expect(response?.ok()).toBeTruthy();
+        await expect(page.locator('html')).toHaveAttribute('lang', locale.lang);
+        await expect(page.locator('h1')).toContainText(locale.copy.directions[design].first);
+        expect(
+          await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1),
+        ).toBe(true);
+        const catalog = page
+          .locator('main a[href="' + locale.prefix + urls.catalog + '/"]:visible')
+          .first();
+        await catalog.click();
+        await expect(page.locator('h1')).toHaveText(locale.copy.directions[design].catalog);
+        await expect(page.locator('article.product')).toHaveCount(4);
+        await page
+          .locator('noscript nav')
+          .getByRole('link', { name: locale.copy.common.footwear, exact: true })
+          .click();
+        await expect(page.locator('article.product')).toHaveCount(1);
+      });
+    }
+  }
+});
+
+for (const id of designIds) {
+  test(id + ' keeps shopping and inquiry actions inside the design', async ({ page }) => {
+    const base = '/conceoutlet' + designPath(id);
+    const errors: string[] = [];
+    page.on('pageerror', (e) => errors.push(e.message));
+    await page.goto(base + '/');
+    await page.locator('.proposal-tools>button').click();
+    await expect(page.locator('[data-theme]')).toHaveAttribute('data-theme', 'dark');
+    const supplier = page.locator('#suppliers button');
+    await supplier.click();
+    await expect(page.locator('dialog[open] form')).toBeVisible();
+    await page.keyboard.press('Escape');
+    await expect(page.locator('dialog[open]')).toHaveCount(0);
+    await page.goto('/conceoutlet' + storefrontLinks(id).catalog + '/');
+    await page
+      .locator('.product')
+      .first()
+      .getByRole('button', { name: es.common.add, exact: true })
+      .click();
+    await page.locator('.cart-link').click();
+    await expect(page).toHaveURL((url) => url.pathname === base + storefrontLinks().cart + '/');
+    await expect(page.locator('.order-line')).toHaveCount(1);
+    await expect(page.locator('.store-bar .wordmark')).toHaveAttribute('href', base + '/');
+    await page.getByRole('link', { name: es.common.continueToDelivery, exact: true }).click();
+    await expect(page).toHaveURL((url) => url.pathname === base + storefrontLinks().delivery + '/');
+    await page.getByRole('link', { name: es.common.continueToPayment, exact: true }).click();
+    await expect(page).toHaveURL((url) => url.pathname === base + storefrontLinks().payment + '/');
+    await page.getByRole('button', { name: es.common.confirmSimulation, exact: true }).click();
+    await expect(page.locator('main')).toContainText(es.common.demoCheckoutNotice);
+    expect(errors).toEqual([]);
+  });
+}
+
+test('changes language on a proposal and searches the localized merchandise', async ({ page }) => {
+  await page.goto('/conceoutlet/designs/ecommerce/');
+  await page.locator('.proposal-language summary').click();
+  await page.locator('.language-options a[lang="pt"]').click();
+  await expect(page).toHaveURL((url) => url.pathname === '/conceoutlet/pt/designs/ecommerce/');
+  await page.goto('/conceoutlet/pt/designs/ecommerce/catalogo/?q=Levi');
+  await expect(page.locator('article.product')).toHaveCount(1);
+  await expect(page.locator('article.product')).toContainText('Levi');
+  await page.locator('.catalog-query').fill(pt.common.black);
+  await expect(page.locator('article.product')).toHaveCount(1);
+  await expect(page.locator('article.product')).toContainText(pt.common.sneakers);
+});

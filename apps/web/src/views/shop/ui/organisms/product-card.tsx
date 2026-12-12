@@ -2,8 +2,11 @@ import { useTranslation } from 'react-i18next';
 import { useState } from 'react';
 import { CartError, type CartErrorCode, type Product } from '@conce/commerce';
 
+import { useDesign } from '@/shared/designs/scope';
+import { Photo } from '@/shared/ui/atoms/design-photo';
+import { productPhoto } from '@/entities/catalog/design-merchandising';
 import { Button } from '@/shared/ui/atoms/button';
-import { catalogPhotoSrcSet, swatches } from '@/entities/catalog';
+import { catalogPhotoSrcSet } from '@/entities/catalog';
 import { useProductText } from '@/entities/catalog/use-product-text';
 import { useSelection } from '@/features/checkout';
 import { Quantity } from '@/shared/ui/molecules/quantity-stepper';
@@ -17,9 +20,10 @@ export function ProductCard({
   index: number;
   sizeFilter: string;
 }) {
+  const design = useDesign();
   const { t: translate } = useTranslation('common');
 
-  const { productName, colorName, clp } = useProductText(product);
+  const { productName, colorName, colorSwatch, clp } = useProductText(product);
   const [quantity, setQuantity] = useState(1);
   const [size, setSize] = useState('');
   const [feedback, setFeedback] = useState<{
@@ -41,15 +45,25 @@ export function ProductCard({
   return (
     <article className="product">
       <div className="product-photo">
-        <picture>
-          <source
-            media="(min-width: 1600px) and (min-aspect-ratio: 21/9)"
-            type="image/webp"
-            sizes="min(26vw, 400px)"
-            srcSet={catalogPhotoSrcSet(product.image)}
-          />
-          <img src={product.image} alt={productName + ' · ' + colorName} />
-        </picture>
+        {design ? (
+          <picture>
+            <Photo
+              name={productPhoto(product.sku, design)}
+              sizes="(max-width:700px) 45vw, 24vw"
+              alt={productName}
+            />
+          </picture>
+        ) : (
+          <picture>
+            <source
+              media="(min-width: 1600px) and (min-aspect-ratio: 21/9)"
+              type="image/webp"
+              sizes="min(26vw, 400px)"
+              srcSet={catalogPhotoSrcSet(product.image)}
+            />
+            <img src={product.image} alt={productName + ' · ' + colorName} />
+          </picture>
+        )}
         <span className="index-badge">{String(index + 1).padStart(2, '0')}</span>
         {product.previousPrice && <span className="sale-badge">{translate('sale')}</span>}
       </div>
@@ -63,7 +77,7 @@ export function ProductCard({
       <h2>{productName}</h2>
       <div className="variants">
         <span>
-          <i style={{ background: swatches[product.color] }} />
+          <i style={{ background: colorSwatch }} />
           {colorName}
         </span>
         <div>

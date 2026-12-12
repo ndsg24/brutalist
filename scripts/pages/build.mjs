@@ -41,6 +41,8 @@ async function prepareSources() {
     await cp(path.join(web, file), path.join(project, file));
   }
 
+  await cp(path.join(web, 'app/designs'), path.join(project, 'app/designs'), { recursive: true });
+
   const publicLinks = { ...links };
   const catalogPath = 'app' + links.routes.catalog;
 

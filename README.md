@@ -1,6 +1,16 @@
-# Conce Outlet · Maximalista v1
+# Conce Outlet · v1
 
-Implementación de la [propuesta Maximalista en Figma](https://www.figma.com/design/eRl556KFSSDKrJhWt7Z3rq/?node-id=39-3576) con Next.js App Router, React y TypeScript. La portada conserva las doce secciones del original y sus composiciones específicas para móvil y escritorio. Las fotos, los SVG y las fuentes se sirven localmente.
+Ocho propuestas de Conce Outlet comparten este monorepo de Next.js. La [galería de propuestas](https://ndsg24.github.io/conceoutlet/designs/) enlaza las ocho experiencias. Maximalista conserva la [portada original](https://ndsg24.github.io/conceoutlet/). Las otras siete viven bajo `/designs/{design}/`, con su catálogo, carrito, entrega y pago. Las rutas de inglés y portugués llevan `/en` y `/pt` antes de `/designs`.
+
+| Propuesta   | Ruta de la demo                    |
+| ----------- | ---------------------------------- |
+| Brutalista  | `/conceoutlet/designs/brutalist/`  |
+| Ecommerce   | `/conceoutlet/designs/ecommerce/`  |
+| Minimalista | `/conceoutlet/designs/minimalist/` |
+| Moderna     | `/conceoutlet/designs/modern/`     |
+| Lookbook    | `/conceoutlet/designs/lookbook/`   |
+| Mayorista   | `/conceoutlet/designs/wholesale/`  |
+| En tienda   | `/conceoutlet/designs/in-store/`   |
 
 Consulta el [historial de cambios](CHANGELOG.md) para ver qué incluye la demo.
 

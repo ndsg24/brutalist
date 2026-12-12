@@ -1,6 +1,5 @@
 'use client';
 
-import dynamic from 'next/dynamic';
 import { useTranslation } from 'react-i18next';
 import { useState, type MouseEvent } from 'react';
 
@@ -14,7 +13,7 @@ import { Campaign } from './campaign';
 import { ArtworkSection } from './ui/templates/artwork-section';
 import { sections } from './sections';
 import { usePreferences } from '@/features/preferences';
-import { LazyInquiry } from '@/features/inquiry/lazy-inquiry';
+import { StoreOverlays } from './store-overlays';
 import './editorial.css';
 import './layout.css';
 import './panoramic.css';
@@ -25,16 +24,6 @@ import './editorial-motion.css';
 import './section-motion.css';
 import './screenprint.css';
 import './section-materials.css';
-
-const CollectionSelection = dynamic(
-  () => import('./collection-selection').then((module) => module.CollectionSelection),
-  { ssr: false },
-);
-
-const CommunityReelPlayer = dynamic(
-  () => import('./community-reels').then((module) => module.CommunityReelPlayer),
-  { ssr: false },
-);
 
 export function Editorial() {
   const { t: translate } = useTranslation('common');
@@ -119,21 +108,7 @@ export function Editorial() {
           </main>
         </BrandGroup.Provider>
       </BrandNavigation.Provider>
-      {modal.startsWith('reel:') ? (
-        <CommunityReelPlayer
-          key={modal}
-          id={modal.slice('reel:'.length)}
-          onClose={() => setModal('')}
-        />
-      ) : modal.startsWith('sizes:') ? (
-        <CollectionSelection
-          footwear={modal === 'sizes:footwear'}
-          onClose={() => setModal('')}
-          onConsult={(lines) => setModal('inquire:' + lines.join(', '))}
-        />
-      ) : (
-        modal && <LazyInquiry key={modal} intent={modal} onClose={() => setModal('')} />
-      )}
+      <StoreOverlays intent={modal} onChange={setModal} />
     </>
   );
 }

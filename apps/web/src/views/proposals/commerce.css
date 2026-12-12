@@ -1,0 +1,227 @@
+.direction .store {
+  --brand-font: var(--body);
+  --display-width: 100%;
+  font-family: var(--body);
+}
+.direction .store-bar {
+  background: var(--paper);
+  color: var(--ink);
+  border-bottom: 1px solid var(--co-line);
+}
+.direction .store-bar .wordmark {
+  font:
+    32px 'Bebas Neue',
+    Impact,
+    sans-serif;
+}
+.direction .store-back {
+  font: 600 0.9rem var(--body);
+  text-transform: none;
+}
+.direction .store .cart-link {
+  border-radius: var(--radius);
+  background: var(--primary);
+  color: var(--on-primary);
+}
+.direction .catalog-hero {
+  background: var(--tint);
+  color: var(--ink);
+}
+.direction .catalog-hero h1,
+.direction .checkout h1,
+.direction .checkout h2,
+.direction .filters-title {
+  font-family: var(--heading);
+  font-stretch: normal;
+  text-transform: none;
+  letter-spacing: -0.05em;
+}
+.direction .catalog-hero h1 {
+  font-size: clamp(32px, 4.6vw, 76px);
+  font-weight: 650;
+  max-width: 64%;
+}
+.direction .catalog-cover {
+  width: 40%;
+}
+.direction .product-grid .product h2 {
+  font-family: var(--heading);
+  text-transform: none;
+  font-stretch: normal;
+}
+.direction .product-photo {
+  border-radius: var(--radius);
+}
+.direction .store .primary,
+.direction .inquiry-sheet .primary {
+  background: var(--primary);
+  color: var(--on-primary);
+  border-radius: var(--radius);
+}
+.direction .store [data-press] {
+  box-shadow: none;
+}
+.direction .store [data-press]:hover {
+  outline: 1px solid currentColor;
+  outline-offset: -4px;
+}
+.direction .inquiry-sheet :is(h2, h3),
+.direction .inquiry-rail strong {
+  font-family: var(--heading);
+  font-stretch: normal;
+  letter-spacing: -0.04em;
+}
+.direction .inquiry-sheet {
+  font-family: var(--body);
+}
+.direction .inquiry-bar,
+.direction .inquiry-rail {
+  background: var(--primary);
+  color: var(--on-primary);
+}
+.direction .inquiry-sheet :is(input, select, textarea, .primary, .secondary) {
+  border-radius: min(var(--radius), 14px);
+}
+.direction .inquiry-sheet .secondary {
+  color: var(--ink);
+  background: var(--paper);
+}
+.direction:is(
+    [data-design='brutalist'],
+    [data-design='ecommerce'],
+    [data-design='minimalist'],
+    [data-design='wholesale']
+  )
+  .catalog-cover {
+  display: none;
+}
+[data-design='brutalist'] .catalog-hero {
+  background: var(--paper);
+  border-bottom: 3px solid currentColor;
+}
+[data-design='brutalist'] .catalog-hero h1 {
+  text-transform: uppercase;
+  font-weight: 900;
+}
+[data-design='brutalist'] .catalog-hero:after {
+  content: '[04]';
+  font-weight: 900;
+  color: var(--accent-text);
+  font-size: clamp(32px, 4vw, 64px);
+  position: absolute;
+  inset: 30% var(--gutter) auto auto;
+}
+[data-design='brutalist'] .product {
+  border: 2px solid var(--ink);
+  padding: 10px;
+}
+.direction:is([data-design='minimalist'], [data-design='lookbook']) .catalog-hero h1 {
+  font-style: italic;
+  font-weight: 450;
+}
+[data-design='minimalist'] .catalog-hero {
+  background: var(--paper);
+}
+[data-design='modern'] .store-bar,
+[data-design='wholesale'] .store-bar {
+  background: #111;
+  color: white;
+}
+[data-design='lookbook'] .catalog-hero {
+  background: #111;
+  color: white;
+}
+[data-design='in-store'] .store-bar {
+  background: var(--outlet-red);
+  color: white;
+}
+[data-design='in-store'] .store-bar .cart-link {
+  background: white;
+  color: #111;
+}
+[data-design='in-store'] .product-photo {
+  border-radius: clamp(16px, 3vw, 55px);
+}
+@media (min-width: 801px) {
+  [data-design='wholesale'] .store .product-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  [data-design='wholesale'] .store .product {
+    display: grid;
+    grid-template-columns: 100px minmax(115px, 1fr) 1fr 1fr minmax(200px, 1.3fr);
+    gap: 6px 16px;
+    align-items: center;
+    background: var(--tint);
+    padding: 10px 16px;
+    border: 0;
+  }
+  [data-design='wholesale'] .store .product-photo {
+    grid-column: 1;
+    grid-row: 1/4;
+    height: 100px;
+    aspect-ratio: auto;
+  }
+  [data-design='wholesale'] .product-meta {
+    grid-column: 2;
+    grid-row: 1;
+  }
+  [data-design='wholesale'] .product h2 {
+    grid-column: 2;
+    grid-row: 2;
+    font-size: 24px;
+  }
+  [data-design='wholesale'] .product .variants {
+    grid-column: 3;
+    grid-row: 1/3;
+  }
+  [data-design='wholesale'] .product .price {
+    grid-column: 4;
+    grid-row: 1/3;
+  }
+  [data-design='wholesale'] .product .card-actions {
+    grid-column: 5;
+    grid-row: 1/3;
+    display: flex;
+    flex-wrap: wrap;
+  }
+  [data-design='wholesale'] .product .feedback {
+    grid-column: 2/-1;
+  }
+}
+[data-design='brutalist'] .inquiry-sheet {
+  outline: 3px solid var(--ink);
+  outline-offset: -3px;
+}
+[data-design='brutalist'] .inquiry-rail {
+  border-right: 5px solid var(--outlet-red);
+}
+[data-design='lookbook'] .inquiry-sheet,
+[data-design='in-store'] .inquiry-sheet {
+  background: #fbfaf7;
+  color: #131315;
+}
+[data-design='wholesale'] .inquiry-rail {
+  border-right: 9px solid var(--outlet-red);
+}
+[data-design='wholesale'] .inquiry-rail:after {
+  content: '';
+  width: 60px;
+  height: 16px;
+  margin-top: 10px;
+  display: block;
+  background: repeating-linear-gradient(90deg, currentColor 0 2px, transparent 2px 4px);
+}
+[data-design='modern'] .inquiry-sheet {
+  border-radius: 18px;
+}
+.direction .inquiry-rail .rail-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+[data-theme='dark'] .direction .inquiry-content {
+  color: var(--co-ink);
+  background: var(--co-base);
+}

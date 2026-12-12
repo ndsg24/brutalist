@@ -240,7 +240,8 @@
     "yourDetails": "Seus dados",
     "yourMessage": "Sua mensagem",
     "yourName": "Seu nome",
-    "yourOrder": "Seu pedido"
+    "yourOrder": "Seu pedido",
+    "black": "Preto"
   },
   "artwork": {
     "formPages": "Páginas do formulário",
@@ -366,5 +367,105 @@
   },
   "loading": {
     "status": "Carregando"
+  },
+  "directions": {
+    "gallery": "Propostas de design",
+    "maximalist": "Maximalista",
+    "appearance": "Alterar aparência",
+    "viewCollection": "Ver a coleção",
+    "hours": "Horário da loja",
+    "list": "Minha lista",
+    "quantity": "Unidades por modelo",
+    "brandHint": "Escolha uma marca para consultar o estoque.",
+    "assistant": "Prepare sua consulta",
+    "intent": "Do que você precisa?",
+    "ready": "Pronto para consultar?",
+    "selection": "Seleção",
+    "supply": "Atacado",
+    "wholesaleGoods": "Roupas e calçados",
+    "lookIndex": "Índice",
+    "modernLead": "Para você ou sua loja.",
+    "stockHelp": "Informe marca, produto e quantidade.",
+    "warehouseGuide": "Guia de envio",
+    "openCart": "Ver carrinho",
+    "fashionCredit": "Créditos",
+    "brands": "Marcas",
+    "community": "Comunidade",
+    "brutalist": {
+      "name": "Brutalista",
+      "first": "Compre",
+      "last": "por lote.",
+      "catalog": "Catálogo",
+      "brands": "As 16 marcas",
+      "collections": "Selecione uma linha",
+      "story": "A origem.",
+      "suppliers": "Venda seu lote."
+    },
+    "ecommerce": {
+      "name": "Ecommerce",
+      "first": "Monte sua",
+      "last": "seleção.",
+      "catalog": "Todos os produtos",
+      "brands": "Compre por marca",
+      "collections": "Explore o catálogo",
+      "story": "Nossa história",
+      "suppliers": "Tem estoque para vender?"
+    },
+    "minimalist": {
+      "name": "Minimalista",
+      "first": "Roupas e calçados",
+      "last": "por atacado.",
+      "catalog": "A seleção",
+      "brands": "A seleção",
+      "collections": "Para sua loja",
+      "story": "De casa",
+      "suppliers": "Para marcas"
+    },
+    "modern": {
+      "name": "Moderna",
+      "first": "Entre em",
+      "last": "movimento.",
+      "catalog": "Monte sua seleção",
+      "brands": "Marcas em foco.",
+      "collections": "Escolha sua linha",
+      "story": "Tudo começou em casa",
+      "suppliers": "Venda seu estoque"
+    },
+    "lookbook": {
+      "name": "Lookbook",
+      "first": "Escolha",
+      "last": "o look.",
+      "catalog": "Compre o look",
+      "brands": "Créditos do look",
+      "collections": "Compre por peça",
+      "story": "De casa à loja",
+      "suppliers": "Marcas convidadas"
+    },
+    "wholesale": {
+      "name": "Atacado",
+      "first": "Abasteça",
+      "last": "sua loja.",
+      "catalog": "Catálogo de atacado",
+      "brands": "Marcas no atacado",
+      "collections": "Escolha seus produtos",
+      "story": "Primeiro envio",
+      "suppliers": "Ofereça seu lote"
+    },
+    "in-store": {
+      "name": "Na loja",
+      "first": "Nos vemos",
+      "last": "em Conce.",
+      "catalog": "Para retirar na loja",
+      "brands": "Passeie pelas marcas",
+      "collections": "O que você procura?",
+      "story": "Como começamos",
+      "suppliers": "Tem excedentes?"
+    },
+    "search": "Buscar produtos",
+    "indexDetails": [
+      "Modelo + tamanhos + pares",
+      "Tipo + tamanhos + unidades",
+      "Linha + tamanhos + unidades"
+    ]
   }
 }

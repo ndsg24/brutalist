@@ -1,14 +1,18 @@
+import { designPath, designSections, type DesignId } from '@/shared/designs/registry';
 import { requestLanguage } from '@/shared/i18n/request-language';
 import { documentLanguages, loadDictionary } from '@/shared/i18n/resources';
 import { languageRoot } from '@/shared/i18n/static-language';
-import { localizedUrl, siteOrigin } from '@/shared/seo/site';
+import { siteOrigin } from '@/shared/seo/site';
 
-export async function StoreStructuredData() {
+export async function StoreStructuredData({ design }: { design?: DesignId }) {
   const language = await requestLanguage();
   const { common, artwork } = await loadDictionary(language);
   const origin = siteOrigin();
   const storeId = (origin ?? languageRoot('es')) + '/#store';
-  const pageUrl = origin ? localizedUrl(origin, 'home', language) : languageRoot(language) + '/';
+  const path = design ? designPath(design) + '/' : '/';
+  const pageUrl = origin
+    ? new URL(path + (language === 'es' ? '' : '?lang=' + language), origin).href
+    : languageRoot(language) + path;
   const questions = [
     [artwork.minimumQuestion, artwork.minimumAnswer],
     [artwork.sizesQuestion, artwork.sizesAnswer],
@@ -52,17 +56,21 @@ export async function StoreStructuredData() {
           'https://facebook.com/conceoutlet',
         ],
       },
-      {
-        '@type': 'FAQPage',
-        '@id': pageUrl + '#questions',
-        inLanguage: documentLanguages[language],
-        about: { '@id': storeId },
-        mainEntity: questions.map(([name, text]) => ({
-          '@type': 'Question',
-          name,
-          acceptedAnswer: { '@type': 'Answer', text },
-        })),
-      },
+      ...(!design || designSections[design].includes('questions')
+        ? [
+            {
+              '@type': 'FAQPage',
+              '@id': pageUrl + '#questions',
+              inLanguage: documentLanguages[language],
+              about: { '@id': storeId },
+              mainEntity: questions.map(([name, text]) => ({
+                '@type': 'Question',
+                name,
+                acceptedAnswer: { '@type': 'Answer', text },
+              })),
+            },
+          ]
+        : []),
     ],
   };
 
