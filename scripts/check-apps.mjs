@@ -44,4 +44,4 @@ for (const owner of owners) {
   }
 }
 
-console.log('All eight applications and the shared storefront respect workspace boundaries.');
+console.log('Applications and shared packages respect workspace boundaries.');

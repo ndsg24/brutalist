@@ -28,7 +28,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        app: [maximalist, brutalist, ecommerce, minimalist, modern, lookbook, wholesale, in-store]
+        app: [brutalist]
     steps:
       - uses: actions/checkout@v6
       - uses: actions/setup-node@v6
@@ -58,7 +58,7 @@ jobs:
         with:
           pattern: storefront-*
           path: .pages-build/downloads
-      - name: Assemble eight independent exports
+      - name: Assemble storefront exports
         run: |
           mkdir -p .pages-build/exports
           for artifact in .pages-build/downloads/storefront-*; do
@@ -71,7 +71,7 @@ jobs:
       - uses: actions/upload-pages-artifact@v4
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         with:
-          path: .pages-build/host/conceoutlet
+          path: .pages-build/host/${{ github.event.repository.name }}
   deploy:
     if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
     needs: verify
