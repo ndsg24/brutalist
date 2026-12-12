@@ -1,10 +1,8 @@
 import path from 'node:path';
-import { fileURLToPath } from 'node:url';
+import { root } from '../workspaces/apps.mjs';
 
 export const projectPath = '/conceoutlet';
 
-export const webRoot = fileURLToPath(new URL('../../apps/web/', import.meta.url));
-
-export const buildRoot = path.join(webRoot, '.pages-build');
+export const buildRoot = path.join(root, '.pages-build');
 
 export const siteRoot = path.join(buildRoot, 'host', projectPath.slice(1));

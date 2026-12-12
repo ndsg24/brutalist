@@ -1,6 +1,6 @@
 import previewPaths from '../docs/preview-paths.json' with { type: 'json' };
 import expected from '../tests/fixtures/storefront.es.json' with { type: 'json' };
-import publicLinks from '../apps/web/src/shared/locales/public-links.json' with { type: 'json' };
+import publicLinks from '../packages/storefront/src/shared/locales/public-links.json' with { type: 'json' };
 import { chromium } from '@playwright/test';
 import { mkdir } from 'node:fs/promises';
 

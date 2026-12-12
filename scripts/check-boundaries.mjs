@@ -2,7 +2,7 @@ import { readFileSync, readdirSync, statSync } from 'node:fs';
 import path from 'node:path';
 
 const root = process.cwd();
-const src = path.join(root, 'apps/web/src');
+const src = path.join(root, 'packages/storefront/src');
 const levels = ['shared', 'entities', 'features', 'widgets', 'views'];
 
 function listTypeScriptFiles(directory) {
@@ -21,12 +21,16 @@ const errors = [];
 
 const sourceFiles = [
   ...listTypeScriptFiles(src),
+  ...listTypeScriptFiles(path.join(root, 'apps/maximalist/src')),
   ...listTypeScriptFiles(path.join(root, 'packages/commerce/src')),
 ];
 
 for (const file of sourceFiles) {
   const isCommerceCore = file.includes('/packages/commerce/');
-  const [layer, slice] = path.relative(src, file).split(path.sep);
+  const base = file.includes('/apps/maximalist/src/')
+    ? path.join(root, 'apps/maximalist/src')
+    : src;
+  const [layer, slice] = path.relative(base, file).split(path.sep);
 
   const imports = readFileSync(file, 'utf8').matchAll(/\bfrom\s+['"]([^'"]+)['"]/g);
 
@@ -39,13 +43,17 @@ for (const file of sourceFiles) {
       continue;
     }
 
-    const relative = dependency.startsWith('@/')
-      ? dependency.slice(2)
+    const relative = dependency.startsWith('@conce/storefront/')
+      ? dependency.slice('@conce/storefront/'.length)
       : dependency.startsWith('.')
-        ? path.relative(src, path.resolve(path.dirname(file), dependency))
+        ? path.relative(base, path.resolve(path.dirname(file), dependency))
         : null;
 
     if (relative === null) {
+      continue;
+    }
+
+    if (layer === 'runtime') {
       continue;
     }
 

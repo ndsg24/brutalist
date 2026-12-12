@@ -1,0 +1,9 @@
+.direction {
+  --wide-gutter: max(5vw, calc((100vw - 2440px) / 2));
+}
+.wide-index {
+  display: block;
+}
+.proposal-hero {
+  min-height: max(540px, calc(100svh - var(--header-height)));
+}

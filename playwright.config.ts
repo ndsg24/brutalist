@@ -26,7 +26,7 @@ export default defineConfig({
     { name: 'responsive', testMatch: '**/responsive.spec.ts' },
   ],
   webServer: {
-    command: 'npm run dev -w @conce/web -- --hostname 127.0.0.1 --port 3100 --webpack',
+    command: 'npm run dev -w @conce/maximalist -- --hostname 127.0.0.1 --port 3100 --webpack',
     url: baseURL,
     reuseExistingServer: !process.env.CI,
   },

@@ -1,6 +1,6 @@
 import { expect, test } from '@playwright/test';
 import copy from './fixtures/localized-inquiries.json';
-import links from '../apps/web/src/shared/locales/public-links.json';
+import links from '../packages/storefront/src/shared/locales/public-links.json';
 
 for (const language of ['en', 'pt'] as const) {
   test(`validates the wholesale form and keeps the selected language in the shop (${language})`, async ({

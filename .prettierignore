@@ -2,7 +2,7 @@ node_modules
 .next
 package-lock.json
 docs/previews
-apps/web/public
+packages/storefront/public
 test-results
 playwright-report
 .husky/_
@@ -10,4 +10,4 @@ playwright-report
 **/AGENTS.md
 *.tsbuildinfo
 docs/comparaciones
-apps/web/.pages-build/
+.pages-build/

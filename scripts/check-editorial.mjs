@@ -1,4 +1,4 @@
-import links from '../apps/web/src/shared/locales/public-links.json' with { type: 'json' };
+import links from '../packages/storefront/src/shared/locales/public-links.json' with { type: 'json' };
 import previewPaths from '../docs/preview-paths.json' with { type: 'json' };
 import expected from '../tests/fixtures/storefront.es.json' with { type: 'json' };
 import { chromium, webkit } from '@playwright/test';

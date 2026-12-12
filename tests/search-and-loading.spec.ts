@@ -1,6 +1,6 @@
 import { expect, test } from '@playwright/test';
 
-import publicLinks from '../apps/web/src/shared/locales/public-links.json';
+import publicLinks from '../packages/storefront/src/shared/locales/public-links.json';
 import copy from './fixtures/localized-inquiries.json';
 
 test.describe('Server-rendered storefront', () => {

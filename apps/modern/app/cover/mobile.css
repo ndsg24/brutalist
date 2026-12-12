@@ -1,0 +1,8 @@
+.orbit-cover > .cover-photo {
+  position: static;
+  width: 100%;
+  height: clamp(200px, 44svh, 430px);
+}
+.orbit-cover > .cover-photo {
+  order: -1;
+}

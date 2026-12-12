@@ -1,5 +1,5 @@
 import expected from './fixtures/storefront.es.json';
-import publicLinks from '../apps/web/src/shared/locales/public-links.json';
+import publicLinks from '../packages/storefront/src/shared/locales/public-links.json';
 import { expect, test, type Locator } from '@playwright/test';
 
 const screens = [

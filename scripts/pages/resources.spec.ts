@@ -3,7 +3,7 @@ import path from 'node:path';
 import { expect, test } from '@playwright/test';
 
 const prefix = '/conceoutlet/';
-const site = path.resolve('apps/web/.pages-build/host/conceoutlet');
+const site = path.resolve('.pages-build/host/conceoutlet');
 
 test('serves all exported pages, linked files, responsive image candidates and CSS assets', async ({
   page,

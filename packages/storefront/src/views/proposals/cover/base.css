@@ -1,0 +1,105 @@
+.proposal-hero {
+  min-height: calc(100svh - var(--header-height));
+  position: relative;
+  display: grid;
+  align-items: stretch;
+  isolation: isolate;
+}
+.proposal-hero figure {
+  margin: 0;
+}
+.cover-photo,
+.collection-index img {
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  object-fit: cover;
+}
+.proposal-hero h1 {
+  font: 650 clamp(54px, 6.6vw, 104px)/0.98 var(--heading);
+  letter-spacing: -0.065em;
+  overflow-wrap: break-word;
+}
+.proposal-hero h1 em {
+  font-style: normal;
+  display: block;
+}
+.proposal-hero p {
+  font-size: clamp(15px, 1.45vw, 20px);
+  line-height: 1.45;
+  max-width: 36ch;
+}
+.cover-copy {
+  padding: clamp(24px, 5vw, 80px);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: clamp(18px, 2.6vh, 32px);
+}
+.wide-index {
+  display: none;
+}
+.collection-index {
+  width: 100%;
+}
+.collection-index button {
+  display: flex;
+  text-align: left;
+  align-items: center;
+  width: 100%;
+  gap: 16px;
+  color: inherit;
+  min-width: 0;
+}
+.collection-index img {
+  width: 66px;
+  height: 66px;
+}
+.collection-index span {
+  display: grid;
+  gap: 5px;
+}
+.collection-index strong {
+  font-size: 1.1rem;
+}
+.collection-index em {
+  font-size: 12px;
+  font-style: normal;
+}
+.collection-index button:is(:hover, :focus-visible) strong {
+  text-decoration: underline;
+}
+.visit-map {
+  position: relative;
+  display: block;
+  isolation: isolate;
+  min-height: 230px;
+  overflow: clip;
+  color: white;
+}
+.visit-map svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+}
+.visit-map span {
+  position: absolute;
+  left: 18%;
+  top: 48%;
+  background: var(--outlet-red);
+  color: white;
+  padding: 8px 16px;
+  font-weight: 800;
+  transform: rotate(-5deg);
+}
+.visit-map small {
+  position: absolute;
+  right: 16px;
+  bottom: 16px;
+  padding: 8px 12px;
+  background: white;
+  color: #111;
+}

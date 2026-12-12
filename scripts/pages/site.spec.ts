@@ -1,9 +1,9 @@
 import { expect, test as base } from '@playwright/test';
 
-import links from '../../apps/web/src/shared/locales/public-links.json';
-import es from '../../apps/web/src/shared/locales/es.json';
-import en from '../../apps/web/src/shared/locales/en.json';
-import pt from '../../apps/web/src/shared/locales/pt.json';
+import links from '../../packages/storefront/src/shared/locales/public-links.json';
+import es from '../../packages/storefront/src/shared/locales/es.json';
+import en from '../../packages/storefront/src/shared/locales/en.json';
+import pt from '../../packages/storefront/src/shared/locales/pt.json';
 
 const locales = [
   { path: '/conceoutlet/', code: 'es', lang: 'es-CL', copy: es },

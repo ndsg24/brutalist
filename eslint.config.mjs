@@ -6,9 +6,12 @@ import prettier from 'eslint-config-prettier/flat';
 export default defineConfig([
   ...nextVitals,
   ...nextTypeScript,
-  { settings: { next: { rootDir: 'apps/web/' } } },
+  { settings: { next: { rootDir: 'apps/*/' } } },
   {
-    files: ['apps/web/src/widgets/editorial/art/**/*.tsx', 'apps/web/src/views/shop/**/*.tsx'],
+    files: [
+      'apps/maximalist/src/widgets/editorial/art/**/*.tsx',
+      'packages/storefront/src/views/shop/**/*.tsx',
+    ],
     rules: { '@next/next/no-img-element': 'off' },
   },
   prettier,

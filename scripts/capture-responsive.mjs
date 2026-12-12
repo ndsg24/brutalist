@@ -1,5 +1,5 @@
 import previewPaths from '../docs/preview-paths.json' with { type: 'json' };
-import publicLinks from '../apps/web/src/shared/locales/public-links.json' with { type: 'json' };
+import publicLinks from '../packages/storefront/src/shared/locales/public-links.json' with { type: 'json' };
 import { mkdir } from 'node:fs/promises';
 import { chromium } from '@playwright/test';
 

@@ -1,8 +1,12 @@
 import { test, expect } from '@playwright/test';
-import { designIds, designPath, storefrontLinks } from '../../apps/web/src/shared/designs/registry';
-import es from '../../apps/web/src/shared/locales/es.json';
-import en from '../../apps/web/src/shared/locales/en.json';
-import pt from '../../apps/web/src/shared/locales/pt.json';
+import {
+  designIds,
+  designPath,
+  storefrontLinks,
+} from '../../packages/storefront/src/shared/designs/registry';
+import es from '../../packages/storefront/src/shared/locales/es.json';
+import en from '../../packages/storefront/src/shared/locales/en.json';
+import pt from '../../packages/storefront/src/shared/locales/pt.json';
 
 const locales = [
   { prefix: '/conceoutlet', lang: 'es-CL', copy: es },
@@ -18,10 +22,23 @@ test.describe('proposal routes without JavaScript', () => {
         const urls = storefrontLinks(design);
         const response = await page.goto(locale.prefix + urls.home + '/');
         expect(response?.ok()).toBeTruthy();
+        const runtime = locale.prefix + urls.home + '/_next/';
+        const scripts = await page
+          .locator('script[src]')
+          .evaluateAll((nodes) =>
+            nodes.map((script) => new URL((script as HTMLScriptElement).src).pathname),
+          );
+        expect(scripts.length).toBeGreaterThan(0);
+        expect(scripts.every((file) => file.startsWith(runtime))).toBe(true);
+        await expect(
+          page.locator('.proposal-footer a[href="' + locale.prefix + '/designs/"]'),
+        ).toHaveCount(1);
         await expect(page.locator('html')).toHaveAttribute('lang', locale.lang);
         await expect(page.locator('h1')).toContainText(locale.copy.directions[design].first);
         expect(
-          await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1),
+          await page.evaluate(
+            () => document.documentElement.scrollWidth <= document.documentElement.clientWidth + 1,
+          ),
         ).toBe(true);
         const catalog = page
           .locator('main a[href="' + locale.prefix + urls.catalog + '/"]:visible')

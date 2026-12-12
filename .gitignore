@@ -6,5 +6,5 @@ node_modules/
 .DS_Store
 playwright-report/
 test-results/
-apps/web/.pages-build/
-apps/web/next-env.d.ts
+.pages-build/
+apps/*/next-env.d.ts

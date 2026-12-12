@@ -1,142 +1,72 @@
-import { spawnSync } from 'node:child_process';
-import { cp, mkdir, mkdtemp, readFile, readdir, rename, rm, writeFile } from 'node:fs/promises';
+import { cp, mkdir, mkdtemp, rename, rm, writeFile } from 'node:fs/promises';
 import path from 'node:path';
-import { fileURLToPath } from 'node:url';
+import names from '../../packages/storefront/src/shared/locales/language-names.json' with { type: 'json' };
+import { apps, root } from '../workspaces/apps.mjs';
+import { buildRoot, siteRoot } from './project.mjs';
+import { exportApp } from './export-app.mjs';
 
-import names from '../../apps/web/src/shared/locales/language-names.json' with { type: 'json' };
-import links from '../../apps/web/src/shared/locales/public-links.json' with { type: 'json' };
-
-import { projectPath as base, webRoot as web, buildRoot, siteRoot } from './project.mjs';
-
-const next = fileURLToPath(import.meta.resolve('next/dist/bin/next'));
+const [command, app] = process.argv.slice(2);
+const exportsRoot = path.join(buildRoot, 'exports');
 await mkdir(buildRoot, { recursive: true });
-const temporary = await mkdtemp(path.join(buildRoot, 'export-'));
-const project = path.join(temporary, 'project');
-const output = path.join(temporary, 'site');
+const temporary = await mkdtemp(path.join(buildRoot, 'release-'));
 
-async function writeProject(file, content) {
-  const target = path.join(project, file);
+async function publishDirectory(source, target) {
   await mkdir(path.dirname(target), { recursive: true });
-  await writeFile(target, content);
+  await rm(target, { recursive: true, force: true });
+  await rename(source, target);
 }
 
-// Copy source before compiling so both the server HTML and hydrated bundles use
-// the same project-relative URLs, including CSS backgrounds and picture srcsets.
-async function prepareSources() {
-  await mkdir(path.join(project, 'app'), { recursive: true });
-  await cp(path.join(web, 'src'), path.join(project, 'src'), { recursive: true });
+async function assemble(directory) {
+  const site = path.join(temporary, 'site');
 
-  for (const file of [
-    'layout.tsx',
-    'globals.css',
-    'page.tsx',
-    'store-structured-data.tsx',
-    'route-feedback.tsx',
-    'shop.css',
-  ]) {
-    await cp(path.join(web, 'app', file), path.join(project, 'app', file));
+  for (const name of apps) {
+    await cp(path.join(directory, name), site, { recursive: true });
   }
 
-  for (const file of ['tsconfig.json', 'package.json', 'instrumentation-client.ts']) {
-    await cp(path.join(web, file), path.join(project, file));
-  }
+  const shared = path.join(root, 'packages/storefront');
+  await cp(path.join(shared, 'public'), site, { recursive: true });
+  await mkdir(path.join(site, 'dictionaries'), { recursive: true });
 
-  await cp(path.join(web, 'app/designs'), path.join(project, 'app/designs'), { recursive: true });
-
-  const publicLinks = { ...links };
-  const catalogPath = 'app' + links.routes.catalog;
-
-  for (const category of ['', 'clothing', 'footwear']) {
-    const route = category ? catalogPath + '/' + category : catalogPath;
-
-    if (category) {
-      publicLinks[category + 'Catalog'] = links.routes.catalog + '/' + category + '/';
-    }
-
-    await writeProject(
-      route + '/page.tsx',
-      [
-        category ? "import '../../shop.css';" : "import '../shop.css';",
-        "import { CatalogPage } from '@/views/shop/catalog-page';",
-        "import { publicMetadata } from '@/shared/seo/page-metadata';",
-        "export const generateMetadata = () => publicMetadata('catalog');",
-        'export default function Page() { return <CatalogPage category=' +
-          JSON.stringify(category) +
-          ' />; }',
-      ].join('\n'),
+  for (const language of Object.keys(names)) {
+    await cp(
+      path.join(shared, 'src/shared/locales', language + '.json'),
+      path.join(site, 'dictionaries', language + '.json'),
     );
   }
 
-  await writeProject('src/shared/locales/public-links.json', JSON.stringify(publicLinks));
-
-  for (const page of ['cart', 'delivery', 'payment']) {
-    await writeProject(
-      'app' + links.routes[page] + '/page.tsx',
-      await readFile(path.join(web, 'app', page, 'page.tsx'), 'utf8'),
-    );
-  }
-
-  for (const folder of ['src', 'app']) {
-    const root = path.join(project, folder);
-
-    for (const file of await readdir(root, { recursive: true })) {
-      if (!/\.(?:tsx?|css|json)$/.test(file)) {
-        continue;
-      }
-
-      const target = path.join(root, file);
-      const source = await readFile(target, 'utf8');
-      const scoped = source.replaceAll(/(?<=['"`(\s])\/design\//g, base + '/design/');
-
-      if (scoped !== source) {
-        await writeFile(target, scoped);
-      }
-    }
-  }
-
-  await cp(new URL('./next.config.mjs', import.meta.url), path.join(project, 'next.config.mjs'));
+  await writeFile(path.join(site, '.nojekyll'), '');
+  await publishDirectory(site, siteRoot);
+  console.log('Pages artifact: ' + siteRoot);
 }
 
 try {
-  await prepareSources();
+  if (command === '--app' && apps.includes(app)) {
+    const output = path.join(temporary, app);
+    await exportApp(app, output);
+    await publishDirectory(output, path.join(exportsRoot, app));
+  } else if (command === '--assemble' && !app) {
+    await assemble(exportsRoot);
+  } else if (command === undefined) {
+    const results = await Promise.allSettled(
+      [0, 1].map(async (worker) => {
+        for (const name of apps.filter((_, i) => i % 2 === worker)) {
+          await exportApp(name, path.join(temporary, name));
+        }
+      }),
+    );
 
-  for (const language of Object.keys(names)) {
-    // A locale-specific Next basePath keeps native links, prefetches, lazy chunks
-    // and client-side navigation in the same language, even on a direct reload.
-    const localePath = language === 'es' ? '' : '/' + language;
-    const build = spawnSync(process.execPath, [next, 'build', '--webpack'], {
-      cwd: project,
-      stdio: 'inherit',
-      env: {
-        ...process.env,
-        SITE_URL: '',
-        NEXT_PUBLIC_PAGES_BASE: base,
-        PAGES_LANGUAGE: language,
-        PAGES_ROUTE_BASE: base + localePath,
-        NEXT_TELEMETRY_DISABLED: '1',
-      },
-    });
-
-    if (build.status !== 0) {
-      throw new Error('Pages build failed for ' + language, { cause: build.error });
+    for (const result of results) {
+      if (result.status === 'rejected') {
+        throw result.reason;
+      }
     }
 
-    await cp(path.join(project, 'out'), path.join(output, localePath.slice(1)), {
-      recursive: true,
-    });
-    await mkdir(path.join(output, 'dictionaries'), { recursive: true });
-    await cp(
-      path.join(web, 'src/shared/locales', language + '.json'),
-      path.join(output, 'dictionaries', language + '.json'),
+    await assemble(temporary);
+  } else {
+    throw new Error(
+      'Use --app <workspace>, --assemble, or no arguments to export all applications.',
     );
   }
-
-  await cp(path.join(web, 'public'), output, { recursive: true });
-  await writeFile(path.join(output, '.nojekyll'), '');
-  await mkdir(path.dirname(siteRoot), { recursive: true });
-  await rm(siteRoot, { recursive: true, force: true });
-  await rename(output, siteRoot);
-  console.log('Pages artifact: ' + siteRoot);
 } finally {
   await rm(temporary, { recursive: true, force: true });
 }

@@ -1,0 +1,27 @@
+{
+  "name": "@conce/storefront",
+  "version": "1.0.0",
+  "private": true,
+  "exports": {
+    "./*": "./src/*"
+  },
+  "dependencies": {
+    "@conce/commerce": "*",
+    "@fontsource-variable/bodoni-moda": "^5.3.1",
+    "@fontsource-variable/inter": "^5.3.1",
+    "@fontsource-variable/roboto-flex": "^5.3.2",
+    "@fontsource/bebas-neue": "^5.3.1",
+    "@fontsource/ibm-plex-mono": "^5.3.2",
+    "@hookform/resolvers": "^7.0.13",
+    "framer-motion": "^15.0.2",
+    "gsap": "^3.15.1",
+    "i18next": "^27.2.12",
+    "next": "16.5.1",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "react-hook-form": "^7.93.0",
+    "react-i18next": "^18.0.3",
+    "three": "^0.187.0",
+    "zod": "^4.6.7"
+  }
+}

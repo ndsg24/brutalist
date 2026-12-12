@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Split the eight designs into independently runnable and buildable Next.js workspaces. Keep all published multilingual storefront and catalog URLs, with a separate Next.js runtime for each design.
+
 ### Storefront
 
 - Added a proposal gallery and seven storefront directions from Figma. Each has a responsive landing, localized catalog and category URLs, shared cart and checkout, and inquiry dialogs. The original maximalist demo keeps its existing URL.

@@ -1,5 +1,5 @@
 import expected from './fixtures/storefront.es.json';
-import publicLinks from '../apps/web/src/shared/locales/public-links.json';
+import publicLinks from '../packages/storefront/src/shared/locales/public-links.json';
 import { test, expect } from '@playwright/test';
 
 test('all twelve sections align and use the original photos', async ({ page }, info) => {

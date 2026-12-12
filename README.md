@@ -1,16 +1,17 @@
 # Conce Outlet · v1
 
-Ocho propuestas de Conce Outlet comparten este monorepo de Next.js. La [galería de propuestas](https://ndsg24.github.io/conceoutlet/designs/) enlaza las ocho experiencias. Maximalista conserva la [portada original](https://ndsg24.github.io/conceoutlet/). Las otras siete viven bajo `/designs/{design}/`, con su catálogo, carrito, entrega y pago. Las rutas de inglés y portugués llevan `/en` y `/pt` antes de `/designs`.
+Cada propuesta de Conce Outlet tiene su propia aplicación Next.js en este monorepo. La [galería de propuestas](https://ndsg24.github.io/conceoutlet/designs/) enlaza las ocho experiencias. Maximalista conserva la [portada original](https://ndsg24.github.io/conceoutlet/). Las otras siete viven bajo `/designs/{design}/`, con su catálogo, carrito, entrega y pago. Las rutas de inglés y portugués llevan `/en` y `/pt` antes de `/designs`.
 
-| Propuesta   | Ruta de la demo                    |
-| ----------- | ---------------------------------- |
-| Brutalista  | `/conceoutlet/designs/brutalist/`  |
-| Ecommerce   | `/conceoutlet/designs/ecommerce/`  |
-| Minimalista | `/conceoutlet/designs/minimalist/` |
-| Moderna     | `/conceoutlet/designs/modern/`     |
-| Lookbook    | `/conceoutlet/designs/lookbook/`   |
-| Mayorista   | `/conceoutlet/designs/wholesale/`  |
-| En tienda   | `/conceoutlet/designs/in-store/`   |
+| Propuesta   | Workspace         | Ruta de la demo                    |
+| ----------- | ----------------- | ---------------------------------- |
+| Maximalista | `apps/maximalist` | `/conceoutlet/`                    |
+| Brutalista  | `apps/brutalist`  | `/conceoutlet/designs/brutalist/`  |
+| Ecommerce   | `apps/ecommerce`  | `/conceoutlet/designs/ecommerce/`  |
+| Minimalista | `apps/minimalist` | `/conceoutlet/designs/minimalist/` |
+| Moderna     | `apps/modern`     | `/conceoutlet/designs/modern/`     |
+| Lookbook    | `apps/lookbook`   | `/conceoutlet/designs/lookbook/`   |
+| Mayorista   | `apps/wholesale`  | `/conceoutlet/designs/wholesale/`  |
+| En tienda   | `apps/in-store`   | `/conceoutlet/designs/in-store/`   |
 
 Consulta el [historial de cambios](CHANGELOG.md) para ver qué incluye la demo.
 
@@ -23,7 +24,9 @@ npm ci
 npm run dev
 ```
 
-Abre [localhost:3000](http://localhost:3000). Para usar el mismo puerto de la revisión visual, ejecuta `npm run dev -w @conce/web -- --hostname 127.0.0.1 --port 3100`. Para producción local usa `npm run build` y luego `npm start`.
+Con `npm run dev`, abre la [galería local](http://localhost:3000/designs/). El comando inicia ocho servidores en puertos consecutivos y la Maximalista dirige cada enlace al servidor de su propuesta. Para usar el puerto 3100 como entrada, ejecuta `npm run dev -- --port 3100`.
+
+También puedes trabajar con una sola aplicación. Por ejemplo, `npm run dev -w @conce/brutalist -- --port 3200` abre la Brutalista desde la raíz de [localhost:3200](http://localhost:3200). Para compilarla y servirla por separado, usa `npm run build -w @conce/brutalist` y `npm run start -w @conce/brutalist -- --port 3200`. Los demás nombres de workspace siguen el nombre de su carpeta bajo `apps/`.
 
 ## Qué se puede probar
 
@@ -39,15 +42,15 @@ Las fichas de consulta rápida, pedido mayorista y proveedores admiten datos de 
 
 ## Estructura
 
-| Directorio                       | Responsabilidad                                                                                                                     |
-| -------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
-| `apps/web/app`                   | Rutas de Next, composición y estilos de aplicación.                                                                                 |
-| `apps/web/src/views/shop`        | Vistas de catálogo y checkout. En FSD, esta carpeta representa la capa de páginas y evita una colisión con el Pages Router de Next. |
-| `apps/web/src/widgets/editorial` | Portada, menú, secciones y composición del perchero. Los atributos `data-figma` permiten encontrar una capa en el archivo original. |
-| `apps/web/src/features`          | Consultas, preferencias de apariencia, persistencia de la selección y método de entrega.                                            |
-| `apps/web/src/entities/catalog`  | Adaptador de catálogo de muestra.                                                                                                   |
-| `apps/web/src/shared/ui`         | Diálogo nativo, control de foco y cierre con Escape.                                                                                |
-| `packages/commerce`              | Agregado inmutable `Cart`, productos y líneas por SKU/talla, cálculo de totales y puertos de almacenamiento y catálogo.             |
+| Directorio                                 | Responsabilidad                                                                                                                     |
+| ------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `apps/maximalist/app`                      | Rutas de Next, composición y estilos de aplicación.                                                                                 |
+| `packages/storefront/src/views/shop`       | Vistas de catálogo y checkout. En FSD, esta carpeta representa la capa de páginas y evita una colisión con el Pages Router de Next. |
+| `apps/maximalist/src/widgets/editorial`    | Portada, menú, secciones y composición del perchero. Los atributos `data-figma` permiten encontrar una capa en el archivo original. |
+| `packages/storefront/src/features`         | Consultas, preferencias de apariencia, persistencia de la selección y método de entrega.                                            |
+| `packages/storefront/src/entities/catalog` | Adaptador de catálogo de muestra.                                                                                                   |
+| `packages/storefront/src/shared/ui`        | Diálogo nativo, control de foco y cierre con Escape.                                                                                |
+| `packages/commerce`                        | Agregado inmutable `Cart`, productos y líneas por SKU/talla, cálculo de totales y puertos de almacenamiento y catálogo.             |
 
 El núcleo de comercio desconoce React, Next, HTTP y el navegador. El caso de uso de búsqueda recibe el puerto `CatalogRepository`. La web lo compone con `sampleCatalog`. La selección usa el puerto `SelectionStorage` y un adaptador de almacenamiento local. El dominio comprueba que el stock de un SKU no se supere al repartir unidades entre distintas tallas.
 
@@ -108,6 +111,6 @@ npm run test:pages
 npm run preview:pages
 ```
 
-Abre la [demo local](http://127.0.0.1:4173/conceoutlet/). El servidor sirve archivos estáticos y devuelve 404 para rutas inexistentes. El artefacto queda en `apps/web/.pages-build/host/conceoutlet/` y se genera a partir de los componentes, las traducciones y las imágenes de la landing.
+Abre la [demo local](http://127.0.0.1:4173/conceoutlet/). El servidor sirve archivos estáticos y devuelve 404 para rutas inexistentes. El artefacto queda en `.pages-build/host/conceoutlet/` y se genera a partir de los componentes, las traducciones y las imágenes de la landing.
 
-Para publicarla con esa ruta, usa un repositorio de proyecto llamado `conceoutlet` y selecciona **Settings → Pages → Build and deployment → Source → GitHub Actions**. Vincula el remoto de tu cuenta y sube `main`. El workflow verifica el monorepo, compila los tres idiomas y prueba el artefacto antes de publicarlo. Los pull requests hacia `main` ejecutan las verificaciones. También se puede volver a desplegar desde **Actions → Storefront demo → Run workflow**, seleccionando `main`. La URL pública tendrá la forma `https://<cuenta>.github.io/conceoutlet/`.
+Para publicarla con esa ruta, usa un repositorio de proyecto llamado `conceoutlet` y selecciona **Settings → Pages → Build and deployment → Source → GitHub Actions**. Vincula el remoto de tu cuenta y sube `main`. El workflow compila cada aplicación en un job independiente, exporta sus tres idiomas y prueba la combinación de los ocho artefactos antes de publicarla. Los pull requests hacia `main` ejecutan las verificaciones. También se puede volver a desplegar desde **Actions → Storefront demo → Run workflow**, seleccionando `main`. La URL pública tendrá la forma `https://<cuenta>.github.io/conceoutlet/`.

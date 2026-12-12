@@ -1,0 +1,18 @@
+.proposal-hero {
+  min-height: calc(100svh - var(--header-height));
+  display: flex;
+  flex-direction: column;
+}
+.proposal-hero h1 {
+  font-size: clamp(44px, 13vw, 70px);
+}
+.cover-copy {
+  padding: 26px var(--edge);
+  gap: 14px;
+  flex: 1;
+}
+.proposal-hero .cover-photo {
+  position: static;
+  width: 100%;
+  height: clamp(200px, 44svh, 430px);
+}
