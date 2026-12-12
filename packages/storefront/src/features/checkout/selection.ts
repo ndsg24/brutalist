@@ -1,11 +1,11 @@
 'use client';
 
 import { useSyncExternalStore } from 'react';
-import { Cart, type SelectionStorage, type CartItem, type Delivery } from '@conce/commerce';
-import { products } from '@conce/storefront/entities/catalog';
+import { Cart, type SelectionStorage, type CartItem, type Delivery } from '@shop/commerce';
+import { products } from '@shop/storefront/entities/catalog';
 
-const key = 'conce.cart.v1';
-const event = 'conce-selection';
+const key = 'brutalist.cart.v1';
+const event = 'brutalist-selection';
 
 const raw = () => {
   try {
@@ -60,7 +60,7 @@ export function useSelection() {
 
 const method = (): Delivery => {
   try {
-    return sessionStorage.getItem('conce.delivery') === 'delivery' ? 'delivery' : 'pickup';
+    return sessionStorage.getItem('brutalist.delivery') === 'delivery' ? 'delivery' : 'pickup';
   } catch {
     return 'pickup';
   }
@@ -70,7 +70,7 @@ export function useDelivery() {
   return [
     useSyncExternalStore(subscribe, method, () => 'pickup' as Delivery),
     (d: Delivery) => {
-      sessionStorage.setItem('conce.delivery', d);
+      sessionStorage.setItem('brutalist.delivery', d);
       window.dispatchEvent(new Event(event));
     },
   ] as const;

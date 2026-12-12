@@ -7,7 +7,7 @@ import {
   CatalogAction,
   CollectionIndex,
   type OpenAction,
-} from '@conce/storefront/shared/ui/molecules/proposal-cover';
+} from '@shop/storefront/shared/ui/molecules/proposal-cover';
 
 export function Hero({ onOpen }: { onOpen: OpenAction }) {
   const { t: t } = useTranslation('directions');

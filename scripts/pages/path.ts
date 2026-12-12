@@ -1,2 +1,1 @@
-export const projectPath =
-  '/' + (process.env.GITHUB_REPOSITORY?.split('/')[1] || 'conceoutlet-brutalist');
+export const projectPath = '/' + (process.env.GITHUB_REPOSITORY?.split('/')[1] || 'brutalist');
